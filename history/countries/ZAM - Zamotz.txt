@@ -6,7 +6,7 @@ add_ideas = {
 	volunteer_only
 	Cathramis_Continental_Member
 	adramis_cold_war_shared
-	ZAM_claim_rushing
+	
 	ZAM_zuritan_migrants
 	ZAM_disorganized_leadership
 	ZAM_low_legitimacy

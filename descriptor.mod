@@ -7,7 +7,7 @@ tags={
 	"National Focuses"
 	"Sound"
 }
-name="abexilas"
+name="Main Abexilas"
 
 replace_path="common/abilities"
 replace_path="common/ai_equipment"

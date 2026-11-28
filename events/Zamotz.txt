@@ -1,0 +1,179 @@
+add_namespace = zamotz
+
+country_event = { #Memories of Eldham
+	id = zamotz.1
+	title = zamotz.1.t
+	desc = zamotz.1.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.1.a
+		add_stability = 0.05
+	}
+}
+
+country_event = { #Reality of Abexilas
+	id = zamotz.2
+	title = zamotz.2.t
+	desc = zamotz.2.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.2.a
+		add_war_support = 0.05
+	}
+}
+
+country_event = { #Shirokanezan Warriors
+	id = zamotz.3
+	title = zamotz.3.t
+	desc = zamotz.3.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.3.a
+		###TODO - ADD OOB HERE
+	}
+}
+
+country_event = { #city militia initiative
+	id = zamotz.4
+	title = zamotz.4.t
+	desc = zamotz.4.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.4.a
+		###TODO - ADD OOB HERE
+	}
+}
+
+country_event = { #Reach out to Muharib
+	id = zamotz.5
+	title = zamotz.5.t
+	desc = zamotz.5.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.5.a
+		
+	}
+}
+
+country_event = { #Reach out to Paraiso
+	id = zamotz.6
+	title = zamotz.6.t
+	desc = zamotz.6.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.6.a
+		
+	}
+}
+
+country_event = { #Qynthi border agreement
+	id = zamotz.7
+	title = zamotz.7.t
+	desc = zamotz.7.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.7.a
+		
+	}
+	
+	option = {
+		name = zamotz.7.b
+		
+	}
+}
+
+country_event = { #
+	id = zamotz.8
+	title = zamotz.8.t
+	desc = zamotz.8.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.8.a
+		
+	}
+}
+
+country_event = { #
+	id = zamotz.9
+	title = zamotz.9.t
+	desc = zamotz.9.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.9.a
+		
+	}
+}
+
+country_event = { #
+	id = zamotz.10
+	title = zamotz.10.t
+	desc = zamotz.10.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.10.a
+		
+	}
+	option = {
+		name = zamotz.10.b
+		
+	}
+	
+}
+
+country_event = { #
+	id = zamotz.11
+	title = zamotz.11.t
+	desc = zamotz.11.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.11.a
+		
+	}
+}
+
+country_event = {
+	id = zamotz.12
+	title = zamotz.12.t
+	desc = zamotz.12.d
+	picture = ""
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = zamotz.12.a
+		
+	}
+}

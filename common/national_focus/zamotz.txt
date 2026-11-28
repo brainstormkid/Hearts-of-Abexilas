@@ -22,8 +22,7 @@ focus_tree = {
 		}
 		ai_will_do = { factor = 100 }
 		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
+			country_event = zamotz.1
 		}
 	}
 
@@ -41,7 +40,7 @@ focus_tree = {
 
 		ai_will_do = { factor = 100 }
 		completion_reward = {
-			
+			country_event = zamotz.2
 		}
 	}
 
@@ -60,7 +59,10 @@ focus_tree = {
 		prerequisite = { focus = ZAM_abexilas_reality  }
 		ai_will_do = { factor = 100 }
 		completion_reward = {
-			
+			553 = {
+				transfer_state_to = ZAM
+				add_core_of = ZAM
+			}
 		}
 	}
 
@@ -80,11 +82,11 @@ focus_tree = {
 		prerequisite = { focus = ZAM_combat_illegitimacy focus = ZAM_hold_on }
 		ai_will_do = { factor = 100 }
 		completion_reward = {
-			
+			country_event = zamotz.3
 		}
 	}
 
-	#
+	#Decide leadership
 	focus = {
 		id = ZAM_decide_leadership
 		icon = GFX_focus_generic_diplomatic_treaty
@@ -101,7 +103,7 @@ focus_tree = {
 		
 		ai_will_do = { factor = 100 }
 		completion_reward = {
-			
+			remove_ideas = ZAM_disorganized_leadership
 		}
 	}
 
@@ -119,9 +121,7 @@ focus_tree = {
 		mutually_exclusive  = { focus = ZAM_hold_on }
 		prerequisite = { focus = ZAM_eldham_memories }
 		completion_reward = {
-			hidden_effect = {
-				
-			}
+			remove_ideas = ZAM_low_legitimacy
 		}
 	}
 
@@ -140,7 +140,12 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_eldham_memories  }
 		completion_reward = {
-			
+			add_political_power = 200
+			add_stability = 0.1
+			add_days_mission_timeout = {
+				mission = ACW_incoming_collapse
+				days = 25
+			}
 		}
 	}
 	
@@ -159,7 +164,31 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_abexilas_reality  }
 		completion_reward = {
-			
+			add_days_mission_timeout = {
+				mission = ACW_incoming_collapse
+				days = 20
+			}
+			505 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			475 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			462 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -177,8 +206,35 @@ focus_tree = {
 		mutually_exclusive  = { focus = ZAM_develop_cities }
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_abexilas_reality  }
+		available = {
+			AND = {
+				owns_state = 934
+				owns_state = 793
+				owns_state = 564
+			}
+		}
 		completion_reward = {
-			
+			934 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			793 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			564 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -202,7 +258,7 @@ focus_tree = {
 			has_completed_focus = ZAM_eldham_memories  
 		}
 		completion_reward = {
-			
+			army_experience = 100
 		}
 	}
 	
@@ -221,7 +277,7 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_army_issue  }
 		completion_reward = {
-			
+			add_ideas = ZAM_claim_rushing
 		}
 	}
 	
@@ -240,7 +296,10 @@ focus_tree = {
 		prerequisite = { focus = ZAM_claim_rushers  }
 		mutually_exclusive = { focus = ZAM_focus_qc focus = ZAM_focus_gertek }
 		completion_reward = {
-			
+			add_days_mission_timeout = {
+				mission = ACW_incoming_collapse
+				days = 25
+			}
 		}
 	}
 	
@@ -258,7 +317,7 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_focus_defence focus = ZAM_focus_gertek focus = ZAM_focus_qc }
 		completion_reward = {
-			
+			country_event = zamotz.4
 		}
 	}
 	
@@ -277,7 +336,12 @@ focus_tree = {
 		prerequisite = { focus = ZAM_claim_rushers }
 		mutually_exclusive = { focus = ZAM_focus_defence focus = ZAM_focus_qc }
 		completion_reward = {
-			
+			GEH = {
+				add_days_mission_timeout = {
+					mission = ACW_incoming_collapse
+					days = -15
+				}
+			}
 		}
 	}
 	
@@ -296,7 +360,12 @@ focus_tree = {
 		prerequisite = { focus = ZAM_claim_rushers }
 		mutually_exclusive = { focus = ZAM_focus_defence focus = ZAM_focus_gertek }
 		completion_reward = {
-			
+			QYN = {
+				add_days_mission_timeout = {
+					mission = ACW_incoming_collapse
+					days = -15
+				}
+			}
 		}
 	}
 	
@@ -318,7 +387,10 @@ focus_tree = {
 			has_idea = economic_collapse  
 		}
 		completion_reward = {
-			
+			swap_ideas = {
+				add_idea = economic_collapse_1
+				remove_idea = economic_collapse
+			}
 		}
 	}
 	
@@ -336,7 +408,10 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_GGC_1  }
 		completion_reward = {
-			
+			swap_ideas = {
+				add_idea = economic_collapse_2
+				remove_idea = economic_collapse_1
+			}
 		}
 	}
 	
@@ -354,7 +429,27 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_GGC_2  }
 		completion_reward = {
-			
+			505 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			475 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			462 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -372,7 +467,13 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_GGC_2  }
 		completion_reward = {
-			
+			549 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -390,7 +491,13 @@ focus_tree = {
 		ai_will_do = { factor = 100 }
 		prerequisite = { focus = ZAM_GGC_2  }
 		completion_reward = {
-			
+			536 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -410,7 +517,7 @@ focus_tree = {
 		prerequisite = { focus = ZAM_GGC_velarim_help  }
 		prerequisite = { focus = ZAM_GGC_tyrosi_help  }
 		completion_reward = {
-			
+			remove_ideas = economic_collapse_2
 		}
 	}
 	
