@@ -19,8 +19,65 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	absolutist = 100
+	absolutist = 30
+	accelerationist = 10
+	monarchist = 20
+	radical_nationalist = 20
+	libertarianist = 5
+	theocratist = 5
+	conservatist = 5
+	imperialist = 5
 }
+
+set_party_name = {
+	ideology = absolutist
+	name = "Carroter's Loyalists"
+	long_name = "Carroter's Loyalists"
+}
+
+set_party_name = {
+	ideology = accelerationist
+	name = "Ragtag's Clique"
+	long_name = "Ragtag's Followers"
+}
+
+set_party_name = {
+	ideology = monarchist
+	name = "Thoreson's Clique"
+	long_name = "Thoreson's Followers"
+}
+
+set_party_name = {
+	ideology = radical_nationalist
+	name = "Commander Carl's Clique"
+	long_name = "Commander Carl's Followers"
+}
+
+set_party_name = {
+	ideology = libertarianist
+	name = "New Aeston Merchant Council"
+	long_name = "New Aeston Merchant Council"
+}
+
+set_party_name = {
+	ideology = theocratist
+	name = "Nuciferan Pilgrims"
+	long_name = "Nuciferan Pilgrims"
+}
+
+set_party_name = {
+	ideology = conservatist
+	name = "Muharibian Citizens"
+	long_name = "Muharibian Citizens"
+}
+
+set_party_name = {
+	ideology = imperialist
+	name = "Odraviri Fishermen"
+	long_name = "Odraviri Fishermen"
+}
+
+
 
 create_country_leader = {
 	name = "Carrotter"
