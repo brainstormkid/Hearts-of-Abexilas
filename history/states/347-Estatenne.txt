@@ -27,6 +27,6 @@ state={
 		}
 		add_core_of = COV
 		add_core_of = EST
-		victory_points = { 1905 50 }
+		victory_points = { 10049 50 }
 	}
 }
