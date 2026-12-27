@@ -2,7 +2,7 @@ state={
 	id=40
 	name="STATE_40"
 	provinces={
-		389 1071 6017 6888 7397 7435 7491 
+		389 1071 6017 6888 7397 7435 7491 23181
 	}
 	buildings_max_level_factor=1.000
         manpower=450000

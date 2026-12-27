@@ -2,7 +2,7 @@ state={
 	id=1407
 	name="STATE_1407"
 	provinces={
-		6214 15220 15251 15277
+		6214 15220 15251 15277 23254
 	}
 	resources = {
 		oil = 2
