@@ -1,0 +1,25 @@
+state={
+	id=1442
+	name="STATE_1442" #Leithia
+	provinces={
+		4899 5873 15351
+	}
+	buildings_max_level_factor=1.000
+    resources = {
+		steel = 7
+		coal = 3
+	}
+        state_category = rural
+        manpower=75000
+		local_supplies = 0.5
+	history={
+		owner = TAN
+		add_core_of = TAN
+		add_core_of = COT
+		add_core_of = LEY
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 5873 20 } #Leithia
+	}
+}
