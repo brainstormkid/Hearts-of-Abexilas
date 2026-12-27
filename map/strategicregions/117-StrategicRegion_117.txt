@@ -3,7 +3,7 @@ strategic_region={
 	name="STRATEGICREGION_117"
 	provinces={
 		15452 16064 16457 16867 17893 18499 19189 19444 19593 20272 20317 20942 21290 21305 23038 23082 
-	}   
+	}
 	weather={
 		period={
 			between={ 0.0 30.0 }

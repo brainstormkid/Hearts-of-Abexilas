@@ -2,7 +2,7 @@ state={
 	id=610
 	name="STATE_610"
 	provinces={
-		2682 5227 11416 
+		2682 11416 15346
 	}
 	resources = {
 		oil = 2
@@ -24,6 +24,6 @@ state={
 		}
 		add_core_of = TAN
 		add_core_of = COT
-		victory_points = { 5227 10 }
+		victory_points = { 11416 10 }
 	}
 }

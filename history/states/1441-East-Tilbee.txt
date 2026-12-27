@@ -1,0 +1,23 @@
+state={
+	id=1441
+	name="STATE_1441" #East Tilbee
+	provinces={
+		5227
+	}
+	buildings_max_level_factor=1.000
+    resources = {
+		steel = 2
+	}
+        state_category = rural
+        manpower=75000
+		local_supplies = 0.5
+	history={
+		owner = TAN
+		add_core_of = TAN
+		add_core_of = COT
+		add_core_of = LEY
+		buildings = {
+			infrastructure = 1
+		}
+	}
+}

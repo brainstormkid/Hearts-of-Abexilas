@@ -2,7 +2,7 @@ state={
 	id=592
 	name="STATE_592"
 	provinces={
-		2622 4899 5873 11332 11363 
+		2622 11332 11363
 	}
 	resources = {
 		oil = 2
@@ -21,12 +21,12 @@ state={
 		owner = TAN
 		buildings = {
 			infrastructure = 2
-			5873 = {
+			11332 = {
 				naval_base = 1
 			}
 		}
 		add_core_of = TAN
 		add_core_of = COT
-		victory_points = { 5873 20 }
+		victory_points = { 11332 20 } #Mysthaven
 	}
 }
