@@ -25,6 +25,25 @@
 #
 #	can be added to countries, states, unit leaders or special projects
 #	will only updated daily, unless forced by force_update_dynamic_modifier effect
+
+
+LEY_valandious_industrial_hub = {
+	icon = GFX_modifiers_LEY_valandious_industry
+	enable = { always = yes }
+	remove_trigger = { always = no}
+	local_building_slots_factor = 0.30
+	state_resources_factor = 0.10
+	state_production_speed_buildings_factor = 0.35
+}
+LEY_mega_city = {
+	icon = GFX_modifiers_LEY_mega_city
+	enable = { always = yes }
+	remove_trigger = { always = no}
+	state_resources_factor = -0.25
+	state_production_speed_buildings_factor = 0.10
+	recruitable_population_factor = 0.05
+}
+
 EJZ_the_ejzermkejt_idea = {
 	icon = "GFX_idea_ejznrosa_army"
 	enable = {
@@ -116,6 +135,9 @@ tanuki = {
 	
 	icon = GFX_modifiers_tanuki
 }
+
+###### Base Game #######
+
 sabotaged_resources = {
 	remove_trigger = { 
 		ROOT = {

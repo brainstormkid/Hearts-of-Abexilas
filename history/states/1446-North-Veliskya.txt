@@ -1,0 +1,28 @@
+state={
+	id=1446
+	name="STATE_1446" #North Veliskya
+	provinces={
+		1159 2314 7029 11425 11452 11485 
+	}
+	buildings_max_level_factor=1.000
+    resources = {
+		oil = 2
+		aluminium = 2
+		steel = 3
+		rubber = 2
+		tungsten = 1
+		chromium = 2
+		coal = 3
+	}
+        state_category = town
+        manpower=1387500
+		local_supplies = 2.5
+	history={
+		owner = VEL
+		add_core_of = VEL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+}

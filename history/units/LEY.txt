@@ -52,7 +52,7 @@ division_template = {
 
 units = {
 	division = {
-		name = "1st Leyenbourgian Infantry"
+		name = "1st Royal Infantry"
 		location = 1577
 		division_template = "Infantry Division"
 		start_experience_factor = 0.15
@@ -60,18 +60,25 @@ units = {
 
 	}
 	division = {
-		name = "2nd Leyenbourgian Infantry"
+		name = "2nd Royal Infantry"
 		location = 11396
 		division_template = "Infantry Division"
 		start_experience_factor = 0.08
 		start_equipment_factor = 0.85
 	}
 	division = {
-		name = "Nova-Rykan Guards"
+		name = "National Guards"
 		location = 966
 		division_template = "Guard Division"
 		start_experience_factor = 0.10
 		start_equipment_factor = 0.75
+	}
+	division = {
+		name = "Oversees Guards"
+		location = 15339
+		division_template = "Guard Division"
+		start_experience_factor = 0.12
+		start_equipment_factor = 0.70
 	}
 }
 

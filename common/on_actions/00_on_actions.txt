@@ -32,6 +32,18 @@ on_actions = {
 					days = 294 
 				}
 			} 
+			
+			# State Modifiers
+			599 = {
+				add_dynamic_modifier = { modifier = semi_autonomous_state } #### Nova Ryken Autonomy / Removed later down the line
+			}
+			1445 = {
+				add_dynamic_modifier = { modifier = LEY_valandious_industrial_hub } #### Valandious Industrial Growth for game progression
+			}
+			601 = {
+				add_dynamic_modifier = { modifier = LEY_mega_city } #### Possible Alt History Industrial Path needs this
+			}
+			
 		}
 	}
 	on_war = {

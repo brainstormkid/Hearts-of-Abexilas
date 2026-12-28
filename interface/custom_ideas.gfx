@@ -370,6 +370,15 @@ spriteTypes = {
 	name = "GFX_idea_nova_ryken_autonomy"
 	texturefile = "gfx/interface/ideas/idea_nova_ryken_autonomy.dds"
 	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_mega_city"
+	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_mega_city.dds"
+	}
+	SpriteType = {
+	name = "GFX_modifiers_LEY_valandious_industry"
+	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_valandious_industry.dds"
+	}
 
 ######
 
