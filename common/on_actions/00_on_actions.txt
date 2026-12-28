@@ -43,6 +43,18 @@ on_actions = {
 			601 = {
 				add_dynamic_modifier = { modifier = LEY_mega_city } #### Possible Alt History Industrial Path needs this
 			}
+			1441 = {
+				add_dynamic_modifier = { modifier = LEY_leyenbourg_minority } #### The Larp never ends
+			}
+			1442 = {
+				add_dynamic_modifier = { modifier = LEY_leyenbourg_minority } #### The Larp never ends
+			}
+			1443 = {
+				add_dynamic_modifier = { modifier = LEY_leyenbourg_minority } #### The Larp never ends
+			}
+			1444 = {
+				add_dynamic_modifier = { modifier = LEY_leyenbourg_minority } #### The Larp never ends
+			}
 			
 		}
 	}

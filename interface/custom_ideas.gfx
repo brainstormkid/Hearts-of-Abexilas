@@ -379,6 +379,10 @@ spriteTypes = {
 	name = "GFX_modifiers_LEY_valandious_industry"
 	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_valandious_industry.dds"
 	}
+	SpriteType = {
+	name = "GFX_modifiers_LEY_leyenbourg_minority"
+	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_leyenbourg_minority.dds"
+	}
 
 ######
 

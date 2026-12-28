@@ -33,7 +33,7 @@ LEY_valandious_industrial_hub = {
 	remove_trigger = { always = no}
 	local_building_slots_factor = 0.30
 	state_resources_factor = 0.10
-	state_production_speed_buildings_factor = 0.35
+	state_production_speed_buildings_factor = 0.25
 }
 LEY_mega_city = {
 	icon = GFX_modifiers_LEY_mega_city
@@ -42,6 +42,19 @@ LEY_mega_city = {
 	state_resources_factor = -0.25
 	state_production_speed_buildings_factor = 0.10
 	recruitable_population_factor = 0.05
+}
+LEY_leyenbourg_minority = {
+	icon = GFX_modifiers_LEY_leyenbourg_minority
+	enable = {
+		NOT = { 
+			is_owned_by = LEY 
+		}
+	}
+	remove_trigger = {
+		is_owned_by = LEY
+	}
+	state_resources_factor = -0.05
+	recruitable_population_factor = -0.05
 }
 
 EJZ_the_ejzermkejt_idea = {
