@@ -1,0 +1,826 @@
+focus_tree = {
+	id = par-zam
+	continuous_focus_position = { x = 5090 y = 140 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 9
+			tag = PAR
+		}
+	}
+	#The State of Paraíso
+	focus = {
+		id = PAR_thestateofparaiso
+		icon = GFX_goal_unknown
+		x = 6
+		y = 1
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			
+		}
+	}
+
+	#The Zamotzian Mandate
+	focus = {
+		id = PAR_the_zamotzian_mandate
+		icon = GFX_goal_unknown
+		x = 3
+		y = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thestateofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Royal Administration
+	focus = {
+		id = PAR_the_royal_administration
+		icon = GFX_goal_unknown
+		x = 9
+		y = 2
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thestateofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Price of Protection
+	focus = {
+		id = PAR_the_price_of_protection
+		icon = GFX_goal_unknown
+		x = 8
+		y = 3
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_the_royal_administration  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The First Resource Assessment
+	focus = {
+		id = PAR_the_first_resource_assessment
+		icon = GFX_goal_unknown
+		x = 2
+		y = 3
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_the_zamotzian_mandate  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Zamotzian Resource Rights
+	focus = {
+		id = PAR_the_zamotzian_resource_rights
+		icon = GFX_goal_unknown
+		x = 4
+		y = 3
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_the_zamotzian_mandate  }
+		completion_reward = {
+			
+		}
+	}
+
+	#A Royal Promise to the People
+	focus = {
+		id = PAR_a_royal_promise_to_the_people
+		icon = GFX_goal_unknown
+		x = 10
+		y = 3
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_royal_administration  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Cold War Supply Line
+	focus = {
+		id = PAR_the_cold_war_supply_line
+		icon = GFX_goal_unknown
+		x = 9
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_a_royal_promise_to_the_people  } prerequisite = { focus = PAR_the_price_of_protection  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The First Delivery Quota
+	focus = {
+		id = PAR_the_first_delivery_quota
+		icon = GFX_goal_unknown
+		x = 3
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_the_zamotzian_resource_rights  } prerequisite = { focus = PAR_the_first_resource_assessment  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Obligations of Paraíso
+	focus = {
+		id = PAR_theobligationsofparaiso
+		icon = GFX_goal_unknown
+		x = 6
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_first_delivery_quota  } prerequisite = { focus = PAR_the_cold_war_supply_line  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Mandatory Export Schedule
+	focus = {
+		id = PAR_the_mandatory_export_schedule
+		icon = GFX_goal_unknown
+		x = 3
+		y = 6
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_theobligationsofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Labor for the State
+	focus = {
+		id = PAR_labor_for_the_state
+		icon = GFX_goal_unknown
+		x = 9
+		y = 6
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_theobligationsofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Royal Treasury in Chains
+	focus = {
+		id = PAR_the_royal_treasury_in_chains
+		icon = GFX_goal_unknown
+		x = 10
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = PAR_labor_for_the_state  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Strategic Mining Program
+	focus = {
+		id = PAR_the_strategic_mining_program
+		icon = GFX_goal_unknown
+		x = 2
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		prerequisite = { focus = PAR_the_mandatory_export_schedule  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Empty Markets
+	focus = {
+		id = PAR_the_empty_markets
+		icon = GFX_goal_unknown
+		x = 6
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_strategic_mining_program  } prerequisite = { focus = PAR_the_royal_treasury_in_chains  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Deliveries Before Prosperity
+	focus = {
+		id = PAR_deliveries_before_prosperity
+		icon = GFX_goal_unknown
+		x = 3
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_the_empty_markets  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Paraíso Reconstruction Plan
+	focus = {
+		id = PAR_theparaisoreconstructionplan
+		icon = GFX_goal_unknown
+		x = 7
+		y = 10
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_roads_across_the_state  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Roads Across the State
+	focus = {
+		id = PAR_roads_across_the_state
+		icon = GFX_goal_unknown
+		x = 9
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_the_empty_markets  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Beyond the Mines
+	focus = {
+		id = PAR_beyond_the_mines
+		icon = GFX_goal_unknown
+		x = 5
+		y = 10
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_deliveries_before_prosperity  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The National Development Bank
+	focus = {
+		id = PAR_the_national_development_bank
+		icon = GFX_goal_unknown
+		x = 2
+		y = 11
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_beyond_the_mines  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Paraíso Industrial Works
+	focus = {
+		id = PAR_theparaisoindustrialworks
+		icon = GFX_goal_unknown
+		x = 10
+		y = 11
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_theparaisoreconstructionplan  }
+		completion_reward = {
+			
+		}
+	}
+
+	#A Growing Paraíso
+	focus = {
+		id = PAR_agrowingparaiso
+		icon = GFX_goal_unknown
+		x = 6
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = PAR_the_national_development_bank  } prerequisite = { focus = PAR_theparaisoindustrialworks  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The New Zamotzian Party System
+	focus = {
+		id = PAR_the_new_zamotzian_party_system
+		icon = GFX_goal_unknown
+		x = 20
+		y = 1
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			
+		}
+	}
+
+	#A Debate Without Borders
+	focus = {
+		id = PAR_a_debate_without_borders
+		icon = GFX_goal_unknown
+		x = 17
+		y = 2
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_new_zamotzian_party_system  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Paraíso Legitimacy Crisis
+	focus = {
+		id = PAR_theparaisolegitimacycrisis
+		icon = GFX_goal_unknown
+		x = 23
+		y = 2
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_new_zamotzian_party_system  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Paraíso Question
+	focus = {
+		id = PAR_theparaisoquestion
+		icon = GFX_goal_unknown
+		x = 20
+		y = 3
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_debate_without_borders  } prerequisite = { focus = PAR_theparaisolegitimacycrisis  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Crown Must Endure
+	focus = {
+		id = PAR_the_crown_must_endure
+		icon = GFX_goal_unknown
+		x = 16
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_theparaisoquestion  }
+		mutually_exclusive = { focus = PAR_the_workers_must_lead  } mutually_exclusive = { focus = PAR_a_republic_of_our_own  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Paraíso National Compact
+	focus = {
+		id = PAR_theparaisonationalcompact
+		icon = GFX_goal_unknown
+		x = 14
+		y = 6
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_crown_must_endure  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Duties of the Monarch
+	focus = {
+		id = PAR_the_duties_of_the_monarch
+		icon = GFX_goal_unknown
+		x = 14
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_theparaisonationalcompact  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Royal Industrial Charter
+	focus = {
+		id = PAR_the_royal_industrial_charter
+		icon = GFX_goal_unknown
+		x = 13
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_the_duties_of_the_monarch  }
+		completion_reward = {
+			
+		}
+	}
+
+	#A Royal Army for Paraíso
+	focus = {
+		id = PAR_aroyalarmyforparaiso
+		icon = GFX_goal_unknown
+		x = 15
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = PAR_the_duties_of_the_monarch  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Treasury of the Crown
+	focus = {
+		id = PAR_the_treasury_of_the_crown
+		icon = GFX_goal_unknown
+		x = 13
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_the_royal_industrial_charter  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Treaty of Paraíso
+	focus = {
+		id = PAR_thetreatyofparaiso
+		icon = GFX_goal_unknown
+		x = 14
+		y = 10
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_treasury_of_the_crown  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Independent Crown of Paraíso
+	focus = {
+		id = PAR_theindependentcrownofparaiso
+		icon = GFX_goal_unknown
+		x = 14
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thetreatyofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Workers Must Lead
+	focus = {
+		id = PAR_the_workers_must_lead
+		icon = GFX_goal_unknown
+		x = 20
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_theparaisoquestion  }
+		mutually_exclusive = { focus = PAR_the_crown_must_endure  } mutually_exclusive = { focus = PAR_a_republic_of_our_own  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The People's Committees
+	focus = {
+		id = PAR_thepeoplescommittees
+		icon = GFX_goal_unknown
+		x = 20
+		y = 6
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_workers_must_lead  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The End of Royal Privilege
+	focus = {
+		id = PAR_the_end_of_royal_privilege
+		icon = GFX_goal_unknown
+		x = 18
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thepeoplescommittees  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Workers' Constitution
+	focus = {
+		id = PAR_theworkersconstitution
+		icon = GFX_goal_unknown
+		x = 18
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_end_of_royal_privilege  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Nationalize the Strategic Industries
+	focus = {
+		id = PAR_nationalize_the_strategic_industries
+		icon = GFX_goal_unknown
+		x = 22
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = PAR_thepeoplescommittees  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The People's Defense Force
+	focus = {
+		id = PAR_thepeoplesdefenseforce
+		icon = GFX_goal_unknown
+		x = 22
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = PAR_nationalize_the_strategic_industries  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Question of Zamotz
+	focus = {
+		id = PAR_the_question_of_zamotz
+		icon = GFX_goal_unknown
+		x = 18
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_theworkersconstitution  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Workers' Republic of Paraíso
+	focus = {
+		id = PAR_theworkersrepublicofparaiso
+		icon = GFX_goal_unknown
+		x = 18
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thepeoplesdefenseforce  } prerequisite = { focus = PAR_the_question_of_zamotz  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Revolution Cannot Be Contained
+	focus = {
+		id = PAR_the_revolution_cannot_be_contained
+		icon = GFX_goal_unknown
+		x = 22
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thepeoplesdefenseforce  } prerequisite = { focus = PAR_the_question_of_zamotz  }
+		mutually_exclusive = { focus = PAR_theworkersrepublicofparaiso  }
+		completion_reward = {
+			
+		}
+	}
+
+	#A Republic of Our Own
+	focus = {
+		id = PAR_a_republic_of_our_own
+		icon = GFX_goal_unknown
+		x = 24
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_theparaisoquestion  }
+		mutually_exclusive = { focus = PAR_the_crown_must_endure  } mutually_exclusive = { focus = PAR_the_workers_must_lead  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Constitutional Convention
+	focus = {
+		id = PAR_the_constitutional_convention
+		icon = GFX_goal_unknown
+		x = 26
+		y = 6
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_republic_of_our_own  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Rights of the Citizen
+	focus = {
+		id = PAR_the_rights_of_the_citizen
+		icon = GFX_goal_unknown
+		x = 26
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_constitutional_convention  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The National Assembly of Paraíso
+	focus = {
+		id = PAR_thenationalassemblyofparaiso
+		icon = GFX_goal_unknown
+		x = 25
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_rights_of_the_citizen  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Accountable Government
+	focus = {
+		id = PAR_accountable_government
+		icon = GFX_goal_unknown
+		x = 27
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = PAR_the_rights_of_the_citizen  }
+		completion_reward = {
+			
+		}
+	}
+
+	#Prosperity Beyond the Quotas
+	focus = {
+		id = PAR_prosperity_beyond_the_quotas
+		icon = GFX_goal_unknown
+		x = 27
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = PAR_accountable_government  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Zamotzian Democratic Compact
+	focus = {
+		id = PAR_the_zamotzian_democratic_compact
+		icon = GFX_goal_unknown
+		x = 26
+		y = 10
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_prosperity_beyond_the_quotas  }
+		completion_reward = {
+			
+		}
+	}
+
+	#The Republic of Paraíso
+	focus = {
+		id = PAR_therepublicofparaiso
+		icon = GFX_goal_unknown
+		x = 26
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_zamotzian_democratic_compact  }
+		completion_reward = {
+			
+		}
+	}
+
+}

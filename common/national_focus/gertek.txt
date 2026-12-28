@@ -394,6 +394,8 @@ focus_tree = {
 		}
 		relative_position_id = GEH_great_gold_crash_2
 		prerequisite = { focus = GEH_great_gold_crash_2  }
+		mutually_exclusive  = { focus = GEH_ich_followers }
+		mutually_exclusive  = { focus = GEH_maravilla_agreement }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
 			add_popularity = { ideology = absolutist popularity = 0.1 }
@@ -425,6 +427,8 @@ focus_tree = {
 		}
 		relative_position_id = GEH_great_gold_crash_2
 		prerequisite = { focus = GEH_great_gold_crash_2  }
+		mutually_exclusive  = { focus = GEH_great_gold_crash_3 }
+		mutually_exclusive  = { focus = GEH_maravilla_agreement }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
 			add_popularity = { ideology = accelerationist popularity = 0.1 }
@@ -448,6 +452,8 @@ focus_tree = {
 		}
 		relative_position_id = GEH_great_gold_crash_2
 		prerequisite = { focus = GEH_great_gold_crash_2  }
+		mutually_exclusive  = { focus = GEH_great_gold_crash_3 }
+		mutually_exclusive  = { focus = GEH_ich_followers }
 		ai_will_do = { factor = 100 }
 		completion_reward = {
 			add_popularity = { ideology = monarchist popularity = 0.1 }

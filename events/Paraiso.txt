@@ -6,9 +6,9 @@ add_namespace = paraiso
 
 #Time To Make A Deal
 country_event = {
-	id = Paraiso.1
+	id = paraiso.1
 	title = "To Make A Deal"
-	desc = par_make_a_deal.1.t
+	desc = paraiso.1.d
 	picture = GFX_akashiro_event_1
 	
 	is_triggered_only = yes
@@ -35,3 +35,54 @@ country_event = {
     }
 }
 
+#Time To Make A Deal WITH ZAMOTZ
+country_event = {
+	id = paraiso.2
+	title = "The Offer"
+	desc = paraiso.2.d
+	picture = GFX_akashiro_event_1
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "We accept..."
+        ai_chance = { factor = 100 }
+        load_focus_tree = {
+			tree = par-zam
+			keep_completed = yes
+		}
+		ZAM = {
+			diplomatic_relation = {
+				country = PAR
+				relation = guarantee
+				active = yes
+			}
+			diplomatic_relation = {
+				country = PAR
+				relation = non_aggression_pact
+				active = yes
+			}
+			diplomatic_relation = {
+				country = PAR
+				relation = air_base_access
+				active = yes
+			}
+			diplomatic_relation = {
+				country = PAR
+				relation = docking_rights
+				active = yes
+			}
+			diplomatic_relation = {
+				country = PAR
+				relation = military_access
+				active = yes
+			}
+		}
+	}
+    option = {
+        name = "We refuse!"
+        ai_chance = { factor = 0 }
+        custom_effect_tooltip = "ZAMOTZ WILL NOT PROTECT US"
+		set_country_flag = PAR_zam_rejected
+    }
+}
