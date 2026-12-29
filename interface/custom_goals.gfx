@@ -9298,17 +9298,17 @@ spriteTypes = {	##Icon For:
 #Paraiso
 spriteTypes = {	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_fall_of_the_king-427"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_fall_of_the_king-427.dds"
+		name = "GFX_PAR_thepeoplesdiscontent-646130"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeoplesdiscontent-646130.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_fall_of_the_king-427_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_fall_of_the_king-427.dds"
+		name = "GFX_PAR_thepeoplesdiscontent-646130_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeoplesdiscontent-646130.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_fall_of_the_king-427.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeoplesdiscontent-646130.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -9320,7 +9320,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_fall_of_the_king-427.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeoplesdiscontent-646130.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -9435,44 +9435,6 @@ spriteTypes = {	##Icon For:
 		}
 		animation = {
 			animationmaskfile = "gfx/interface/goals/GFX_PAR_create_the_velarim_puppet-59.dds"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = 90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
-		}
-		legacy_lazy_load = no
-	}
-
-	##Icon For: 
-	SpriteType = { 
-		name = "GFX_PAR_the_end_of_an_era-646130"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_end_of_an_era-646130.dds"
-	}
-
-	##Icon Shine For: 
-	SpriteType = { 
-		name = "GFX_PAR_the_end_of_an_era-646130_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_end_of_an_era-646130.dds"
-		effectFile = "gfx/FX/buttonstate.lua"
-		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_end_of_an_era-646130.dds"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = -90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
-		}
-		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_end_of_an_era-646130.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10324,17 +10286,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_party_works-645971"
-		texturefile = "gfx/interface/goals/GFX_PAR_party_works-645971.dds"
+		name = "GFX_PAR_the_valdecruz_uprising-646246"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_uprising-646246.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_party_works-645971_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_party_works-645971.dds"
+		name = "GFX_PAR_the_valdecruz_uprising-646246_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_uprising-646246.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_party_works-645971.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_uprising-646246.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10346,7 +10308,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_party_works-645971.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_uprising-646246.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10362,17 +10324,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_defend_free_knowledge-646368"
-		texturefile = "gfx/interface/goals/GFX_PAR_defend_free_knowledge-646368.dds"
+		name = "GFX_PAR_the_valdecruz_massacre-646325"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_massacre-646325.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_defend_free_knowledge-646368_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_defend_free_knowledge-646368.dds"
+		name = "GFX_PAR_the_valdecruz_massacre-646325_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_massacre-646325.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_defend_free_knowledge-646368.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_massacre-646325.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10384,7 +10346,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_defend_free_knowledge-646368.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_massacre-646325.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10400,17 +10362,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_party_time-757613"
-		texturefile = "gfx/interface/goals/GFX_PAR_party_time-757613.dds"
+		name = "GFX_PAR_the_trial_of_penguin-645909"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_trial_of_penguin-645909.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_party_time-757613_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_party_time-757613.dds"
+		name = "GFX_PAR_the_trial_of_penguin-645909_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_trial_of_penguin-645909.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_party_time-757613.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_trial_of_penguin-645909.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10422,7 +10384,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_party_time-757613.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_trial_of_penguin-645909.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10438,17 +10400,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_carnage_of_auteburo-646325"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_carnage_of_auteburo-646325.dds"
+		name = "GFX_PAR_the_grand_valdecruz_project-645939"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_grand_valdecruz_project-645939.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_carnage_of_auteburo-646325_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_carnage_of_auteburo-646325.dds"
+		name = "GFX_PAR_the_grand_valdecruz_project-645939_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_grand_valdecruz_project-645939.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_carnage_of_auteburo-646325.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_grand_valdecruz_project-645939.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10460,7 +10422,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_carnage_of_auteburo-646325.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_grand_valdecruz_project-645939.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10476,17 +10438,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_our_victory-645990"
-		texturefile = "gfx/interface/goals/GFX_PAR_our_victory-645990.dds"
+		name = "GFX_PAR_expanding_national_infrastructure-645991"
+		texturefile = "gfx/interface/goals/GFX_PAR_expanding_national_infrastructure-645991.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_our_victory-645990_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_our_victory-645990.dds"
+		name = "GFX_PAR_expanding_national_infrastructure-645991_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_expanding_national_infrastructure-645991.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_our_victory-645990.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_expanding_national_infrastructure-645991.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10498,7 +10460,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_our_victory-645990.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_expanding_national_infrastructure-645991.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10514,17 +10476,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_fate-412"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_fate-412.dds"
+		name = "GFX_PAR_scientific_advancement-646327"
+		texturefile = "gfx/interface/goals/GFX_PAR_scientific_advancement-646327.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_the_fate-412_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_the_fate-412.dds"
+		name = "GFX_PAR_scientific_advancement-646327_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_scientific_advancement-646327.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_fate-412.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_scientific_advancement-646327.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10536,7 +10498,501 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_fate-412.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_scientific_advancement-646327.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_valdecruz_development_project-645906"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_development_project-645906.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_valdecruz_development_project-645906_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_valdecruz_development_project-645906.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_development_project-645906.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_valdecruz_development_project-645906.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_monumental_construction-262112"
+		texturefile = "gfx/interface/goals/GFX_PAR_monumental_construction-262112.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_monumental_construction-262112_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_monumental_construction-262112.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_monumental_construction-262112.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_monumental_construction-262112.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_modernizing_the_province-645960"
+		texturefile = "gfx/interface/goals/GFX_PAR_modernizing_the_province-645960.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_modernizing_the_province-645960_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_modernizing_the_province-645960.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_modernizing_the_province-645960.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_modernizing_the_province-645960.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_thepeopleshousinginitiative-645953"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeopleshousinginitiative-645953.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_thepeopleshousinginitiative-645953_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeopleshousinginitiative-645953.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeopleshousinginitiative-645953.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeopleshousinginitiative-645953.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_new_national_direction-645473"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_new_national_direction-645473.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_new_national_direction-645473_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_new_national_direction-645473.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_new_national_direction-645473.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_new_national_direction-645473.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_communist_monarchy-262130"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_communist_monarchy-262130.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_communist_monarchy-262130_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_communist_monarchy-262130.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_communist_monarchy-262130.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_communist_monarchy-262130.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_thepeoplesadministration-426"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeoplesadministration-426.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_thepeoplesadministration-426_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_thepeoplesadministration-426.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeoplesadministration-426.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thepeoplesadministration-426.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_a_collective_industrial_economy-645960"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_collective_industrial_economy-645960.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_a_collective_industrial_economy-645960_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_collective_industrial_economy-645960.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_collective_industrial_economy-645960.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_collective_industrial_economy-645960.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_educating_the_next_generation-646119"
+		texturefile = "gfx/interface/goals/GFX_PAR_educating_the_next_generation-646119.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_educating_the_next_generation-646119_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_educating_the_next_generation-646119.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_educating_the_next_generation-646119.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_educating_the_next_generation-646119.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_treasury_runs_dry-645454"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_treasury_runs_dry-645454.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_treasury_runs_dry-645454_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_treasury_runs_dry-645454.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_treasury_runs_dry-645454.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_treasury_runs_dry-645454.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_thegreatparaisofamine-646001"
+		texturefile = "gfx/interface/goals/GFX_PAR_thegreatparaisofamine-646001.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_thegreatparaisofamine-646001_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_thegreatparaisofamine-646001.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thegreatparaisofamine-646001.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_thegreatparaisofamine-646001.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_an_unfinished_dream-646082"
+		texturefile = "gfx/interface/goals/GFX_PAR_an_unfinished_dream-646082.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_an_unfinished_dream-646082_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_an_unfinished_dream-646082.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_an_unfinished_dream-646082.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_an_unfinished_dream-646082.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_a_united_kingdom-262127"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_united_kingdom-262127.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_a_united_kingdom-262127_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_united_kingdom-262127.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_united_kingdom-262127.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_united_kingdom-262127.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no

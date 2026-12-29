@@ -1,6 +1,6 @@
 focus_tree = {
 	id = PAR
-	continuous_focus_position = { x = 2430 y = 2350 } 
+	continuous_focus_position = { x = 7940 y = 2220 } 
 	country = {
 		factor = 0
 		modifier = {
@@ -8,22 +8,17 @@ focus_tree = {
 			tag = PAR
 		}
 	}
-	#The Fall Of The King
+	#The People's Discontent
 	focus = {
-		id = PAR_the_fall_of_the_king
-		icon = GFX_PAR_the_fall_of_the_king-427
+		id = PAR_thepeoplesdiscontent
+		icon = GFX_PAR_thepeoplesdiscontent-646130
 		x = 21
 		y = 3
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-		add_political_power = 25
-		add_stability = -0.15
-		}
-		mutually_exclusive = { focus = PAR_remembrance  } 
-		mutually_exclusive = { focus = PAR_rebuild_the_kingdom  }
+		mutually_exclusive = { focus = PAR_remembrance  } mutually_exclusive = { focus = PAR_rebuild_the_kingdom  }
 	}
 
 	#Rebuild The Army
@@ -276,24 +271,6 @@ focus_tree = {
 		add_political_power = 100
 		}
 		prerequisite = { focus = PAR_create_the_velarim_puppet  }
-	}
-
-	#The End Of An Era
-	focus = {
-		id = PAR_the_end_of_an_era
-		icon = GFX_PAR_the_end_of_an_era-646130
-		x = 21
-		y = 4
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-        set_cosmetic_tag =  PAR_liberalist
-		add_political_power = -50
-		add_stability = 0.2
-		}
-		prerequisite = { focus = PAR_the_fall_of_the_king  }
 	}
 
 	#Revitalize Cactus Farms
@@ -1694,425 +1671,6 @@ focus_tree = {
 		prerequisite = { focus = PAR_order_for_liberation  }
 	}
 
-	#Party Projects
-	focus = {
-		id = PAR_party_projects
-		icon = GFX_goal_generic_construct_civ_factory
-		x = 19
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		471 = {
-		add_building_construction = {
-                   type = infrastructure
-                   level = 6
-                   instant_build = yes
-                }
-                add_building_construction = {
-                    type = industrial_complex
-                    level = 2
-                    instant_build = yes
-                }
-		}
-				add_political_power = -50
-		}
-		prerequisite = { focus = PAR_party_time  }
-	}
-
-	#Party Works
-	focus = {
-		id = PAR_party_works
-		icon = GFX_PAR_party_works-645971
-		x = 21
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-        completion_reward = {
-		495 = {
-		add_building_construction = {
-                   type = infrastructure
-                   level = 2
-                   instant_build = yes
-                }
-                add_building_construction = {
-                    type = arms_factory
-                    level = 2 
-                    instant_build = yes
-                }
-		}
-				add_war_support = 0.2
-				add_political_power = -50
-		}
-		prerequisite = { focus = PAR_party_time  }
-	}
-
-	#Campaign To New Comers
-	focus = {
-		id = PAR_campaign_to_new_comers
-		icon = GFX_focus_generic_manpower
-		x = 23
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		    add_stability = -0.3
-			add_war_support = 0.05
-			add_manpower = 15000
-        }
-		prerequisite = { focus = PAR_party_time  }
-	}
-
-	#Start The Party
-	focus = {
-		id = PAR_start_the_party
-		icon = GFX_focus_rom_parties_end
-		x = 21
-		y = 7
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-		    add_stability = 0.1
-			add_war_support = 0.1
-        }
-		prerequisite = { focus = PAR_party_projects  } 
-		prerequisite = { focus = PAR_party_works  } 
-		prerequisite = { focus = PAR_campaign_to_new_comers  }
-	}
-
-	#Finish The City
-	focus = {
-		id = PAR_finish_the_city
-		icon = GFX_goal_continuous_non_factory_construct
-		x = 19
-		y = 8
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			517 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 2
-                   instant_build = yes
-                }
-			}
-        }
-		prerequisite = { focus = PAR_start_the_party  }
-	}
-
-	#Finish The Ports
-	focus = {
-		id = PAR_finish_the_ports
-		icon = GFX_goal_generic_construct_naval_dockyard
-		x = 20
-		y = 9
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_stability = 0.1
-			517 = {
-			add_building_construction = {
-                   type = dockyard
-                   level = 3
-                   instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_finish_the_city  }
-	}
-
-	#Establish Companies
-	focus = {
-		id = PAR_establish_companies
-		icon = GFX_goal_generic_construction
-		x = 18
-		y = 9
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_stability = 0.1
-			517 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 2
-                   instant_build = yes
-                }
-				add_building_construction = {
-                    type = industrial_complex
-                    level = 2
-                    instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_finish_the_city  }
-	}
-
-	#Diplomacy, Trade, Free Markets
-	focus = {
-		id = PAR_diplomacytradefreemarkets
-		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 20
-		y = 10
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.1
-			471 = {
-				add_building_construction = {
-                    type = industrial_complex
-                    level = 2
-                    instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_finish_the_ports  }
-	}
-
-	#Arsenal of Partying
-	focus = {
-		id = PAR_arsenal_of_partying
-		icon = GFX_goal_generic_construct_mil_factory
-		x = 18
-		y = 10
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_war_support = 0.2
-			495 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 2
-                   instant_build = yes
-                }
-				add_building_construction = {
-                    type = arms_factory
-                    level = 2
-                    instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_establish_companies  }
-	}
-
-	#Utilize Nether Teams
-	focus = {
-		id = PAR_utilize_nether_teams
-		icon = GFX_goal_generic_construction2
-		x = 19
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = electronics
-			}
-			add_research_slot = 1
-		}
-		prerequisite = { focus = PAR_diplomacytradefreemarkets  } 
-		prerequisite = { focus = PAR_arsenal_of_partying  }
-	}
-
-	#Expand Cactus Farms
-	focus = {
-		id = PAR_expand_cactus_farms
-		icon = GFX_goal_generic_construct_civilian
-		x = 18
-		y = 12
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			470 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 3
-                   instant_build = yes
-                }
-				add_building_construction = {
-                    type = industrial_complex
-                    level = 3
-                    instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_utilize_nether_teams  }
-	}
-
-	#Diverse Our Industry
-	focus = {
-		id = PAR_diverse_our_industry
-		icon = GFX_focus_generic_industry_3
-		x = 20
-		y = 12
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			495 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 3
-                   instant_build = yes
-                }
-				add_building_construction = {
-                    type = arms_factory
-                    level = 3
-                    instant_build = yes
-                }
-			}
-		}
-		prerequisite = { focus = PAR_utilize_nether_teams  }
-	}
-
-	#Reap The Xp
-	focus = {
-		id = PAR_reap_the_xp
-		icon = GFX_goal_generic_construction
-		x = 18
-		y = 13
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-		    add_war_support = 0.4
-			add_manpower = 25000
-		}
-		prerequisite = { focus = PAR_expand_cactus_farms  }
-	}
-
-	#Unique And Exotic
-	focus = {
-		id = PAR_unique_and_exotic
-		icon = GFX_goal_generic_consumer_goods
-		x = 20
-		y = 13
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-		    add_stability = 0.3
-		}
-		prerequisite = { focus = PAR_diverse_our_industry  }
-	}
-
-	#Ready The World Marshall
-	focus = {
-		id = PAR_ready_the_world_marshall
-		icon = GFX_goal_generic_political_pressure
-		x = 19
-		y = 14
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 250
-		    add_war_support = 0.3
-			add_stability = -0.2
-			add_manpower = 25000
-		}
-		prerequisite = { focus = PAR_reap_the_xp  } 
-		prerequisite = { focus = PAR_unique_and_exotic  }
-	}
-
-	#Defend Free Knowledge
-	focus = {
-		id = PAR_defend_free_knowledge
-		icon = GFX_PAR_defend_free_knowledge-646368
-		x = 25
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = industry
-			}
-        add_political_power = 50
-		add_stability = 0.2
-		}
-		prerequisite = { focus = PAR_party_time  }
-	}
-
-	#Esperanza University Of The Wiki
-	focus = {
-		id = PAR_esperanza_university_of_the_wiki
-		icon = GFX_focus_research
-		x = 25
-		y = 7
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		   add_political_power = -25
-		   add_stability = 0.1
-			add_research_slot = 1
-		}
-		prerequisite = { focus = PAR_defend_free_knowledge  }
-	}
-
-	#Prepare Our Custom Brews
-	focus = {
-		id = PAR_prepare_our_custom_brews
-		icon = GFX_focus_research2
-		x = 25
-		y = 8
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-		    add_war_support = 0.3
-			add_stability = -0.2
-			add_manpower = 1500
-		}
-		prerequisite = { focus = PAR_esperanza_university_of_the_wiki  }
-	}
-
 	#Remembrance
 	focus = {
 		id = PAR_remembrance
@@ -2128,7 +1686,7 @@ focus_tree = {
 			add_stability = 0.05
 		}
 		mutually_exclusive = { focus = PAR_rebuild_the_kingdom  } 
-		mutually_exclusive = { focus = PAR_the_fall_of_the_king  }
+		mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
 	}
 
 	#Rebuild The Kingdom
@@ -2146,267 +1704,384 @@ focus_tree = {
 			add_stability = -0.2
 		}
 		mutually_exclusive = { focus = PAR_remembrance  } 
-		mutually_exclusive = { focus = PAR_the_fall_of_the_king  }
+		mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
 	}
-
-	#Party Time
+	
+	#Penguin's People's Movement
 	focus = {
-		id = PAR_party_time
-		icon = GFX_PAR_party_time-757613
-		x = 21
-		y = 5
-		cost = 1
+		id = PAR_penguinspeoplesmovement
+		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		x = 22
+		y = 6
+		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-		add_political_power = -50
-		add_stability = 0.4
-		add_war_support = -0.3
-		add_popularity = { ideology = liberalist popularity = .85 }
-		 set_party_rule = {
-            ideology = liberalist
-            desc = TAG_my_rule_description
-			}
-			set_politics = {
-            ruling_party = liberalist
-            elections_allowed = no
-            last_election = "1935.12.17"
-            election_frequency = 0
-          }
-		}
-		prerequisite = { focus = PAR_the_end_of_an_era  }
+		prerequisite = { focus = PAR_a_new_provincial_leadership  }
 	}
 
-	#The Gertek Menace
+	#The Valdecruz Uprising
 	focus = {
-		id = PAR_the_gertek_menace
-		icon = GFX_focus_RAJ_lions_of_the_great_war
-		x = 23
+		id = PAR_the_valdecruz_uprising
+		icon = GFX_PAR_the_valdecruz_uprising-646246
+		x = 20
+		y = 7
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_penguinspeoplesmovement  }
+	}
+
+	#The Valdecruz Massacre
+	focus = {
+		id = PAR_the_valdecruz_massacre
+		icon = GFX_PAR_the_valdecruz_massacre-646325
+		x = 22
 		y = 8
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        create_wargoal = {
-            target = GEH
-            type = take_state_focus
-            generator = { 123 }
-        }
-		}
-		prerequisite = { focus = PAR_start_the_party  }
+		prerequisite = { focus = PAR_the_valdecruz_uprising  }
 	}
 
-	#Fortify the border
+	#The Trial of Penguin
 	focus = {
-		id = PAR_fortify_the_border
-		icon = GFX_goal_generic_fortify_city
-		x = 22
+		id = PAR_the_trial_of_penguin
+		icon = GFX_PAR_the_trial_of_penguin-645909
+		x = 21
 		y = 9
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-			470 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 3
-                   instant_build = yes
-                }
-			}
-			add_war_support = 0.1
-			add_manpower = 25000
-			}
-		prerequisite = { focus = PAR_the_gertek_menace  }
+		prerequisite = { focus = PAR_the_valdecruz_massacre  }
 	}
 
-	#Ready the reserves
+	#The Grand Valdecruz Project
 	focus = {
-		id = PAR_ready_the_reserves
-		icon = GFX_goal_generic_army_artillery2
-		x = 22
-		y = 10
+		id = PAR_the_grand_valdecruz_project
+		icon = GFX_PAR_the_grand_valdecruz_project-645939
+		x = 21
+		y = 18
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-			add_war_support = 0.1
-			add_manpower = 25000
-			}
-		prerequisite = { focus = PAR_fortify_the_border  }
+		prerequisite = { focus = PAR_thepeopleshousinginitiative  } prerequisite = { focus = PAR_a_new_industrial_foundation  }
 	}
 
-	#The Carnage of Auteburo
+	#Expanding National Infrastructure
 	focus = {
-		id = PAR_the_carnage_of_auteburo
-		icon = GFX_PAR_the_carnage_of_auteburo-646325
-		x = 24
-		y = 9
+		id = PAR_expanding_national_infrastructure
+		icon = GFX_PAR_expanding_national_infrastructure-645991
+		x = 21
+		y = 21
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        create_wargoal = {
-            target = ZAM
-            type = take_state_focus
-            generator = { 123 }
-        }
-		}
-		prerequisite = { focus = PAR_the_gertek_menace  }
+		prerequisite = { focus = PAR_national_economic_coordination  } prerequisite = { focus = PAR_a_collective_industrial_economy  }
 	}
 
-	#The old fort, my home!
+	#Scientific Advancement
 	focus = {
-		id = PAR_theoldfortmyhome
-		icon = GFX_goal_generic_construct_civ_factory
-		x = 24
-		y = 10
+		id = PAR_scientific_advancement
+		icon = GFX_PAR_scientific_advancement-646327
+		x = 27
+		y = 21
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-		    add_stability = -0.2
-			add_war_support = 0.3
-			add_manpower = 15000
-        }
-		prerequisite = { focus = PAR_the_carnage_of_auteburo  }
+		prerequisite = { focus = PAR_a_collective_industrial_economy  }
 	}
 
-	#Aberration strikes!
+	#The Valdecruz Development Project
 	focus = {
-		id = PAR_aberrationstrikes
-		icon = GFX_focus_generic_strike_at_democracy1
-		x = 23
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_war_support = 0.3
-			add_manpower = 35000
-			add_political_power = 100
-			}
-		prerequisite = { focus = PAR_ready_the_reserves  } 
-		prerequisite = { focus = PAR_theoldfortmyhome  }
-	}
-
-	#Dont let up
-	focus = {
-		id = PAR_dont_let_up
-		icon = GFX_goal_generic_military_deal
-		x = 22
-		y = 12
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		    add_stability = -0.15
-			add_war_support = 0.3
-			add_manpower = 35000
-			add_political_power = -50
-        }
-		prerequisite = { focus = PAR_aberrationstrikes  }
-	}
-
-	#Our Victory
-	focus = {
-		id = PAR_our_victory
-		icon = GFX_PAR_our_victory-645990
-		x = 24
-		y = 13
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-		    add_stability = 0.1
-			add_manpower = 1500
-			add_political_power = 50
-        }
-		prerequisite = { focus = PAR_dont_let_up  }
-	}
-
-	#The Fate
-	focus = {
-		id = PAR_the_fate
-		icon = GFX_PAR_the_fate-412
-		x = 22
+		id = PAR_the_valdecruz_development_project
+		icon = GFX_PAR_the_valdecruz_development_project-645906
+		x = 21
 		y = 14
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        create_wargoal = {
-            target = QYN
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = VEA
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = ERI
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = COV
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = LAV
-            type = take_state_focus
-            generator = { 123 }
-        }
-		add_manpower = 15000
-		add_political_power = 100
-		}
-		prerequisite = { focus = PAR_our_victory  }
+		prerequisite = { focus = PAR_the_new_national_direction  } prerequisite = { focus = PAR_thepeoplesadministration  }
 	}
 
-	#Our Dream
+	#A New Provincial Leadership
 	focus = {
-		id = PAR_our_dream
-		icon = GFX_focus_GRE_reviving_the_double_headed_eagle
+		id = PAR_a_new_provincial_leadership
+		icon = GFX_goal_unknown
+		x = 20
+		y = 5
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_legacy_of_valdecruz  }
+	}
+
+	#The Legacy of Valdecruz
+	focus = {
+		id = PAR_the_legacy_of_valdecruz
+		icon = GFX_goal_unknown
+		x = 22
+		y = 4
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_thepeoplesdiscontent  }
+	}
+
+	#Negotiations with the Crown
+	focus = {
+		id = PAR_negotiations_with_the_crown
+		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		x = 19
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_trial_of_penguin  }
+	}
+
+	#Monumental Construction
+	focus = {
+		id = PAR_monumental_construction
+		icon = GFX_PAR_monumental_construction-262112
+		x = 18
+		y = 16
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_city_for_the_people  }
+	}
+
+	#A City for the People
+	focus = {
+		id = PAR_a_city_for_the_people
+		icon = GFX_goal_generic_soviet_construction
+		x = 19
+		y = 15
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_valdecruz_development_project  }
+	}
+
+	#Modernizing the Province
+	focus = {
+		id = PAR_modernizing_the_province
+		icon = GFX_PAR_modernizing_the_province-645960
+		x = 24
+		y = 16
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_industrial_districts  }
+	}
+
+	#The People's Housing Initiative
+	focus = {
+		id = PAR_thepeopleshousinginitiative
+		icon = GFX_PAR_thepeopleshousinginitiative-645953
+		x = 23
+		y = 17
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_modernizing_the_province  }
+	}
+
+	#The New National Direction
+	focus = {
+		id = PAR_the_new_national_direction
+		icon = GFX_PAR_the_new_national_direction-645473
+		x = 23
+		y = 13
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_united_kingdom  }
+	}
+
+	#A Compromise for Paraíso
+	focus = {
+		id = PAR_acompromiseforparaiso
+		icon = GFX_focus_generic_soviet_politics
+		x = 23
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_trial_of_penguin  }
+	}
+
+	#A New Industrial Foundation
+	focus = {
+		id = PAR_a_new_industrial_foundation
+		icon = GFX_goal_generic_military_deal
+		x = 19
+		y = 17
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_monumental_construction  }
+	}
+
+	#The Neo-Utopia of Valdecruz
+	focus = {
+		id = PAR_the_neoutopia_of_valdecruz
+		icon = GFX_goal_unknown
+		x = 21
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_grand_valdecruz_project  }
+	}
+
+	#National Economic Coordination
+	focus = {
+		id = PAR_national_economic_coordination
+		icon = GFX_goal_generic_improve_relations
+		x = 18
+		y = 20
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_neoutopia_of_valdecruz  }
+	}
+
+	#The Communist Monarchy
+	focus = {
+		id = PAR_the_communist_monarchy
+		icon = GFX_PAR_the_communist_monarchy-262130
+		x = 21
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_acompromiseforparaiso  } prerequisite = { focus = PAR_negotiations_with_the_crown  }
+	}
+
+	#The People's Administration
+	focus = {
+		id = PAR_thepeoplesadministration
+		icon = GFX_PAR_thepeoplesadministration-426
+		x = 19
+		y = 13
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_united_kingdom  }
+	}
+
+	#The Industrial Districts
+	focus = {
+		id = PAR_the_industrial_districts
+		icon = GFX_focus_generic_treaty
 		x = 23
 		y = 15
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-	    add_political_power = 150
-		add_manpower = 1500
-		add_war_support = 0.3
-		set_cosmetic_tag =  PAR_centrist
-		set_politics = {
-            ruling_party = centrist
-            elections_allowed = no
-            last_election = "1935.12.17"
-            election_frequency = 0
-          }
+		prerequisite = { focus = PAR_the_valdecruz_development_project  }
+	}
+
+	#A Collective Industrial Economy
+	focus = {
+		id = PAR_a_collective_industrial_economy
+		icon = GFX_PAR_a_collective_industrial_economy-645960
+		x = 24
+		y = 20
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
 		}
-		available = {
-			controls_state = 483 #Velarim Capital
-			controls_state = 408 #Gertek Capital
-			controls_state = 505 #Zamotz Capital
-			controls_state = 403 #Las Vides Capital
-			controls_state = 347 #Maharia Capital
-			controls_state = 322 #Covania Capital
-			controls_state = 547 #Qynthos-Centuria Capital
+		prerequisite = { focus = PAR_the_neoutopia_of_valdecruz  }
+	}
+
+	#Educating the Next Generation
+	focus = {
+		id = PAR_educating_the_next_generation
+		icon = GFX_PAR_educating_the_next_generation-646119
+		x = 27
+		y = 22
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = PAR_the_fate  }
+		prerequisite = { focus = PAR_scientific_advancement  }
+	}
+
+	#The Treasury Runs Dry
+	focus = {
+		id = PAR_the_treasury_runs_dry
+		icon = GFX_PAR_the_treasury_runs_dry-645454
+		x = 21
+		y = 23
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_expanding_national_infrastructure  }
+	}
+
+	#The Great Paraíso Famine
+	focus = {
+		id = PAR_thegreatparaisofamine
+		icon = GFX_PAR_thegreatparaisofamine-646001
+		x = 21
+		y = 25
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_an_unfinished_dream  }
+	}
+
+	#An Unfinished Dream
+	focus = {
+		id = PAR_an_unfinished_dream
+		icon = GFX_PAR_an_unfinished_dream-646082
+		x = 19
+		y = 24
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_treasury_runs_dry  }
+	}
+
+	#A United Kingdom
+	focus = {
+		id = PAR_a_united_kingdom
+		icon = GFX_PAR_a_united_kingdom-262127
+		x = 21
+		y = 12
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_communist_monarchy  }
 	}
 
 }
