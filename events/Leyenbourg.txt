@@ -8,18 +8,15 @@ country_event = {
 	picture = GFX_tim_retires
 	
 	is_triggered_only = yes
+	fire_only_once = yes 
 
-	mean_time_to_happen = { days = 10 }
 	option = {
 		name = tim_retires.1.a
 		trigger = {
 			
 		}
-		ai_chance = { factor = 100 }
+		ai_chance = { base = 1 }
 		retire_character = LEY_tim
-		hidden_effect = {
-			
-		}
 	}
 }
 
@@ -32,13 +29,12 @@ country_event = {
 	
 	is_triggered_only = yes
 
-	mean_time_to_happen = { days = 5 }
 	option = {
 		name = herrschers_bestimmung.1.a
 		trigger = {
 			
 		}
-		ai_chance = { factor = 99 }
+		ai_chance = { base = 99 }
 		add_ideas = herrschers_bestimmung
 		hidden_effect = {
 			
@@ -49,7 +45,7 @@ country_event = {
 		trigger = {
 			
 		}
-		ai_chance = { factor = 1 }
+		ai_chance = { base = 1 }
 		retire_character = LEY_gottfried_sarkowa
 		hidden_effect = {
 			
@@ -66,7 +62,6 @@ country_event = {
 	
 	is_triggered_only = yes
 
-	mean_time_to_happen = { days = 5 }
 	option = {
 		name = reichstag_regulations.1.a
 		trigger = {

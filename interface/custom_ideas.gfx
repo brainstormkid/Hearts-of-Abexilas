@@ -297,6 +297,11 @@ spriteTypes = {
 ##### Leyenbourg
 
 	SpriteType = {
+	name = "GFX_idea_the_duchy_reborn"
+	texturefile = "gfx/interface/ideas/idea_the_duchy_reborn.dds"
+	}
+
+	SpriteType = {
 	name = "GFX_idea_provisional_government"
 	texturefile = "gfx/interface/ideas/idea_provisional_government.dds"
 	}

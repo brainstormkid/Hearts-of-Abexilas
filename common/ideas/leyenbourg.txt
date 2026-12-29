@@ -23,9 +23,9 @@ ideas = {
 				original_tag = LEY
 			}
 
-			#visible = {
-			#	has_completed_focus = future
-			#}
+			visible = {
+				has_completed_focus = LEY_the_royal_leyenbourgian_railway_company
+			}
 			
 			cost = 150
 
@@ -149,11 +149,8 @@ ideas = {
 			available = {
 			}
 			
-			#cancel = {
-			#	has_completed_focus = LEY_the_duchy_reborn
-			#	has_completed_focus = LEY_accelerationist_takeover
-			#	has_completed_focus = LEY_the_first_republic
-			#}
+			cancel = {
+			}
 			
 			allowed_civil_war = {
 			always = yes
@@ -163,8 +160,51 @@ ideas = {
 				stability_factor = -0.1
 				war_support_factor = -0.1
 				conscription_factor = -0.03
+			}
 		}
-	}
+		provisional_government_1 = {
+			picture = provisional_government
+			allowed = {
+				TAG = LEY
+			}
+			
+			available = {
+			}
+			
+			cancel = {
+			}
+			
+			allowed_civil_war = {
+			always = yes
+			}
+			
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.10
+				conscription_factor = -0.03
+			}
+		}
+		provisional_government_2 = {
+			picture = provisional_government
+			allowed = {
+				TAG = LEY
+			}
+			
+			available = {
+			}
+			
+			cancel = {
+			}
+			
+			allowed_civil_war = {
+			always = yes
+			}
+			
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+			}
+		}
 		father_of_railways = {
 			picture = father_of_railways
 			allowed = {
@@ -240,6 +280,31 @@ ideas = {
 				conscription_factor = +0.01
 				consumer_goods_factor = -0.01
 				army_core_defence_factor = 0.05
+		}
+	}
+	the_duchy_reborn = {
+		picture = the_duchy_reborn
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		
+		cancel = {
+		}
+		
+		allowed_civil_war = {
+		always = yes
+		}
+			
+		modifier = {
+			political_power_gain = +0.05
+			war_support_factor = +0.05
+			party_popularity_stability_factor = 0.1
+			army_intel_to_others = -10
+			command_power_gain = +0.1
+			stability_factor = +0.05
 		}
 	}
 	herrschers_bestimmung = {
@@ -436,9 +501,28 @@ ideas = {
 			}
 			
 			modifier = {
-				production_speed_buildings_factor = 0.08
-				production_speed_industrial_complex_factor = 0.1
-				production_cost_industrial_complex_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				production_speed_industrial_complex_factor = 0.10
+			}
+	}
+	increased_valandious_spending = {
+		picture = from_rubble_to_gold
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		cancel = {
+			}
+			
+		allowed_civil_war = {
+		always = yes
+		}
+		
+		modifier = {
+			consumer_goods_factor = +0.10
+			production_speed_industrial_complex_factor = 0.20
 		}
 	}
 	the_white_capital = {

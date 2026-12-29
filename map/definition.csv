@@ -15337,7 +15337,7 @@
 15336;232;74;208;land;true;marsh;1
 15337;140;201;226;land;true;plains;1
 15338;247;154;194;land;true;urban;1
-15339;253;209;160;land;true;hills;1
+15339;253;209;160;land;true;urban;1
 15340;252;211;244;land;true;hills;1
 15341;245;91;185;land;true;hills;1
 15342;153;216;207;land;true;hills;1
@@ -15349,7 +15349,7 @@
 15348;178;234;142;land;true;hills;1
 15349;117;224;238;land;true;hills;1
 15350;242;193;251;land;true;hills;1
-15351;121;195;229;land;true;hills;1
+15351;121;195;229;land;true;plains;1
 15352;190;205;111;land;true;hills;1
 15353;28;8;38;sea;false;ocean;0
 15354;25;35;11;sea;true;ocean;0

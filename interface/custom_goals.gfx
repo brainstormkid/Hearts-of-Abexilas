@@ -79,17 +79,17 @@ spriteTypes = {	##Icon For:
 # Leyenbourg
 spriteTypes = {	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_social_party_of_leyenbourg-427"
-		texturefile = "gfx/interface/goals/GFX_LEY_social_party_of_leyenbourg-427.dds"
+		name = "GFX_LEY_the_duchy_reborn-923607"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_duchy_reborn-923607.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_social_party_of_leyenbourg-427_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_social_party_of_leyenbourg-427.dds"
+		name = "GFX_LEY_the_duchy_reborn-923607_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_duchy_reborn-923607.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_social_party_of_leyenbourg-427.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_duchy_reborn-923607.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -101,7 +101,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_social_party_of_leyenbourg-427.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_duchy_reborn-923607.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -117,17 +117,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_continental_alliance-645591"
-		texturefile = "gfx/interface/goals/GFX_LEY_continental_alliance-645591.dds"
+		name = "GFX_LEY_alliance_of_neutrality-646378"
+		texturefile = "gfx/interface/goals/GFX_LEY_alliance_of_neutrality-646378.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_continental_alliance-645591_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_continental_alliance-645591.dds"
+		name = "GFX_LEY_alliance_of_neutrality-646378_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_alliance_of_neutrality-646378.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_continental_alliance-645591.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_alliance_of_neutrality-646378.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -139,7 +139,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_continental_alliance-645591.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_alliance_of_neutrality-646378.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -155,17 +155,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_new_attempts-270"
-		texturefile = "gfx/interface/goals/GFX_LEY_new_attempts-270.dds"
+		name = "GFX_LEY_valandious_investment-645974"
+		texturefile = "gfx/interface/goals/GFX_LEY_valandious_investment-645974.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_new_attempts-270_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_new_attempts-270.dds"
+		name = "GFX_LEY_valandious_investment-645974_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_valandious_investment-645974.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_new_attempts-270.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_valandious_investment-645974.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -177,7 +177,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_new_attempts-270.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_valandious_investment-645974.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -193,17 +193,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_modernization_efforts-645960"
-		texturefile = "gfx/interface/goals/GFX_LEY_modernization_efforts-645960.dds"
+		name = "GFX_LEY_talks_with_tandong-645940"
+		texturefile = "gfx/interface/goals/GFX_LEY_talks_with_tandong-645940.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_modernization_efforts-645960_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_modernization_efforts-645960.dds"
+		name = "GFX_LEY_talks_with_tandong-645940_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_talks_with_tandong-645940.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_modernization_efforts-645960.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_talks_with_tandong-645940.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -215,7 +215,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_modernization_efforts-645960.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_talks_with_tandong-645940.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -231,17 +231,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_the_leyenbourgian_council-646365"
-		texturefile = "gfx/interface/goals/GFX_LEY_the_leyenbourgian_council-646365.dds"
+		name = "GFX_LEY_leithia_investment-645977"
+		texturefile = "gfx/interface/goals/GFX_LEY_leithia_investment-645977.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_the_leyenbourgian_council-646365_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_the_leyenbourgian_council-646365.dds"
+		name = "GFX_LEY_leithia_investment-645977_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_leithia_investment-645977.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_leyenbourgian_council-646365.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leithia_investment-645977.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -253,7 +253,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_leyenbourgian_council-646365.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leithia_investment-645977.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -269,17 +269,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_return_to_the_diarchy-645781"
-		texturefile = "gfx/interface/goals/GFX_LEY_return_to_the_diarchy-645781.dds"
+		name = "GFX_LEY_smelters_for_ages-923612"
+		texturefile = "gfx/interface/goals/GFX_LEY_smelters_for_ages-923612.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_return_to_the_diarchy-645781_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_return_to_the_diarchy-645781.dds"
+		name = "GFX_LEY_smelters_for_ages-923612_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_smelters_for_ages-923612.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_return_to_the_diarchy-645781.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_smelters_for_ages-923612.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -291,7 +291,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_return_to_the_diarchy-645781.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_smelters_for_ages-923612.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -307,17 +307,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_reunite_what_was_once_ours-645990"
-		texturefile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+		name = "GFX_LEY_the_royal_leyenbourgian_railway_company-262120"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_royal_leyenbourgian_railway_company-262120.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_reunite_what_was_once_ours-645990_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+		name = "GFX_LEY_the_royal_leyenbourgian_railway_company-262120_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_royal_leyenbourgian_railway_company-262120.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_royal_leyenbourgian_railway_company-262120.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -329,7 +329,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_royal_leyenbourgian_railway_company-262120.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -345,17 +345,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_bring_back_old_oceanum_leaders-262076"
-		texturefile = "gfx/interface/goals/GFX_LEY_bring_back_old_oceanum_leaders-262076.dds"
+		name = "GFX_LEY_the_white_tower_of_leyenbourg-923608"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_white_tower_of_leyenbourg-923608.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_bring_back_old_oceanum_leaders-262076_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_bring_back_old_oceanum_leaders-262076.dds"
+		name = "GFX_LEY_the_white_tower_of_leyenbourg-923608_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_white_tower_of_leyenbourg-923608.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_bring_back_old_oceanum_leaders-262076.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_white_tower_of_leyenbourg-923608.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -367,7 +367,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_bring_back_old_oceanum_leaders-262076.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_white_tower_of_leyenbourg-923608.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -383,17 +383,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_dissolve_the_parlament-646327"
-		texturefile = "gfx/interface/goals/GFX_LEY_dissolve_the_parlament-646327.dds"
+		name = "GFX_LEY_restabilize_the_economy-923610"
+		texturefile = "gfx/interface/goals/GFX_LEY_restabilize_the_economy-923610.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_dissolve_the_parlament-646327_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_dissolve_the_parlament-646327.dds"
+		name = "GFX_LEY_restabilize_the_economy-923610_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_restabilize_the_economy-923610.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_dissolve_the_parlament-646327.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_restabilize_the_economy-923610.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -405,7 +405,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_dissolve_the_parlament-646327.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_restabilize_the_economy-923610.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -421,17 +421,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_military_in_charge-645957"
-		texturefile = "gfx/interface/goals/GFX_LEY_military_in_charge-645957.dds"
+		name = "GFX_LEY_return_of_the_diarchy-645781"
+		texturefile = "gfx/interface/goals/GFX_LEY_return_of_the_diarchy-645781.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_military_in_charge-645957_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_military_in_charge-645957.dds"
+		name = "GFX_LEY_return_of_the_diarchy-645781_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_return_of_the_diarchy-645781.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_military_in_charge-645957.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_return_of_the_diarchy-645781.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -443,7 +443,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_military_in_charge-645957.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_return_of_the_diarchy-645781.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -459,17 +459,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_strength_the_parliament-645772"
-		texturefile = "gfx/interface/goals/GFX_LEY_strength_the_parliament-645772.dds"
+		name = "GFX_LEY_watch_to_the_east-412"
+		texturefile = "gfx/interface/goals/GFX_LEY_watch_to_the_east-412.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_strength_the_parliament-645772_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_strength_the_parliament-645772.dds"
+		name = "GFX_LEY_watch_to_the_east-412_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_watch_to_the_east-412.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_strength_the_parliament-645772.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_watch_to_the_east-412.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -481,7 +481,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_strength_the_parliament-645772.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_watch_to_the_east-412.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -497,17 +497,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_reform_the_reichstag-645493"
-		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_reichstag-645493.dds"
+		name = "GFX_LEY_bring_back_francis_regulus_ii-646133"
+		texturefile = "gfx/interface/goals/GFX_LEY_bring_back_francis_regulus_ii-646133.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_reform_the_reichstag-645493_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_reichstag-645493.dds"
+		name = "GFX_LEY_bring_back_francis_regulus_ii-646133_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_bring_back_francis_regulus_ii-646133.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_reichstag-645493.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_bring_back_francis_regulus_ii-646133.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -519,7 +519,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_reichstag-645493.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_bring_back_francis_regulus_ii-646133.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -535,17 +535,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_strengthen_the_industry-645960"
-		texturefile = "gfx/interface/goals/GFX_LEY_strengthen_the_industry-645960.dds"
+		name = "GFX_LEY_reform_the_old_administrations-645939"
+		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_old_administrations-645939.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_strengthen_the_industry-645960_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_strengthen_the_industry-645960.dds"
+		name = "GFX_LEY_reform_the_old_administrations-645939_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_old_administrations-645939.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_strengthen_the_industry-645960.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_old_administrations-645939.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -557,7 +557,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_strengthen_the_industry-645960.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_old_administrations-645939.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -573,17 +573,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_focus_on_equality-646001"
-		texturefile = "gfx/interface/goals/GFX_LEY_focus_on_equality-646001.dds"
+		name = "GFX_LEY_mechanized_army_efforts-645987"
+		texturefile = "gfx/interface/goals/GFX_LEY_mechanized_army_efforts-645987.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_focus_on_equality-646001_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_focus_on_equality-646001.dds"
+		name = "GFX_LEY_mechanized_army_efforts-645987_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_mechanized_army_efforts-645987.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_focus_on_equality-646001.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_mechanized_army_efforts-645987.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -595,7 +595,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_focus_on_equality-646001.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_mechanized_army_efforts-645987.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -611,17 +611,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_operation_atlas-646157"
-		texturefile = "gfx/interface/goals/GFX_LEY_operation_atlas-646157.dds"
+		name = "GFX_LEY_university_of_leyenbourg-645993"
+		texturefile = "gfx/interface/goals/GFX_LEY_university_of_leyenbourg-645993.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_operation_atlas-646157_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_operation_atlas-646157.dds"
+		name = "GFX_LEY_university_of_leyenbourg-645993_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_university_of_leyenbourg-645993.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_operation_atlas-646157.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_university_of_leyenbourg-645993.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -633,7 +633,45 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_operation_atlas-646157.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_university_of_leyenbourg-645993.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_sign_the_constitution-923605"
+		texturefile = "gfx/interface/goals/GFX_LEY_sign_the_constitution-923605.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_sign_the_constitution-923605_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_sign_the_constitution-923605.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_sign_the_constitution-923605.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_sign_the_constitution-923605.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -687,6 +725,82 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
+		name = "GFX_LEY_focus_on_plane_development-645908"
+		texturefile = "gfx/interface/goals/GFX_LEY_focus_on_plane_development-645908.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_focus_on_plane_development-645908_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_focus_on_plane_development-645908.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_focus_on_plane_development-645908.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_focus_on_plane_development-645908.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_antiair-646319"
+		texturefile = "gfx/interface/goals/GFX_LEY_antiair-646319.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_antiair-646319_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_antiair-646319.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_antiair-646319.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_antiair-646319.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
 		name = "GFX_LEY_aerial_bombardment-646323"
 		texturefile = "gfx/interface/goals/GFX_LEY_aerial_bombardment-646323.dds"
 	}
@@ -725,17 +839,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_LEY_the_concordian_fleet-646231"
-		texturefile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-646231.dds"
+		name = "GFX_LEY_the_concordian_fleet-645955"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-645955.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_LEY_the_concordian_fleet-646231_shine"
-		texturefile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-646231.dds"
+		name = "GFX_LEY_the_concordian_fleet-645955_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-645955.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-646231.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-645955.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -747,7 +861,805 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-646231.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_concordian_fleet-645955.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_leyenbourgian_ports-646302"
+		texturefile = "gfx/interface/goals/GFX_LEY_leyenbourgian_ports-646302.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_leyenbourgian_ports-646302_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_leyenbourgian_ports-646302.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leyenbourgian_ports-646302.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leyenbourgian_ports-646302.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_the_black_rose_project-646206"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_black_rose_project-646206.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_the_black_rose_project-646206_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_black_rose_project-646206.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_black_rose_project-646206.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_black_rose_project-646206.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_ors_railways-645972"
+		texturefile = "gfx/interface/goals/GFX_LEY_ors_railways-645972.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_ors_railways-645972_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_ors_railways-645972.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_ors_railways-645972.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_ors_railways-645972.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_opera_leyenbourg-923609"
+		texturefile = "gfx/interface/goals/GFX_LEY_opera_leyenbourg-923609.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_opera_leyenbourg-923609_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_opera_leyenbourg-923609.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_opera_leyenbourg-923609.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_opera_leyenbourg-923609.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_reform_the_landstag-923606"
+		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_landstag-923606.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_reform_the_landstag-923606_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_reform_the_landstag-923606.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_landstag-923606.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reform_the_landstag-923606.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_strength_in_the_monarchy-646002"
+		texturefile = "gfx/interface/goals/GFX_LEY_strength_in_the_monarchy-646002.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_strength_in_the_monarchy-646002_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_strength_in_the_monarchy-646002.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_strength_in_the_monarchy-646002.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_strength_in_the_monarchy-646002.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_reunite_what_was_once_ours-645990"
+		texturefile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_reunite_what_was_once_ours-645990_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_reunite_what_was_once_ours-645990.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_the_old_generals-645838"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_old_generals-645838.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_the_old_generals-645838_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_the_old_generals-645838.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_old_generals-645838.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_the_old_generals-645838.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_standing_force-262089"
+		texturefile = "gfx/interface/goals/GFX_LEY_standing_force-262089.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_standing_force-262089_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_standing_force-262089.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_standing_force-262089.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_standing_force-262089.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_a_new_protector-645617"
+		texturefile = "gfx/interface/goals/GFX_LEY_a_new_protector-645617.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_a_new_protector-645617_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_a_new_protector-645617.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_a_new_protector-645617.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_a_new_protector-645617.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_profit_off_of_the_worlds_fault-923611"
+		texturefile = "gfx/interface/goals/GFX_LEY_profit_off_of_the_worlds_fault-923611.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_profit_off_of_the_worlds_fault-923611_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_profit_off_of_the_worlds_fault-923611.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_profit_off_of_the_worlds_fault-923611.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_profit_off_of_the_worlds_fault-923611.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_leyenbourg_on_all_fronts-646159"
+		texturefile = "gfx/interface/goals/GFX_LEY_leyenbourg_on_all_fronts-646159.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_leyenbourg_on_all_fronts-646159_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_leyenbourg_on_all_fronts-646159.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leyenbourg_on_all_fronts-646159.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_leyenbourg_on_all_fronts-646159.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_military_in_the_shade-646189"
+		texturefile = "gfx/interface/goals/GFX_LEY_military_in_the_shade-646189.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_military_in_the_shade-646189_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_military_in_the_shade-646189.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_military_in_the_shade-646189.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_military_in_the_shade-646189.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_rat_out_the_snakes-262087"
+		texturefile = "gfx/interface/goals/GFX_LEY_rat_out_the_snakes-262087.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_rat_out_the_snakes-262087_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_rat_out_the_snakes-262087.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_rat_out_the_snakes-262087.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_rat_out_the_snakes-262087.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_form_the_striped_hands-645980"
+		texturefile = "gfx/interface/goals/GFX_LEY_form_the_striped_hands-645980.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_form_the_striped_hands-645980_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_form_the_striped_hands-645980.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_form_the_striped_hands-645980.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_form_the_striped_hands-645980.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_long_live_the_republic-645471"
+		texturefile = "gfx/interface/goals/GFX_LEY_long_live_the_republic-645471.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_long_live_the_republic-645471_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_long_live_the_republic-645471.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_long_live_the_republic-645471.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_long_live_the_republic-645471.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_projectsuddland-645464"
+		texturefile = "gfx/interface/goals/GFX_LEY_projectsuddland-645464.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_projectsuddland-645464_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_projectsuddland-645464.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_projectsuddland-645464.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_projectsuddland-645464.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_development_of_novaryken-646046"
+		texturefile = "gfx/interface/goals/GFX_LEY_development_of_novaryken-646046.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_development_of_novaryken-646046_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_development_of_novaryken-646046.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_development_of_novaryken-646046.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_development_of_novaryken-646046.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_eastern_new_port-646302"
+		texturefile = "gfx/interface/goals/GFX_LEY_eastern_new_port-646302.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_eastern_new_port-646302_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_eastern_new_port-646302.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_eastern_new_port-646302.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_eastern_new_port-646302.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_national_autarky-645976"
+		texturefile = "gfx/interface/goals/GFX_LEY_national_autarky-645976.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_national_autarky-645976_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_national_autarky-645976.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_national_autarky-645976.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_national_autarky-645976.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_LEY_projectatlas-646157"
+		texturefile = "gfx/interface/goals/GFX_LEY_projectatlas-646157.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_LEY_projectatlas-646157_shine"
+		texturefile = "gfx/interface/goals/GFX_LEY_projectatlas-646157.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_projectatlas-646157.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_LEY_projectatlas-646157.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no

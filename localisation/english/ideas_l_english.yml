@@ -98,6 +98,10 @@
 # Leyenbourg ideas
  provisional_government:0 "Provisional Government"
  provisional_government_desc:0 "After the Collapse of the Kingdom of Telùne the Duchy of Leyenbourg was left in shambles, with many of it former leaders gone so its stability. A small provisional government is now in charge of the parliament"
+ provisional_government_1:0 "Developing Provisional Government"
+ provisional_government_1_desc:0 "With the first steps towards recovery we are looking to restabilize the nation and government further."
+ provisional_government_2:0 "Restructured Provisional Government"
+ provisional_government_2_desc:0 "Our provisional government has been restructured allowing us to final take the first steps towards reforming a stable and functional government."
  father_of_railways:0 "Father of Railways"
  father_of_railways_desc:0 "It is to be told the first modern railway was constructed here."
  imperial_capital:0 "Imperial Capital"
@@ -126,6 +130,10 @@
  the_white_capital_desc:0 "Flourishing Capital of Leyenbourg-City is the regional hub of arts and architecture and beyond that it has been proofen to withstand even the greatest of disasters."
  nova_ryken_autonomy:0 "Nova-Ryken Autonomy"
  nova_ryken_autonomy_desc:0 "After the fall of Telúne the provinces of Nova-Ryken established themselves as a seperate entity next to Leyenbourg. This is causing us major problems in our diplomatic and internal situation."
+ increased_valandious_spending:0 "Increased Valandious Spendings"
+ increased_valandious_spending_desc:0 "Our current agenda of increased Valandious investments is helping us boost construction speed. Though it is a burdon on our economy we hope that it will help us grow."
+ the_duchy_reborn:0 "The Duchy Reborn"
+ the_duchy_reborn_desc:0 "The Leyenbourg Duchy has been officially reestablished. This change has brought security back into our borders and will support our future growth even more"
  ### LEY Companies
  LEY_concordian_armoury:0 "Concordian Armoury"
  LEY_concordian_armoury_desc:0 "The Concordian Armoury, founded in 1778, has supplied Leyenbourg in the past with various goods for war. Now, following its revival, it will resupply the army once more."

@@ -1,6 +1,6 @@
 focus_tree = {
-	id = ley_focus_tree
-	continuous_focus_position = { x = -40 y = 1700 } 
+	id = ley-focus
+	continuous_focus_position = { x = -40 y = 920 } 
 	country = {
 		factor = 0
 		modifier = {
@@ -8,1069 +8,1379 @@ focus_tree = {
 			tag = LEY
 		}
 	}
-	#Social Party of Leyenbourg
+	#The Commonwealth Reborn
 	focus = {
-		id = LEY_social_party_of_leyenbourg
-		icon = GFX_LEY_social_party_of_leyenbourg-427
-		x = 8
-		y = 6
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_strength_the_parliament  }
-		mutually_exclusive = { focus = LEY_ocianian_peopls_party  }
-	}
-
-	#Tend to Tandong
-	focus = {
-		id = LEY_tend_to_tandong
-		icon = GFX_focus_generic_diplomatic_treaty
-		x = 1
-		y = 2
-		cost = 2
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_return_to_the_world_stage  }
-		mutually_exclusive = { focus = LEY_tend_to_ertcof  } 
-		mutually_exclusive = { focus = LEY_ally_with_arcael  }
-	}
-	
-	#Sign the Treaty of Leyenbourg
-	focus = {
-		id = LEY_sign_the_treaty_of_leyenbourg
-		icon = GFX_goal_generic_dangerous_deal
-		x = 2
-		y = 3
-		cost = 10
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		available = {
-			has_country_flag = LEY_border_crisis
-		}
-		prerequisite = { focus = LEY_tend_to_tandong  focus = LEY_tend_to_ertcof  focus = LEY_ally_with_arcael }
-	}
-
-	#Secure the Economy
-	focus = {
-		id = LEY_secure_the_economy
-		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 13
-		y = 7
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_military_in_charge  }
-	}
-
-	#Ally with Arcael
-	focus = {
-		id = LEY_ally_with_arcael
-		icon = GFX_focus_generic_coastal_fort
-		x = 3
-		y = 2
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_return_to_the_world_stage  }
-		mutually_exclusive = { focus = LEY_tend_to_ertcof  } 
-		mutually_exclusive = { focus = LEY_tend_to_tandong  }
-		completion_reward = {
-			ARC = { 
-				country_event = {
-					id = Arcael.11
-					days = 1
-				}
-			}
-			hidden_effect = {
-			}
-		}
-	}
-
-	#Suggest the next Summit in Leyenbourg
-	focus = {
-		id = LEY_suggest_the_next_summit_in_leyenbourg
-		icon = GFX_focus_generic_self_management
-		x = 0
-		y = 4
-		cost = 2
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_join_the_cathramis_continetal_hub  }
-	}
-
-	#Join the Cathramis Continetal Hub
-	focus = {
-		id = LEY_join_the_cathramis_continetal_hub
-		icon = GFX_goal_generic_national_unity
-		x = 0
-		y = 3
-		cost = 6
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_tend_to_ertcof  focus = LEY_tend_to_tandong focus = LEY_ally_with_arcael  }
-	}
-
-	#Tend to Ertcof
-	focus = {
-		id = LEY_tend_to_ertcof
-		icon = GFX_goal_generic_alliance
-		x = -1
-		y = 2
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_return_to_the_world_stage  }
-		mutually_exclusive = { focus = LEY_ally_with_arcael  }
-		mutually_exclusive = { focus = LEY_tend_to_tandong  }
-	}
-
-	#Return to the World Stage
-	focus = {
-		id = LEY_return_to_the_world_stage
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 1
-		y = 1
-		cost = 1
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = {}
-		completion_reward = {
-			
-			hidden_effect = {
-				ARC = {
-					add_opinion_modifier = {
-						target = LEY
-						modifier = offered_support
-					}
-				}
-				add_opinion_modifier = {
-					target = ARC
-					modifier = offered_support
-				}
-			}
-		}
-	}
-	
-	#Fix the Great Gold Strain
-	focus = {
-		id = LEY_fix_the_great_gold_strain
-		icon = GFX_focus_usa_reestablish_the_gold_standard
-		x = 6
-		y = 0
-		cost = 3
-		seach_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		ai_chance = { factor = 100 }
-		available = {
-			has_idea = economic_collapse
-		}
-		prerequisite = {}
-		completion_reward = {
-			remove_ideas = economic_collapse
-		}
-	}
-
-	#The Duchy Reborn
-	focus = {
-		id = LEY_the_duchy_reborn
-		icon = GFX_focus_hun_elect_a_king
-		x = 8
-		y = 3
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_revisit_old_traditions  }
-		mutually_exclusive = { focus = LEY_the_6th_republic  }
-		completion_reward = {
-			add_political_power = 25
-			add_ideas = glorious_return
-			remove_ideas = provisional_government
-			hidden_effect = {
-				country_event = {
-					id = leyenbourg.7
-					days = 1
-				}
-				add_stability = +0.07
-				add_war_support = +0.04
-				add_popularity = {
-					ideology = monarchist
-					popularity = +0.09
-				}
-				add_popularity = {
-					ideology = radical_socialist
-					popularity = -0.03
-				}
-			}
-		}
-	}
-
-	#Revisit Old Traditions
-	focus = {
-		id = LEY_revisit_old_traditions
-		icon = GFX_focus_generic_monarchy_2
-		x = 8
-		y = 2
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_forming_a_new_government  }
-		mutually_exclusive = { focus = LEY_new_attempts  }
-		completion_reward = {
-			add_political_power = 50
-			add_stability = +0.05
-			hidden_effect = {
-				add_popularity = {
-					ideology = monarchist
-					popularity = +0.08
-				}
-				add_popularity = {
-					ideology = conservatist
-					popularity = +0.03
-				}
-				add_popularity = {
-					ideology = progressivist
-					popularity = +0.03
-				}
-				add_popularity = {
-					ideology = radical_nationalist
-					popularity = +0.03
-				}
-				add_popularity = {
-					ideology = radical_socialist
-					popularity = -0.07
-				}
-			}
-		}
-	}
-
-	#Run for Neutrality
-	focus = {
-		id = LEY_run_for_neutrality
-		icon = GFX_goal_generic_neutrality_focus
-		x = -1
-		y = 5
-		cost = 2
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_suggest_the_next_summit_in_leyenbourg  }
-		mutually_exclusive = { focus = LEY_continental_alliance  }
-	}
-
-	#Focus on keeping good Relations
-	focus = {
-		id = LEY_focus_on_keeping_good_relations
-		icon = GFX_goal_tripartite_pact
-		x = 7
-		y = 5
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_promote_gottfried_sarkowa  }
-		mutually_exclusive = { focus = LEY_return_to_the_diarchy  }
-	}
-
-	#Convince Tandong to release Cortland
-	focus = {
-		id = LEY_convince_tandong_to_release_cortland
-		icon = GFX_goal_continuous_boost_freedom
-		x = 6
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_focus_on_keeping_good_relations  }
-	}
-
-	#Continental Alliance
-	focus = {
-		id = LEY_continental_alliance
-		icon = GFX_LEY_continental_alliance-645591
-		x = 1
-		y = 5
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		prerequisite = { focus = LEY_suggest_the_next_summit_in_leyenbourg  }
-		mutually_exclusive = { focus = LEY_run_for_neutrality  }
-	}
-
-	#Forming a new Government
-	focus = {
-		id = LEY_forming_a_new_government
-		icon = GFX_goal_generic_demand_territory
-		x = 16
-		y = 1
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-			add_stability = +0.05
-		hidden_effect = {
-			country_event = {
-			    id = leyenbourg.1
-			    days = 1
-			}
-		}
-	}
-		prerequisite = { focus = LEY_recovering_from_the_crisis  }
-	}
-
-	#New Attempts
-	focus = {
-		id = LEY_new_attempts
-		icon = GFX_LEY_new_attempts-270
-		x = 24
-		y = 2
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_forming_a_new_government  }
-		mutually_exclusive = { focus = LEY_revisit_old_traditions  }
-	}
-
-	#Modernization Efforts
-	focus = {
-		id = LEY_modernization_efforts
-		icon = GFX_LEY_modernization_efforts-645960
-		x = 13
-		y = 9
-		cost = 6
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_secure_the_economy  }
-	}
-
-	#The Leyenbourgian Council
-	focus = {
-		id = LEY_the_leyenbourgian_council
-		icon = GFX_LEY_the_leyenbourgian_council-646365
-		x = 26
-		y = 5
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_question_of_power  }
-		mutually_exclusive = { focus = LEY_strength_the_parliament  } 
-		mutually_exclusive = { focus = LEY_dissolve_the_parlament  }
-	}
-
-	#Military Department
-	focus = {
-		id = LEY_military_department
-		icon = GFX_goal_generic_military_sphere
-		x = 30
-		y = 9
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-	}
-
-	#Return to the Diarchy (alt)
-	focus = {
-		id = LEY_return_to_the_diarchy
-		icon = GFX_LEY_return_to_the_diarchy-645781
-		x = 4
-		y = 5
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_promote_gottfried_sarkowa  }
-		mutually_exclusive = { focus = LEY_focus_on_keeping_good_relations  }
-		completion_reward = {
-			add_popularity = {
-				ideology = monarchist
-				popularity = 0.2
-			}
-			set_party_name = {
-				ideology = monarchist
-				long_name = "Sarkowa-Zlatkow Diarchy"
-				short_name = "SZD"
-			}
-			add_stability = 0.05
-		}
-	}
-
-	#Watch to the West
-	focus = {
-		id = LEY_watch_to_the_west
-		icon = GFX_goal_generic_position_armies
-		x = 4
-		y = 6
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
-		}
-		prerequisite = { focus = LEY_return_to_the_diarchy  }
-	}
-
-	#Refrom the Commonwealth
-	focus = {
-		id = LEY_refrom_the_commonwealth
+		id = LEY_the_commonwealth_reborn
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
-		x = 3
-		y = 7
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_watch_to_the_west  }
-	}
-
-	#Demand Cortland Territory
-	focus = {
-		id = LEY_demand_cortland_territory
-		icon = GFX_goal_generic_political_pressure
-		x = 5
-		y = 7
-		cost = 2
-		search_filters = {
-			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
-		}
-		prerequisite = { focus = LEY_watch_to_the_west  }
-	}
-
-	#Reunite what was once Ours
-	focus = {
-		id = LEY_reunite_what_was_once_ours
-		icon = GFX_LEY_reunite_what_was_once_ours-645990
-		x = 4
+		x = 14
 		y = 8
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_ANNEXATION
-		}
-		prerequisite = { focus = LEY_refrom_the_commonwealth  } 
-		prerequisite = { focus = LEY_demand_cortland_territory  }
-	}
-
-	#Reform the United Kingdom of Telune
-	focus = {
-		id = LEY_reform_the_united_kingdom_of_telune
-		icon = GFX_goal_generic_dangerous_deal
-		x = 4
-		y = 10
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
-		}
-		prerequisite = { focus = LEY_reunite_what_was_once_ours  }
-	}
-
-	#Ocianian Peopls Party
-	focus = {
-		id = LEY_ocianian_peopls_party
-		icon = GFX_goal_continuous_increase_nu
-		x = 11
-		y = 6
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_strength_the_parliament  }
-		mutually_exclusive = { focus = LEY_social_party_of_leyenbourg  }
-	}
-
-	#The 6th Republic
-	focus = {
-		id = LEY_the_6th_republic
-		icon = GFX_focus_generic_the_giant_wakes
-		x = 23
-		y = 3
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_revisit_old_traditions  }
-		mutually_exclusive = { focus = LEY_the_duchy_reborn  }
-	}
-
-	#Focus on the Tank
-	focus = {
-		id = LEY_focus_on_the_tank
-		icon = GFX_goal_generic_army_tanks
-		x = 25
-		y = 11
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		prerequisite = { focus = LEY_onland  }
-		mutually_exclusive = { focus = LEY_advandced_military_training  }
-	}
-
-	#The Howitzer
-	focus = {
-		id = LEY_the_howitzer
-		icon = GFX_goal_generic_army_artillery2
-		x = 27
-		y = 12
 		cost = 6
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = LEY_artillary_overhaul  }
-	}
-
-	#Artillary Overhaul
-	focus = {
-		id = LEY_artillary_overhaul
-		icon = GFX_goal_generic_army_artillery
-		x = 27
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		prerequisite = { focus = LEY_onland  }
-	}
-
-	#Advandced Military Training
-	focus = {
-		id = LEY_advandced_military_training
-		icon = GFX_focus_chi_army_reform
-		x = 23
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_MANPOWER
-		}
-		prerequisite = { focus = LEY_onland  }
-		mutually_exclusive = { focus = LEY_focus_on_the_tank  }
+		prerequisite = { focus = LEY_return_of_the_diarchy  }
+		ai_will_do = { factor = 100 }
 	}
 
 	#Recovering from the Crisis
 	focus = {
 		id = LEY_recovering_from_the_crisis
 		icon = GFX_focus_generic_support_the_left_right
-		x = 16
+		x = 22
 		y = 0
-		cost = 1
+		cost = 4
 		search_filters = {
-			FOCUS_FILTER_STABILITY
+			FOCUS_FILTER_POLITICAL
 		}
+		ai_will_do = { factor = 100 }
 		completion_reward = {
-			add_stability = +0.05
-			add_war_support = +0.04
-			add_political_power = 200
+			swap_ideas = {
+				remove_idea = provisional_government
+				add_idea = provisional_government_1
+			}
+			add_political_power = 25
+			add_stability = 0.05
+			hidden_effect = {
+				country_event = { id = leyenbourg.1 days = 10}
+			}
 		}
 	}
 
-	#Promote Gottfried Sarkowa
+	#Restructuring of the Government
 	focus = {
-		id = LEY_promote_gottfried_sarkowa
-		icon = GFX_goal_generic_army_doctrines
-		x = 5
-		y = 4
+		id = LEY_restructuring_of_the_government
+		icon = GFX_goal_generic_demand_territory
+		x = 22
+		y = 1
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_recovering_from_the_crisis  }
+		ai_will_do = { factor = 100 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = provisional_government_1
+				add_idea = provisional_government_2
+			}
+			add_political_power = 50
+		}
+	}
+
+	#The Duchy Reborn
+	focus = {
+		id = LEY_the_duchy_reborn
+		icon = GFX_LEY_the_duchy_reborn-923607
+		x = 14
+		y = 2
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_restructuring_of_the_government  }
+		mutually_exclusive = { focus = LEY_long_live_the_republic  }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			remove_ideas = provisional_government_2
+			add_ideas = the_duchy_reborn
+			add_stability = 0.05
+			add_political_power = 20
+		}
+	}
+
+	#Return to the World stage
+	focus = {
+		id = LEY_return_to_the_world_stage
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 3
+		y = 0
 		cost = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		ai_will_do = { factor = 110 }
+	}
+
+	#Tend to Ertcof
+	focus = {
+		id = LEY_tend_to_ertcof
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 1
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_return_to_the_world_stage  }
+		mutually_exclusive = { focus = LEY_talks_with_tandong  }
+		ai_will_do = { factor = 45 }
+	}
+
+	#Alliance of Neutrality
+	focus = {
+		id = LEY_alliance_of_neutrality
+		icon = GFX_LEY_alliance_of_neutrality-646378
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_tend_to_ertcof  }
+		ai_will_do = { factor = 10 }
+	}
+
+	#A Friend to be safe
+	focus = {
+		id = LEY_a_friend_to_be_safe
+		icon = GFX_goal_generic_improve_relations
+		x = 0
+		y = 2
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_tend_to_ertcof  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Alliance with Arcael
+	focus = {
+		id = LEY_alliance_with_arcael
+		icon = GFX_focus_generic_coastal_fort
+		x = 5
+		y = 1
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_return_to_the_world_stage  }
+		mutually_exclusive = { focus = LEY_talks_with_tandong  }
+		ai_will_do = { factor = 55 }
+	}
+
+	#3 Rulers Pact
+	focus = {
+		id = LEY_3_rulers_pact
+		icon = GFX_focus_generic_treaty
+		x = 5
+		y = 2
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_alliance_with_arcael  }
+		ai_will_do = { factor = 10 }
+	}
+
+	#Valandious Investment
+	focus = {
+		id = LEY_valandious_investment
+		icon = GFX_LEY_valandious_investment-645974
+		x = 11
+		y = 3
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  }
+		ai_will_do = { factor = 75 }
+		completion_reward = {
+			add_timed_idea = {
+				idea = increased_valandious_spending
+				days = 700
+			}
+			1445 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	#Talks with Tandong
+	focus = {
+		id = LEY_talks_with_tandong
+		icon = GFX_LEY_talks_with_tandong-645940
+		x = 3
+		y = 1
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_return_to_the_world_stage  }
+		mutually_exclusive = { focus = LEY_alliance_with_arcael  } mutually_exclusive = { focus = LEY_tend_to_ertcof  }
+		ai_will_do = { factor = 10 }
+	}
+
+	#Treaty of Leyenbourg
+	focus = {
+		id = LEY_treaty_of_leyenbourg
+		icon = GFX_goal_generic_forceful_treaty
+		x = 3
+		y = 2
+		cost = 14
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_talks_with_tandong  focus = LEY_tend_to_ertcof  focus = LEY_alliance_with_arcael  }
+	}
+
+	#The Clarification Treaty
+	focus = {
+		id = LEY_the_clarification_treaty
+		icon = GFX_focus_generic_treaty
+		x = 3
+		y = 4
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_treaty_of_leyenbourg  }
+		ai_will_do = { factor = 60 }
+	}
+
+	#Leithia Investment
+	focus = {
+		id = LEY_leithia_investment
+		icon = GFX_LEY_leithia_investment-645977
+		x = 13
+		y = 3
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  }
+		ai_will_do = { factor = 30 }
+	}
+
+	#Tandong Investment
+	focus = {
+		id = LEY_tandong_investment
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 4
+		y = 3
+		cost = 14
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_treaty_of_leyenbourg  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#The Salit Bill
+	focus = {
+		id = LEY_the_salit_bill
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 12
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_leithia_investment  focus = LEY_valandious_investment  }
+		ai_will_do = { factor = 7 }
+	}
+
+	#Smelters for Ages
+	focus = {
+		id = LEY_smelters_for_ages
+		icon = GFX_LEY_smelters_for_ages-923612
+		x = 7
+		y = 3
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  } 
+		prerequisite = { focus = LEY_profit_off_of_the_worlds_fault  }
+		
+		completion_reward = {
+			601 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			1445 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		
+		ai_will_do = { factor = 45 }
+	}
+
+	#The Royal Leyenbourgian Railway Company
+	focus = {
+		id = LEY_the_royal_leyenbourgian_railway_company
+		icon = GFX_LEY_the_royal_leyenbourgian_railway_company-262120
+		x = 7
+		y = 5
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_ors_railways  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			custom_effect_tooltip = leyenbourg_railway_company_focus
+			#Possible feature about selling railways to other countries?
+		}
+	}
+
+	#The White Tower of Leyenbourg
+	focus = {
+		id = LEY_the_white_tower_of_leyenbourg
+		icon = GFX_LEY_the_white_tower_of_leyenbourg-923608
+		x = 9
+		y = 3
+		cost = 4
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
 		prerequisite = { focus = LEY_the_duchy_reborn  }
+		ai_will_do = { factor = 80 }
+	}
+
+	#Re-Stabilize the Economy
+	focus = {
+		id = LEY_restabilize_the_economy
+		icon = GFX_LEY_restabilize_the_economy-923610
+		x = 7
+		y = 0
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		
+		available = {
+			has_idea = economic_collapse
+		}
+		
 		completion_reward = {
 			add_stability = 0.05
 			add_war_support = 0.05
-			hidden_effect = {
-				add_political_power = 200
-			}
+			add_political_power = 30
+			remove_ideas = economic_collapse
 		}
+		
+		ai_will_do = { factor = 100 }
 	}
 
-	#For the Best of Leyenbourg
+	#Return of the Diarchy
 	focus = {
-		id = LEY_for_the_best_of_leyenbourg
-		icon = GFX_focus_generic_strike_at_democracy2
-		x = 8
-		y = 9
-		cost = 5
+		id = LEY_return_of_the_diarchy
+		icon = GFX_LEY_return_of_the_diarchy-645781
+		x = 14
+		y = 6
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  }
+		mutually_exclusive = { focus = LEY_strength_in_the_monarchy  }
+		ai_will_do = { factor = 5 }
+	}
+
+	#Watch to the East
+	focus = {
+		id = LEY_watch_to_the_east
+		icon = GFX_LEY_watch_to_the_east-412
+		x = 17
+		y = 7
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = LEY_return_of_the_diarchy  }
+		mutually_exclusive = { focus = LEY_watch_to_the_west  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Watch to the West
+	focus = {
+		id = LEY_watch_to_the_west
+		icon = GFX_goal_generic_major_war
+		x = 11
+		y = 7
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = LEY_return_of_the_diarchy  }
+		mutually_exclusive = { focus = LEY_watch_to_the_east  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Claims on Valguard
+	focus = {
+		id = LEY_claims_on_valguard
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 16
+		y = 8
+		cost = 4
 		search_filters = {
 			FOCUS_FILTER_ANNEXATION
 		}
-		prerequisite = { focus = LEY_wartime_industry  focus = LEY_prepare_for_the_worst  }
+		prerequisite = { focus = LEY_watch_to_the_east  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#Bring back old Oceanum Leaders
+	#Bring Back Francis Regulus II.
 	focus = {
-		id = LEY_bring_back_old_oceanum_leaders
-		icon = GFX_LEY_bring_back_old_oceanum_leaders-262076
-		x = 12
-		y = 10
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_ocianian_peopls_party  }
-	}
-
-	#Dissolve the Parlament
-	focus = {
-		id = LEY_dissolve_the_parlament
-		icon = GFX_LEY_dissolve_the_parlament-646327
-		x = 23
-		y = 5
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
-		}
-		prerequisite = { focus = LEY_question_of_power  }
-		mutually_exclusive = { focus = LEY_strength_the_parliament  } 
-		mutually_exclusive = { focus = LEY_the_leyenbourgian_council  }
-	}
-
-	#Military in Charge
-	focus = {
-		id = LEY_military_in_charge
-		icon = GFX_LEY_military_in_charge-645957
-		x = 13
-		y = 6
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
-		}
-		prerequisite = { focus = LEY_dissolve_the_parlament  }
-	}
-
-	#Question of Power
-	focus = {
-		id = LEY_question_of_power
-		icon = GFX_goal_unknown
-		x = 23
-		y = 4
-		cost = 3
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_the_6th_republic  }
-	}
-
-	#Strength the Parliament
-	focus = {
-		id = LEY_strength_the_parliament
-		icon = GFX_LEY_strength_the_parliament-645772
-		x = 20
-		y = 5
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_question_of_power  }
-		mutually_exclusive = { focus = LEY_dissolve_the_parlament  } 
-		mutually_exclusive = { focus = LEY_the_leyenbourgian_council  }
-	}
-
-	#Sign the Constitution
-	focus = {
-		id = LEY_sign_the_constitution
-		icon = GFX_focus_generic_treaty
-		x = 11
-		y = 4
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_the_duchy_reborn  }
-		completion_reward = {
-			add_stability = 0.05
-			hidden_effect = {
-				add_popularity = {
-					ideology = conservatist
-					popularity = +0.05
-				}
-				add_popularity = {
-					ideology = monarchist
-					popularity = +0.08
-				}
-			}
-		}
-	}
-	
-	#Reform the Reichstag
-	focus = {
-		id = LEY_reform_the_reichstag
-		icon = GFX_LEY_reform_the_reichstag-645493
-		x = 12
-		y = 5
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		prerequisite = { focus = LEY_sign_the_constitution  }
-		completion_reward = {
-			add_stability = 0.05
-			hidden_effect = {
-				add_popularity = {
-					ideology = conservatist
-					popularity = +0.05
-				}
-				country_event = {
-					id = leyenbourg.8
-					days = 1
-				}
-			}
-		}
-	}
-
-	#Strengthen the Industry
-	focus = {
-		id = LEY_strengthen_the_industry
-		icon = GFX_LEY_strengthen_the_industry-645960
-		x = 8
-		y = 7
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_social_party_of_leyenbourg  }
-	}
-
-	#Prepare for the Worst
-	focus = {
-		id = LEY_prepare_for_the_worst
-		icon = GFX_focus_generic_commonwealth_build_infantry
-		x = 7
-		y = 8
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_strengthen_the_industry  }
-	}
-
-	#Wartime Industry
-	focus = {
-		id = LEY_wartime_industry
-		icon = GFX_goal_generic_construct_mil_factory
-		x = 9
-		y = 8
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_strengthen_the_industry  }
-	}
-
-	#Focus on Equality
-	focus = {
-		id = LEY_focus_on_equality
-		icon = GFX_LEY_focus_on_equality-646001
-		x = 11
-		y = 7
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_STABILITY
-		}
-		prerequisite = { focus = LEY_ocianian_peopls_party  }
-	}
-
-	#National Development Scheme
-	focus = {
-		id = LEY_national_development_scheme
-		icon = GFX_goal_generic_construction
-		x = 11
-		y = 8
-		cost = 6
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-		601 = {
-			add_building_construction = {
-				type = industrial_complex
-				level = 1
-				instant_build = yes
-			}
-			add_building_construction = {
-				type = infrastructure
-				level = 2
-				instant_build = yes
-			}
-		}
-		599 = {
-			add_building_construction = {
-				type = infrastructure
-				level = 1
-				instant_build = yes
-			}
-		}
-		}
-		prerequisite = { focus = LEY_focus_on_equality  }
-	}
-
-	#Democratic Research
-	focus = {
-		id = LEY_democratic_research
-		icon = GFX_focus_research2
+		id = LEY_bring_back_francis_regulus_ii
+		icon = GFX_LEY_bring_back_francis_regulus_ii-646133
 		x = 10
-		y = 10
+		y = 11
 		cost = 6
 		search_filters = {
-			FOCUS_FILTER_RESEARCH
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = LEY_national_development_scheme  focus = LEY_wartime_industry  }
+		prerequisite = { focus = LEY_the_return_of_the_united_kingdom  }
+		mutually_exclusive = { focus = LEY_a_new_protector  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#On Land..
+	#The New Systems
 	focus = {
-		id = LEY_onland
-		icon = GFX_goal_rhineland
-		x = 25
-		y = 10
-		cost = 4
+		id = LEY_the_new_systems
+		icon = GFX_goal_generic_attack_allies
+		x = 12
+		y = 9
+		cost = 6
 		search_filters = {
-			FOCUS_FILTER_INDUSTRY
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = LEY_military_department  }
+		prerequisite = { focus = LEY_reunite_what_was_once_ours  }
+		mutually_exclusive = { focus = LEY_reform_the_old_administrations  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#Mechanized Army
+	#Reform the Old Administrations
 	focus = {
-		id = LEY_mechanized_army
-		icon = GFX_focus_generic_tank_production
-		x = 25
-		y = 12
-		cost = 5
+		id = LEY_reform_the_old_administrations
+		icon = GFX_LEY_reform_the_old_administrations-645939
+		x = 10
+		y = 9
+		cost = 6
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = LEY_focus_on_the_tank  }
+		prerequisite = { focus = LEY_reunite_what_was_once_ours  }
+		mutually_exclusive = { focus = LEY_the_new_systems  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#Modernization Overhaul
+	#The Arch-Duchy
 	focus = {
-		id = LEY_modernization_overhaul
-		icon = GFX_focus_generic_army_tanks2
-		x = 26
+		id = LEY_the_archduchy
+		icon = GFX_focus_generic_monarchy_2
+		x = 17
+		y = 9
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_claims_on_valguard  } prerequisite = { focus = LEY_stabbing_the_snake_of_veliskya  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Military Department
+	focus = {
+		id = LEY_military_department
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		x = 7
 		y = 13
 		cost = 6
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = LEY_the_howitzer  } 
-		prerequisite = { focus = LEY_mechanized_army  }
-		mutually_exclusive = { focus = LEY_special_forces  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#On Land...
+	focus = {
+		id = LEY_onland
+		icon = GFX_goal_generic_axis_build_infantry
+		x = 2
+		y = 14
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_military_department  }
+		ai_will_do = { factor = 33 }
+	}
+
+	#Advandced Military Training
+	focus = {
+		id = LEY_advandced_military_training
+		icon = GFX_focus_chi_army_reform
+		x = 0
+		y = 15
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_onland  }
+		mutually_exclusive = { focus = LEY_focus_on_the_tank  }
+		ai_will_do = { factor = 33 }
 	}
 
 	#Infantry First
 	focus = {
 		id = LEY_infantry_first
 		icon = GFX_goal_generic_allies_build_infantry
-		x = 23
-		y = 12
-		cost = 5
+		x = 0
+		y = 16
+		cost = 16
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_advandced_military_training  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Artillery Overhaul
+	focus = {
+		id = LEY_artillery_overhaul
+		icon = GFX_goal_generic_army_artillery
+		x = 4
+		y = 15
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_onland  }
+		ai_will_do = { factor = 33 }
 	}
 
 	#Special Forces
 	focus = {
 		id = LEY_special_forces
-		icon = GFX_goal_generic_special_forces
-		x = 23
-		y = 13
-		cost = 8
+		icon = GFX_focus_eng_special_air_service
+		x = 0
+		y = 17
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_infantry_first  }
 		mutually_exclusive = { focus = LEY_modernization_overhaul  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#Operation Atlas
+	#Focus on the Tank
 	focus = {
-		id = LEY_operation_atlas
-		icon = GFX_LEY_operation_atlas-646157
-		x = 8
-		y = 12
-		cost = 10
+		id = LEY_focus_on_the_tank
+		icon = GFX_goal_generic_army_tanks
+		x = 2
+		y = 15
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_onland  }
+		mutually_exclusive = { focus = LEY_advandced_military_training  }
+		ai_will_do = { factor = 33 }
+	}
+
+	#Mechanized Army Efforts
+	focus = {
+		id = LEY_mechanized_army_efforts
+		icon = GFX_LEY_mechanized_army_efforts-645987
+		x = 2
+		y = 16
+		cost = 14
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_focus_on_the_tank  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Human Warfare
+	focus = {
+		id = LEY_human_warfare
+		icon = GFX_focus_focus_fra_maquis
+		x = 4
+		y = 18
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_special_forces  } prerequisite = { focus = LEY_artillery_overhaul  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#University of Leyenbourg
+	focus = {
+		id = LEY_university_of_leyenbourg
+		icon = GFX_LEY_university_of_leyenbourg-645993
+		x = 10
+		y = 5
+		cost = 16
 		search_filters = {
 			FOCUS_FILTER_RESEARCH
 		}
-		prerequisite = { focus = LEY_democratic_research  focus = LEY_reform_the_united_kingdom_of_telune  focus = LEY_for_the_best_of_leyenbourg  }
+		prerequisite = { focus = LEY_opera_leyenbourg  } prerequisite = { focus = LEY_leithia_investment  focus = LEY_valandious_investment  } prerequisite = { focus = LEY_opera_leyenbourg  }
+		ai_will_do = { factor = 35 }
+	}
+
+	#Sign the Constitution
+	focus = {
+		id = LEY_sign_the_constitution
+		icon = GFX_LEY_sign_the_constitution-923605
+		x = 18
+		y = 3
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  }
+		ai_will_do = { factor = 70 }
 	}
 
 	#...in the Skies...
 	focus = {
 		id = LEY_intheskies
 		icon = GFX_LEY_intheskies-645903
-		x = 30
-		y = 10
-		cost = 6
+		x = 7
+		y = 14
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_military_department  }
+		ai_will_do = { factor = 33 }
 	}
 
-	#Focus on the Air Ports
+	#Focus on Air Ports
 	focus = {
-		id = LEY_focus_on_the_air_ports
+		id = LEY_focus_on_air_ports
 		icon = GFX_goal_generic_air_production
-		x = 29
-		y = 11
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		prerequisite = { focus = LEY_intheskies  }
-	}
-
-	#Focus on the Planes
-	focus = {
-		id = LEY_focus_on_the_planes
-		icon = GFX_goal_generic_air_bomber
-		x = 31
-		y = 11
-		cost = 5
+		x = 6
+		y = 15
+		cost = 6
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_intheskies  }
+		ai_will_do = { factor = 50 }
 	}
 
-	#Aviation Efforts
+	#Focus on Plane Development
 	focus = {
-		id = LEY_aviation_efforts
-		icon = GFX_goal_generic_build_airforce
-		x = 30
-		y = 12
-		cost = 5
+		id = LEY_focus_on_plane_development
+		icon = GFX_LEY_focus_on_plane_development-645908
+		x = 8
+		y = 15
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = LEY_intheskies  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Anti-Air
+	focus = {
+		id = LEY_antiair
+		icon = GFX_LEY_antiair-646319
+		x = 5
+		y = 16
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = LEY_focus_on_the_planes  } 
-		prerequisite = { focus = LEY_focus_on_the_air_ports  }
-	}
-
-	#Dogfight Project
-	focus = {
-		id = LEY_dogfight_project
-		icon = GFX_goal_generic_air_fighter
-		x = 29
-		y = 13
-		cost = 5
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		prerequisite = { focus = LEY_aviation_efforts  }
-		mutually_exclusive = { focus = LEY_aerial_bombardment  }
+		prerequisite = { focus = LEY_focus_on_air_ports  }
+		ai_will_do = { factor = 50 }
 	}
 
 	#Aerial Bombardment
 	focus = {
 		id = LEY_aerial_bombardment
 		icon = GFX_LEY_aerial_bombardment-646323
-		x = 31
-		y = 13
-		cost = 8
+		x = 8
+		y = 17
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_aviation_efforts  }
-		mutually_exclusive = { focus = LEY_dogfight_project  }
+		ai_will_do = { factor = 50 }
 	}
 
-	#...and to the Seas
+	#...and to the Seas.
 	focus = {
 		id = LEY_andtotheseas
-		icon = GFX_goal_generic_navy_cruiser
-		x = 34
-		y = 10
-		cost = 5
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 12
+		y = 14
+		cost = 6
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_military_department  }
+		ai_will_do = { factor = 33 }
 	}
 
 	#The Concordian Fleet
 	focus = {
 		id = LEY_the_concordian_fleet
-		icon = GFX_LEY_the_concordian_fleet-646231
-		x = 33
-		y = 11
-		cost = 6
+		icon = GFX_LEY_the_concordian_fleet-645955
+		x = 10
+		y = 15
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = LEY_andtotheseas  }
-		mutually_exclusive = { focus = LEY_new_type_of_warfare  }
+		mutually_exclusive = { focus = LEY_the_new_type_of_warfare  }
+		ai_will_do = { factor = 50 }
 	}
 
-	#New Type of Warfare
+	#Leyenbourgian Ports
 	focus = {
-		id = LEY_new_type_of_warfare
-		icon = GFX_goal_generic_navy_submarine
-		x = 35
-		y = 11
-		cost = 5
+		id = LEY_leyenbourgian_ports
+		icon = GFX_LEY_leyenbourgian_ports-646302
+		x = 14
+		y = 15
+		cost = 10
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_INDUSTRY
 		}
 		prerequisite = { focus = LEY_andtotheseas  }
-		mutually_exclusive = { focus = LEY_the_concordian_fleet  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#The Black Rose Project
+	focus = {
+		id = LEY_the_black_rose_project
+		icon = GFX_LEY_the_black_rose_project-646206
+		x = 10
+		y = 16
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_the_concordian_fleet  }
+		ai_will_do = { factor = 100 }
 	}
 
 	#Advandced Submarines
 	focus = {
 		id = LEY_advandced_submarines
 		icon = GFX_goal_generic_navy_anti_submarine
-		x = 35
-		y = 12
-		cost = 5
+		x = 12
+		y = 16
+		cost = 6
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = LEY_new_type_of_warfare  }
+		prerequisite = { focus = LEY_the_new_type_of_warfare  }
+		ai_will_do = { factor = 50 }
 	}
 
-	#Heavy Cruisers
+	#Request Foreign Ship-Investors
 	focus = {
-		id = LEY_heavy_cruisers
-		icon = GFX_focus_generic_cruiser2
-		x = 33
-		y = 12
-		cost = 5
+		id = LEY_request_foreign_shipinvestors
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 14
+		y = 16
+		cost = 4
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_INDUSTRY
 		}
-		prerequisite = { focus = LEY_the_concordian_fleet  }
+		prerequisite = { focus = LEY_leyenbourgian_ports  }
+		ai_will_do = { factor = 100 }
 	}
 
-	#Hyperion Project
+	#The Hyperion Project
 	focus = {
-		id = LEY_hyperion_project
+		id = LEY_the_hyperion_project
 		icon = GFX_focus_generic_navy_battleship2
-		x = 34
-		y = 13
+		x = 12
+		y = 17
+		cost = 16
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_the_black_rose_project  } prerequisite = { focus = LEY_request_foreign_shipinvestors  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#ORS Railways
+	focus = {
+		id = LEY_ors_railways
+		icon = GFX_LEY_ors_railways-645972
+		x = 7
+		y = 4
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_smelters_for_ages  }
+		ai_will_do = { factor = 100 }
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = train_equipment_2
+				amount = 10
+				producer = LEY
+			}
+			add_equipment_to_stockpile = {
+				type = train_equipment_2
+				amount = 20
+				producer = LEY
+			}
+			build_railway = {
+				level = 4
+				start_province = 1577
+				target_province = 11364
+				path = { 1577 11313 11364 }
+			}
+			build_railway = {
+				level = 5
+				start_province = 1577
+				target_province = 11396
+				path = { 1577 11339 11364 11396 }
+			}
+		}
+	}
+
+	#Opera Leyenbourg
+	focus = {
+		id = LEY_opera_leyenbourg
+		icon = GFX_LEY_opera_leyenbourg-923609
+		x = 9
+		y = 4
+		cost = 16
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LEY_the_white_tower_of_leyenbourg  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Reform the Landstag
+	focus = {
+		id = LEY_reform_the_landstag
+		icon = GFX_LEY_reform_the_landstag-923606
+		x = 18
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LEY_sign_the_constitution  }
+		ai_will_do = { factor = 60 }
+	}
+
+	#Strength in the Monarchy
+	focus = {
+		id = LEY_strength_in_the_monarchy
+		icon = GFX_LEY_strength_in_the_monarchy-646002
+		x = 23
+		y = 6
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_duchy_reborn  }
+		mutually_exclusive = { focus = LEY_return_of_the_diarchy  }
+		ai_will_do = { factor = 70 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = diarchy
+				add_idea = absolute_monarchy
+			}
+			#Stars Megalomaniac Side Missions / Paranoia Meter
+		}
+	}
+
+	#Reunite what was once ours
+	focus = {
+		id = LEY_reunite_what_was_once_ours
+		icon = GFX_LEY_reunite_what_was_once_ours-645990
+		x = 11
+		y = 8
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = LEY_watch_to_the_west  }
+		ai_will_do = { factor = 60 }
+	}
+
+	#Modernization Overhaul
+	focus = {
+		id = LEY_modernization_overhaul
+		icon = GFX_focus_generic_army_tanks2
+		x = 3
+		y = 17
+		cost = 16
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_artillery_overhaul  } prerequisite = { focus = LEY_mechanized_army_efforts  }
+		mutually_exclusive = { focus = LEY_special_forces  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Aviation Efforts
+	focus = {
+		id = LEY_aviation_efforts
+		icon = GFX_goal_generic_build_airforce
+		x = 7
+		y = 16
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_focus_on_air_ports  focus = LEY_focus_on_plane_development  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Dogfight Project
+	focus = {
+		id = LEY_dogfight_project
+		icon = GFX_goal_generic_air_fighter
+		x = 6
+		y = 17
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_aviation_efforts  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#The New Type of Warfare
+	focus = {
+		id = LEY_the_new_type_of_warfare
+		icon = GFX_goal_generic_navy_submarine
+		x = 12
+		y = 15
 		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = LEY_heavy_cruisers  focus = LEY_advandced_submarines  }
+		prerequisite = { focus = LEY_andtotheseas  }
+		mutually_exclusive = { focus = LEY_the_concordian_fleet  }
+		ai_will_do = { factor = 33 }
+	}
+
+	#The Old Generals
+	focus = {
+		id = LEY_the_old_generals
+		icon = GFX_LEY_the_old_generals-645838
+		x = 14
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_commonwealth_reborn  }
+	}
+
+	#Army in the Shade
+	focus = {
+		id = LEY_army_in_the_shade
+		icon = GFX_focus_generic_manpower
+		x = 15
+		y = 10
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_the_commonwealth_reborn  }
+		mutually_exclusive = { focus = LEY_standing_force  }
+	}
+
+	#Standing Force
+	focus = {
+		id = LEY_standing_force
+		icon = GFX_LEY_standing_force-262089
+		x = 13
+		y = 10
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_the_commonwealth_reborn  }
+		mutually_exclusive = { focus = LEY_army_in_the_shade  }
+	}
+
+	#Stabbing the Snake of Veliskya
+	focus = {
+		id = LEY_stabbing_the_snake_of_veliskya
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 18
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_watch_to_the_east  }
+	}
+
+	#Reborn out of the Ashes
+	focus = {
+		id = LEY_reborn_out_of_the_ashes
+		icon = GFX_goal_generic_national_unity
+		x = 17
+		y = 10
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_archduchy  }
+	}
+
+	#The Return of the United Kingdom
+	focus = {
+		id = LEY_the_return_of_the_united_kingdom
+		icon = GFX_focus_hol_united_netherlands
+		x = 11
+		y = 10
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_new_systems  focus = LEY_reform_the_old_administrations  }
+	}
+
+	#A New Protector
+	focus = {
+		id = LEY_a_new_protector
+		icon = GFX_LEY_a_new_protector-645617
+		x = 12
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_return_of_the_united_kingdom  }
+		mutually_exclusive = { focus = LEY_bring_back_francis_regulus_ii  }
+	}
+
+	#Slay the Dragon
+	focus = {
+		id = LEY_slay_the_dragon
+		icon = GFX_focus_ger_break_anglo_french_colonial_hegemony
+		x = 11
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_a_new_protector  focus = LEY_bring_back_francis_regulus_ii  }
+	}
+
+	#A New Powerhouse
+	focus = {
+		id = LEY_a_new_powerhouse
+		icon = GFX_goal_generic_build_tank
+		x = 14
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_army_in_the_shade  focus = LEY_standing_force  }
+	}
+
+	#The new Spirit
+	focus = {
+		id = LEY_the_new_spirit
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 17
+		y = 12
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_reborn_out_of_the_ashes  }
+	}
+
+	#Profit off of the Worlds Fault
+	focus = {
+		id = LEY_profit_off_of_the_worlds_fault
+		icon = GFX_LEY_profit_off_of_the_worlds_fault-923611
+		x = 7
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		
+		completion_reward = {
+			add_ideas = from_rubble_to_gold
+			601 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		
+		prerequisite = { focus = LEY_restabilize_the_economy  }
+	}
+
+	#The Herrscher Bestimmung
+	focus = {
+		id = LEY_the_herrscher_bestimmung
+		icon = GFX_focus_generic_treaty
+		x = 23
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_strength_in_the_monarchy  }
+	}
+
+	#Reintegrate Nova Ryken Administration
+	focus = {
+		id = LEY_reintegrate_nova_ryken_administration
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 23
+		y = 8
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_herrscher_bestimmung  }
+	}
+
+	#The Qualinka Question
+	focus = {
+		id = LEY_the_qualinka_question
+		icon = GFX_goal_unknown
+		x = 12
+		y = 5
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_the_salit_bill  }
+	}
+
+	#Leyenbourg on all Fronts
+	focus = {
+		id = LEY_leyenbourg_on_all_fronts
+		icon = GFX_LEY_leyenbourg_on_all_fronts-646159
+		x = 7
+		y = 19
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_the_hyperion_project  } prerequisite = { focus = LEY_aerial_bombardment  } prerequisite = { focus = LEY_dogfight_project  } prerequisite = { focus = LEY_modernization_overhaul  focus = LEY_the_hyperion_project  } prerequisite = { focus = LEY_aerial_bombardment  } prerequisite = { focus = LEY_dogfight_project  } prerequisite = { focus = LEY_human_warfare  }
+	}
+
+	#Military in the Shade
+	focus = {
+		id = LEY_military_in_the_shade
+		icon = GFX_LEY_military_in_the_shade-646189
+		x = 25
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LEY_remember_the_legacy  }
+	}
+
+	#Remember the Legacy
+	focus = {
+		id = LEY_remember_the_legacy
+		icon = GFX_focus_generic_manpower
+		x = 25
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_strength_in_the_monarchy  }
+	}
+
+	#The Status Quo Doctrine
+	focus = {
+		id = LEY_the_status_quo_doctrine
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 23
+		y = 9
+		cost = 20
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_reintegrate_nova_ryken_administration  } prerequisite = { focus = LEY_military_in_the_shade  } prerequisite = { focus = LEY_form_the_striped_hands  }
+	}
+
+	#Rat out the Snakes
+	focus = {
+		id = LEY_rat_out_the_snakes
+		icon = GFX_LEY_rat_out_the_snakes-262087
+		x = 21
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LEY_strength_in_the_monarchy  }
+	}
+
+	#Form the Striped Hands
+	focus = {
+		id = LEY_form_the_striped_hands
+		icon = GFX_LEY_form_the_striped_hands-645980
+		x = 21
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		prerequisite = { focus = LEY_rat_out_the_snakes  }
+	}
+
+	#Long Live the Republic
+	focus = {
+		id = LEY_long_live_the_republic
+		icon = GFX_LEY_long_live_the_republic-645471
+		x = 34
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LEY_restructuring_of_the_government  }
+		mutually_exclusive = { focus = LEY_the_duchy_reborn  }
+		ai_will_do = { factor = 40 }
+	}
+
+	#New Leyenbourgian Industry
+	focus = {
+		id = LEY_new_leyenbourgian_industry
+		icon = GFX_focus_generic_industry_2
+		x = 8
+		y = 6
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_opera_leyenbourg  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Project 'Zentrum'
+	focus = {
+		id = LEY_projectzentrum
+		icon = GFX_focus_generic_industry_3
+		x = 7
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_new_leyenbourgian_industry  }
+		mutually_exclusive = { focus = LEY_projectsuddland  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Project 'Suddland'
+	focus = {
+		id = LEY_projectsuddland
+		icon = GFX_LEY_projectsuddland-645464
+		x = 9
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_new_leyenbourgian_industry  }
+		mutually_exclusive = { focus = LEY_projectzentrum  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Development of Nova-Ryken
+	focus = {
+		id = LEY_development_of_novaryken
+		icon = GFX_LEY_development_of_novaryken-646046
+		x = 9
+		y = 8
+		cost = 12
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_projectzentrum  focus = LEY_projectsuddland  }
+		mutually_exclusive = { focus = LEY_eastern_new_port  }
+		ai_will_do = { factor = 50 }
+	}
+
+	#Eastern New Port
+	focus = {
+		id = LEY_eastern_new_port
+		icon = GFX_LEY_eastern_new_port-646302
+		x = 7
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_projectzentrum  focus = LEY_projectsuddland  }
+		mutually_exclusive = { focus = LEY_development_of_novaryken  }
+		ai_will_do = { factor = 51 }
+	}
+
+	#National Autarky
+	focus = {
+		id = LEY_national_autarky
+		icon = GFX_LEY_national_autarky-645976
+		x = 8
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_eastern_new_port  focus = LEY_development_of_novaryken  }
+		ai_will_do = { factor = 100 }
+	}
+
+	#Project 'Atlas'
+	focus = {
+		id = LEY_projectatlas
+		icon = GFX_LEY_projectatlas-646157
+		x = 8
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LEY_national_autarky  }
 	}
 
 }
