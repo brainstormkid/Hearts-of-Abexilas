@@ -76,6 +76,12 @@ LEY_megalomania_missions = {
 
 			hidden_effect = {
 				country_event = { id = leyenbourg_megalomania.02 hours = 1 }
+				clr_country_flag = LEY_megalomania_ind_active
+				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				clear_variable = LEY_ind_momentum_civ_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_civ_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
 			}
 		}
 
@@ -92,6 +98,12 @@ LEY_megalomania_missions = {
 
 			hidden_effect = {
 				country_event = { id = leyenbourg_megalomania.03 hours = 1 }
+				clr_country_flag = LEY_megalomania_ind_active
+				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				clear_variable = LEY_ind_momentum_civ_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_civ_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
 			}
 		}
 	}

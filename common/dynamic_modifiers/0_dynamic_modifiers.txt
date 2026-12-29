@@ -56,6 +56,13 @@ LEY_leyenbourg_minority = {
 	state_resources_factor = -0.05
 	recruitable_population_factor = -0.05
 }
+LEY_heavy_industry_momentum = {
+	icon = GFX_modifiers_LEY_valandious_industry
+	enable = { always = yes }
+	
+	production_speed_industrial_complex_factor = LEY_ind_momentum_civ_speed
+	consumer_goods_factor = LEY_ind_momentum_cg_factor
+}
 
 EJZ_the_ejzermkejt_idea = {
 	icon = "GFX_idea_ejznrosa_army"

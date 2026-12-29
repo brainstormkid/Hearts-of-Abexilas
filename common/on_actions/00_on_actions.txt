@@ -58,6 +58,7 @@ on_actions = {
 			
 		}
 	}
+	# EJZ War
 	on_war = {
 		effect = {
 			if = {
@@ -70,6 +71,33 @@ on_actions = {
 				}
 				news_event = EJZ_news.2
 				set_global_flag = EJZ_val_ejz_war
+			}
+		}
+	}
+	# LEY Megalomania
+	on_weekly = {
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_ind_active 
+				}
+				
+				# Decay civilian factory construction speed: +0.25 -> 0.25
+				add_to_variable = { LEY_ind_momentum_civ_speed = LEY_ind_momentum_civ_speed_step }
+				clamp_variable = {
+					var = LEY_ind_momentum_civ_speed
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift consumer goods factor: -0.10 -> +0.15
+				add_to_variable = { LEY_ind_momentum_cg_factor = LEY_ind_momentum_cg_step }
+				clamp_variable = {
+					var = LEY_ind_momentum_cg_factor
+					min = -0.10
+					max = 0.15
+				}
 			}
 		}
 	}
