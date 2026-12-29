@@ -259,6 +259,16 @@
  elections_ley.5.d:0 "None of the Candidates won by a majority. Our Country has not found a leader. Now the council suggests a new kind of government. The country and government shall be lead by 7 people, not 1. A new form of democracy."
  elections_ley.5.a:0 "A great idea!"
  elections_ley.5.b:0 "But at what cost?"
+ ###### Leyenbourg Megalomania ######
+ leyenbourg_megalomania.01.t:0 "Duke demands Industrialization!"
+ leyenbourg_megalomania.01.desc:0 "Duke Stephan Zlatkow demands further industrialization of Leyenbourg as a whole. Its industry is supposed to be stronger, better and more efficient. He wants it done now!"
+ leyenbourg_megalomania.01.a:0 "Demand is Demand"
+ leyenbourg_megalomania.02.t:0 "Industrialization Demands Not Met"
+ leyenbourg_megalomania.02.desc:0 "We have not been able to reach the demands of the Duke. Our industry remains weaker than we hoped. Whether this will limit our countries security and overall stability is yet to be seen."
+ leyenbourg_megalomania.02.a:0 "Truely a Shame"
+ leyenbourg_megalomania.03.t:0 "Industrialization Demands Met"
+ leyenbourg_megalomania.03.desc:0 "We have been able to reach the demanded goal for industrialization. Now are nation will be a lot more secure in the economic scene and will be able to supply itself much easier."
+ leyenbourg_megalomania.03.a:0 "Praise be the Lord"
  
  #Tandong events
  tandong.1.t:0 "The Leyenbourg - Tandong Border Crisis"

@@ -568,4 +568,26 @@ ideas = {
 				political_power_gain = -0.15
 		}
 	}
+	####### Megalomania ######
+	LEY_strengthened_heavy_industry = {
+		picture = from_rubble_to_gold
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		
+		cancel = {
+		}
+		
+		allowed_civil_war = {
+		always = yes
+		}
+		
+		modifier = {
+			production_speed_buildings_factor = 0.05
+			production_speed_industrial_complex_factor = 0.15
+		}
+	}
 }

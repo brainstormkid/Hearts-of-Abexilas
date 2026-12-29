@@ -147,6 +147,9 @@
  LEY_adrophine_desc:0 "Adrophine was a small company within Concordia which made and produced the first and only Airplanes within the Greater Concordian State. Now with its revival we can profit off of its designs."
  LEY_alexandriadocks:0 "Alexandria Docks"
  LEY_alexandriadocks_desc:0 "TBA"
+ ### LEY Megalomania
+ LEY_strengthened_heavy_industry:0 "Strengthended Heavy Industry"
+ LEY_strengthened_heavy_industry_desc:0 "We managed to secure a strong industrial base for our country in a short period of time"
 
 # Squatter ideas
  no_central_gov:0 "No Central Government"

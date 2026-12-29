@@ -35,3 +35,66 @@ LEY_border_crisis_category = {
 	}
 }
 
+
+##############################
+######## MEGALOMANIA #########
+##############################
+LEY_megalomania_missions = {
+
+# Strengthen Heavy Industry
+	LEY_megalomania_strengthen_heavy_industry = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes #tba
+		#}
+
+		available = { #GOAL
+			custom_trigger_tooltip = {
+				tooltip = LEY_megalomania_strengthen_heavy_industry_trigger_tt
+				num_of_civilian_factories > ROOT.LEY_megalomania_required_civs
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -25
+				add_stability = -0.03
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.02 hours = 1 }
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 50
+				add_stability = 0.03
+
+				add_timed_idea = {
+					idea = LEY_strengthened_heavy_industry
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.03 hours = 1 }
+			}
+		}
+	}
+	
+}
+

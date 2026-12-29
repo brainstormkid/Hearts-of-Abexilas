@@ -1,4 +1,5 @@
 add_namespace = leyenbourg
+add_namespace = leyenbourg_megalomania
 
 #Tim retires!
 country_event = {
@@ -395,3 +396,89 @@ country_event = {
 		}
 	}
 }
+
+##############################
+######## MEGALOMANIA #########
+##############################
+
+
+### INDUSTRIALIZATION ###
+# Industrialization - Start
+country_event = {
+	id = leyenbourg_megalomania.01
+	title = leyenbourg_megalomania.01.t
+	desc = leyenbourg_megalomania.01.desc
+	picture = GFX_report_event_generic_mussolini
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+
+			#Get number of civs to build
+			set_variable = { LEY_megalomania_required_civs = ROOT.num_of_civilian_factories }
+			add_to_variable = { LEY_megalomania_required_civs = 4 }
+			add_to_variable = { LEY_megalomania_required_civs = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.01.a
+		ai_chance = {
+			base = 10
+		}
+
+		activate_mission = LEY_megalomania_strengthen_heavy_industry
+	}
+}
+
+# Industrialization - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.02
+	title = leyenbourg_megalomania.02.t
+	desc = leyenbourg_megalomania.02.desc
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+	
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.02.a
+
+		add_political_power = -25
+		add_stability = -0.03
+	}
+}
+
+# Industrialization - SUCCESS 
+
+country_event = {
+	id = leyenbourg_megalomania.03
+	title = leyenbourg_megalomania.03.t
+	desc = leyenbourg_megalomania.03.desc
+	picture = GFX_report_event_generic_factory
+	
+	is_triggered_only = yes
+
+	trigger = {
+		#tba: Only when Zlatkow is in charge
+	}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.03.a
+
+		add_political_power = 50
+		add_stability = 0.03
+
+		add_timed_idea = {
+			idea = LEY_strengthened_heavy_industry
+			days = 365
+		}
+	}
+}
+

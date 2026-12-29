@@ -1,0 +1,23 @@
+# Allows you to create your own dynamic keys
+# to be called in localization.
+# defined_text -> this is it, we're defining the text
+# text -> a discrete entry that can be picked to display in loc.
+# trigger -> determines if a text entry will be picked or not.
+# (The triggers need to be valid for the scope the key is called in
+# (eg Root or From.From).)
+# localization_key -> points to the localization key
+# that'll be used if trigger passes
+
+
+defined_text = { #Color for Strengthened Industry megalomania tooltip.
+	name = GetColorNumOfCivsMegalomania
+	text = {
+		trigger = {
+			NOT = { num_of_civilian_factories < LEY_megalomania_required_civs }
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}

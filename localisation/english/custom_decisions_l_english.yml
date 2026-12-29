@@ -94,4 +94,7 @@
  LEY_border_crisis_category:0 "Border Crisis"
  LEY_border_crisis_1:0 "Leyenbourg - Tandong Border Crisis"
  LEY_border_crisis_1_desc:0 "The act of not discussing and fortifying our borders has turned into a real crisis now. Tandong is claiming way too much of our homeland and is forcing us into vassalization. What are we supposed to do now? Should we back down or believe in our saviour in Arcael?"
-
+ LEY_megalomania_missions:0 "Megalomania Missions"
+ LEY_megalomania_strengthen_heavy_industry:0 "Duke demands Heavy Industry"
+ LEY_megalomania_strengthen_heavy_industry_desc:0 "Duke Stephan Zlatkow demands that Leyenbourg must grow its industry at all cost. He is providing us with all resources necessary... for now."
+ LEY_megalomania_strengthen_heavy_industry_trigger_tt:0 "$TRIGGER_NUM_OF_CIVILIAN_FACTORIES_MORE_THAN$§Y[?LEY_megalomania_required_civs]§!. (Currently §Y[?ROOT.num_of_civilian_factories]§!.)"
