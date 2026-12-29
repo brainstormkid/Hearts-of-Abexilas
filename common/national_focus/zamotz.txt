@@ -48,9 +48,9 @@ focus_tree = {
 	focus = {
 		id = ZAM_buy_VAD
 		icon = GFX_GEH_zamotz_agreement-645950
-		x = 2
+		x = 1
 		y = 2
-		cost = 10
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -65,19 +65,86 @@ focus_tree = {
 			}
 		}
 	}
+	
+	#Expand Kadus
+	focus = {
+		id = ZAM_expand_kadus
+		icon = GFX_GEH_zamotz_agreement-645950
+		x = -1
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		relative_position_id = ZAM_eldham_memories
+		prerequisite = { focus = ZAM_eldham_memories  }
+		prerequisite = { focus = ZAM_abexilas_reality  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			934 = {
+				transfer_state_to = ZAM
+				add_resistance = 60
+			}
+		}
+	}
+	
+	#Tsukiniya Compromise
+	focus = {
+		id = ZAM_tsukiniya
+		icon = GFX_GEH_zamotz_agreement-645950
+		x = 3
+		y = 2
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		relative_position_id = ZAM_eldham_memories
+		prerequisite = { focus = ZAM_eldham_memories  }
+		prerequisite = { focus = ZAM_abexilas_reality  }
+		ai_will_do = { factor = 100 }
+		completion_reward = {
+			793 = {
+				transfer_state_to = ZAM
+				add_resistance = 30
+			}
+		}
+	}
+	
+	#Into Kwad Mountains
+	focus = {
+		id = ZAM_kwad_mountains
+		icon = GFX_GEH_zamotz_agreement-645950
+		x = 5
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		relative_position_id = ZAM_eldham_memories
+		prerequisite = { focus = ZAM_eldham_memories  }
+		prerequisite = { focus = ZAM_abexilas_reality  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			564 = {
+				transfer_state_to = ZAM
+				add_resistance = 60
+			}
+		}
+	}
 
 	#Shirokanezan warriors
 	focus = {
 		id = ZAM_shirokanezan_warriors
 		icon = GFX_GEH_velarim_agreement-427
-		x = -2
+		x = -1
 		y = 2
 		cost = 8
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
 		relative_position_id = ZAM_buy_VAD
-		prerequisite = { focus = ZAM_buy_VAD  }
+		prerequisite = { focus = ZAM_tsukiniya }
+		prerequisite = { focus = ZAM_buy_VAD }
 		prerequisite = { focus = ZAM_develop_the_south focus = ZAM_develop_cities }
 		prerequisite = { focus = ZAM_combat_illegitimacy focus = ZAM_hold_on }
 		ai_will_do = { factor = 100 }
@@ -90,13 +157,14 @@ focus_tree = {
 	focus = {
 		id = ZAM_decide_leadership
 		icon = GFX_focus_generic_diplomatic_treaty
-		x = 2
+		x = 3
 		y = 2
 		cost = 8
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
 		relative_position_id = ZAM_buy_VAD
+		prerequisite = { focus = ZAM_tsukiniya }
 		prerequisite = { focus = ZAM_buy_VAD  }
 		prerequisite = { focus = ZAM_develop_the_south focus = ZAM_develop_cities }
 		prerequisite = { focus = ZAM_combat_illegitimacy focus = ZAM_hold_on }
