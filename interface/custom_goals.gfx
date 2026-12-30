@@ -10248,6 +10248,44 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
+		name = "GFX_PAR_rebuild_the_kingdom-930869"
+		texturefile = "gfx/interface/goals/GFX_PAR_rebuild_the_kingdom-930869.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_rebuild_the_kingdom-930869_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_rebuild_the_kingdom-930869.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_rebuild_the_kingdom-930869.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_rebuild_the_kingdom-930869.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
 		name = "GFX_PAR_establishtheparaisounion-262060"
 		texturefile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-262060.dds"
 	}

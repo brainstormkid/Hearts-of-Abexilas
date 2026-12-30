@@ -1173,7 +1173,7 @@ add_political_power = 100
 	#Rebuild The Kingdom
 	focus = {
 		id = PAR_rebuild_the_kingdom
-		icon = GFX_focus_generic_monarchy_2
+		icon = GFX_PAR_rebuild_the_kingdom-930869
 		x = 11
 		y = 3
 		cost = 4
