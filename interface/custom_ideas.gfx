@@ -300,6 +300,16 @@ spriteTypes = {
 	name = "GFX_idea_the_duchy_reborn"
 	texturefile = "gfx/interface/ideas/idea_the_duchy_reborn.dds"
 	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_army_growth_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_army_growth_momentum.dds"
+	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_heavy_industry_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_heavy_industry_momentum.dds"
+	}
 
 	SpriteType = {
 	name = "GFX_idea_provisional_government"

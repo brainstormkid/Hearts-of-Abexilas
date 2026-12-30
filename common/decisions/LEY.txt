@@ -70,14 +70,15 @@ LEY_megalomania_missions = {
 
 		timeout_effect = { #MISSION FAILS
 			effect_tooltip = {
-				add_political_power = -25
-				add_stability = -0.03
+				add_political_power = -125
+				add_stability = -0.05
 			}
 
 			hidden_effect = {
 				country_event = { id = leyenbourg_megalomania.02 hours = 1 }
 				clr_country_flag = LEY_megalomania_ind_active
 				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				
 				clear_variable = LEY_ind_momentum_civ_speed
 				clear_variable = LEY_ind_momentum_cg_factor
 				clear_variable = LEY_ind_momentum_civ_speed_step
@@ -87,8 +88,8 @@ LEY_megalomania_missions = {
 
 		complete_effect = { #MISSION SUCCEEDS
 			effect_tooltip = {
-				add_political_power = 50
-				add_stability = 0.03
+				add_political_power = 75
+				add_stability = 0.05
 
 				add_timed_idea = {
 					idea = LEY_strengthened_heavy_industry
@@ -100,6 +101,7 @@ LEY_megalomania_missions = {
 				country_event = { id = leyenbourg_megalomania.03 hours = 1 }
 				clr_country_flag = LEY_megalomania_ind_active
 				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				
 				clear_variable = LEY_ind_momentum_civ_speed
 				clear_variable = LEY_ind_momentum_cg_factor
 				clear_variable = LEY_ind_momentum_civ_speed_step
@@ -108,5 +110,507 @@ LEY_megalomania_missions = {
 		}
 	}
 	
+	# Strengthen the Army
+	LEY_megalomania_strengthen_the_army = {
+		icon = GFX_decision_generic_military
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes #tba
+		#}
+
+		available = { #GOAL
+			has_army_manpower = { size > 125000 } #175k
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 300
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_war_support = -0.05
+				add_timed_idea = {
+					idea = LEY_disgruntlement_in_the_army
+					days = 180
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.12 hours = 1 }
+				clr_country_flag = LEY_megalomania_army_active
+				remove_dynamic_modifier = { modifier = LEY_army_growth_momentum }
+				
+				clear_variable = LEY_army_momentum_mob_speed
+				clear_variable = LEY_army_momentum_rp_factor
+				clear_variable = LEY_army_momentum_mob_speed_step
+				clear_variable = LEY_army_momentum_rp_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				army_experience = 50
+				add_command_power = 25
+				add_war_support = 0.03
+				add_timed_idea = {
+					idea = LEY_strengthened_the_army
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.13 hours = 1 }
+				clr_country_flag = LEY_megalomania_army_active
+				remove_dynamic_modifier = { modifier = LEY_army_growth_momentum }
+				
+				clear_variable = LEY_army_momentum_mob_speed
+				clear_variable = LEY_army_momentum_rp_factor
+				clear_variable = LEY_army_momentum_mob_speed_step
+				clear_variable = LEY_army_momentum_rp_step
+			}
+		}
+	}
+	
+	# Stockpile Equipment
+	LEY_megalomania_stockpile_equipment = {
+		icon = GFX_decision_generic_trucks
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes
+		#}
+
+		available = { #GOAL
+			has_equipment = {
+				infantry_equipment > ROOT.LEY_megalomania_infantry_need
+			}
+			has_equipment = {
+				support_equipment > ROOT.LEY_megalomania_support_need
+			}
+			has_equipment = {
+				artillery_equipment > ROOT.LEY_megalomania_artillery_need
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_war_support = -0.05
+				add_timed_idea = {
+					idea = LEY_supply_issues
+					days = 180
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.22 hours = 1 }
+				clr_country_flag = LEY_megalomania_production_active
+				remove_dynamic_modifier = { modifier = LEY_equipment_production_momentum }
+				
+				clear_variable = LEY_production_momentum_factory_effi_gain_factor
+				clear_variable = LEY_production_momentum_factory_max_effi_factor
+				clear_variable = LEY_production_momentum_lack_of_resources_penalty
+				clear_variable = LEY_production_momentum_factory_effi_gain_factor_step
+				clear_variable = LEY_production_momentum_factory_max_effi_factor_step
+				clear_variable = LEY_production_momentum_lack_of_resources_penalty_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 50
+				add_war_support = 0.03
+				add_timed_idea = {
+					idea = LEY_stocked_supplies
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.23 hours = 1 }
+				clr_country_flag = LEY_megalomania_production_active
+				remove_dynamic_modifier = { modifier = LEY_equipment_production_momentum }
+				
+				clear_variable = LEY_production_momentum_factory_effi_gain_factor
+				clear_variable = LEY_production_momentum_factory_max_effi_factor
+				clear_variable = LEY_production_momentum_lack_of_resources_penalty
+				clear_variable = LEY_production_momentum_factory_effi_gain_factor_step
+				clear_variable = LEY_production_momentum_factory_max_effi_factor_step
+				clear_variable = LEY_production_momentum_lack_of_resources_penalty_step
+			}
+		}
+	}
+	
+	# Stockpile fuel
+	LEY_megalomania_stockpile_fuel = {
+		icon = GFX_decision_oil
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes
+		#}
+
+		available = { #GOAL
+			has_fuel > 125000
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 250
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_war_support = -0.05
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.32 hours = 1 }
+				clr_country_flag = LEY_megalomania_fuel_active
+				remove_dynamic_modifier = { modifier = LEY_fuel_momentum }
+				
+				clear_variable = LEY_ind_momentum_civ_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_civ_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				army_experience = 25
+				navy_experience = 25
+				air_experience = 25
+				add_war_support = 0.05
+				add_timed_idea = {
+					idea = LEY_fuel_reserves
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.33 hours = 1 }
+				clr_country_flag = LEY_megalomania_fuel_active
+				remove_dynamic_modifier = { modifier = LEY_fuel_momentum }
+				
+				clear_variable = LEY_fuel_momentum_silo_speed
+				clear_variable = LEY_fuel_momentum_fuel_gain_factor
+				clear_variable = LEY_fuel_momentum_silo_speed_step
+				clear_variable = LEY_fuel_momentum_fuel_gain_factor_step
+			}
+		}
+	}
+	
+	# Occupy Cortland
+	LEY_megalomania_occupy_cortland = {
+		icon = GFX_decision_infiltrate_state
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes
+		#}
+
+		available = { #GOAL
+			1442 = { #Leitia
+				OR = {
+					is_fully_controlled_by = ROOT
+					controller = {
+						is_subject_of = ROOT
+						hidden_trigger = { #To prevent unnecessary overcrowding
+							has_full_control_of_state = PREV
+						}
+					}
+				}
+			}
+			1441 = { #East Tilbee
+				OR = {
+					is_fully_controlled_by = ROOT
+					controller = {
+						is_subject_of = ROOT
+						hidden_trigger = { #To prevent unnecessary overcrowding
+							has_full_control_of_state = PREV
+						}
+					}
+				}
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_war_support = -0.05
+				add_popularity = {
+					ideology = ROOT
+					popularity = -0.05
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.42 hours = 1 }
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 75
+				add_war_support = 0.05
+				add_popularity = {
+					ideology = ROOT
+					popularity = 0.05
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.43 hours = 1 }
+			}
+		}
+	}
+	
+	# Strengthen Heavy Industry -- Expanded
+	LEY_megalomania_strengthen_heavy_industry_expanded = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes #tba
+		#}
+
+		available = { #GOAL
+			custom_trigger_tooltip = {
+				tooltip = LEY_megalomania_strengthen_heavy_industry_trigger_tt
+				num_of_civilian_factories > ROOT.LEY_megalomania_required_civs
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_stability = -0.05
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.02 hours = 1 }
+				clr_country_flag = LEY_megalomania_ind_active
+				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_civ_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_civ_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 75
+				add_stability = 0.05
+
+				add_timed_idea = {
+					idea = LEY_strengthened_heavy_industry
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.03 hours = 1 }
+				clr_country_flag = LEY_megalomania_ind_active
+				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_civ_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_civ_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+	}
+	
+	
+	# Strengthen Military Industry
+	LEY_megalomania_strengthen_military_industry = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes #tba
+		#}
+
+		available = { #GOAL
+			custom_trigger_tooltip = {
+				tooltip = LEY_megalomania_strengthen_military_industry_trigger_tt
+				num_of_military_factories > ROOT.LEY_megalomania_required_mils
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_stability = -0.05
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.52 hours = 1 }
+				clr_country_flag = LEY_megalomania_mil_ind_active
+				remove_dynamic_modifier = { modifier = LEY_military_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_mil_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_mil_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 75
+				add_stability = 0.05
+
+				add_timed_idea = {
+					idea = LEY_strengthened_military_industry
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.53 hours = 1 }
+				clr_country_flag = LEY_megalomania_mil_ind_active
+				remove_dynamic_modifier = { modifier = LEY_military_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_mil_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_mil_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+	}
+	
+	
+	# Expand Ports
+	LEY_megalomania_strengthen_naval_industry = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {
+			tag = LEY
+		}
+
+		#visible = {
+		#	LEY_megalomania_system_available = yes #tba
+		#}
+
+		available = { #GOAL
+			custom_trigger_tooltip = {
+				tooltip = LEY_megalomania_strengthen_naval_industry_trigger_tt
+				num_of_naval_factories > ROOT.LEY_megalomania_required_docs
+			}
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_if_not_visible = yes
+		is_good = no #Tooltip purposes
+		selectable_mission = no
+		days_mission_timeout = 200
+
+		timeout_effect = { #MISSION FAILS
+			effect_tooltip = {
+				add_political_power = -125
+				add_stability = -0.05
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.62 hours = 1 }
+				clr_country_flag = LEY_megalomania_naval_ind_active
+				remove_dynamic_modifier = { modifier = LEY_naval_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_doc_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_doc_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+
+		complete_effect = { #MISSION SUCCEEDS
+			effect_tooltip = {
+				add_political_power = 75
+				add_stability = 0.05
+
+				add_timed_idea = {
+					idea = LEY_strengthened_naval_industry
+					days = 365
+				}
+			}
+
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.63 hours = 1 }
+				clr_country_flag = LEY_megalomania_naval_ind_active
+				remove_dynamic_modifier = { modifier = LEY_naval_industry_momentum }
+				
+				clear_variable = LEY_ind_momentum_doc_speed
+				clear_variable = LEY_ind_momentum_cg_factor
+				clear_variable = LEY_ind_momentum_doc_speed_step
+				clear_variable = LEY_ind_momentum_cg_step
+			}
+		}
+	}
 }
 

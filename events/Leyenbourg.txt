@@ -408,7 +408,7 @@ country_event = {
 	id = leyenbourg_megalomania.01
 	title = leyenbourg_megalomania.01.t
 	desc = leyenbourg_megalomania.01.desc
-	picture = GFX_report_event_generic_mussolini
+	picture = GFX_duke_zlatkow_speech
 	
 	is_triggered_only = yes
 
@@ -457,7 +457,7 @@ country_event = {
 	id = leyenbourg_megalomania.02
 	title = leyenbourg_megalomania.02.t
 	desc = leyenbourg_megalomania.02.desc
-	picture = GFX_report_event_generic_factory
+	picture = GFX_generic_event_factories
 	
 	is_triggered_only = yes
 	
@@ -465,8 +465,8 @@ country_event = {
 	option = { 
 		name = leyenbourg_megalomania.02.a
 
-		add_political_power = -25
-		add_stability = -0.03
+		add_political_power = -125
+		add_stability = -0.05
 	}
 }
 
@@ -476,7 +476,7 @@ country_event = {
 	id = leyenbourg_megalomania.03
 	title = leyenbourg_megalomania.03.t
 	desc = leyenbourg_megalomania.03.desc
-	picture = GFX_report_event_generic_factory
+	picture = GFX_generic_event_factories
 	
 	is_triggered_only = yes
 
@@ -488,8 +488,8 @@ country_event = {
 	option = { 
 		name = leyenbourg_megalomania.03.a
 
-		add_political_power = 50
-		add_stability = 0.03
+		add_political_power = 75
+		add_stability = 0.05
 
 		add_timed_idea = {
 			idea = LEY_strengthened_heavy_industry
@@ -498,3 +498,344 @@ country_event = {
 	}
 }
 
+### STRENGTHEN THE ARMY ###
+# Strengthen the army - MEGALOMANIA
+country_event = {
+	id = leyenbourg_megalomania.11
+	title = leyenbourg_megalomania.11.t
+	desc = leyenbourg_megalomania.11.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+			
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.11.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_army_active
+
+			# Starting values (buff)
+			set_variable = { LEY_army_momentum_mob_speed = 0.25 }
+			set_variable = { LEY_army_momentum_rp_factor = 0.10 }
+
+			# Weekly steps over ~42 weeks (300 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 42 ≈ 0.012 per week
+			set_variable = { LEY_army_momentum_mob_speed_step = -0.012 }
+			# (0.15 - (-0.10)) / 42 ≈ 0.0060 per week
+			set_variable = { LEY_army_momentum_rp_step = -0.0060 }
+
+			add_dynamic_modifier = { modifier = LEY_army_growth_momentum }
+		}
+
+		activate_mission = LEY_megalomania_strengthen_the_army
+	}
+}
+
+# Strengthen the army - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.12
+	title = leyenbourg_megalomania.12.t
+	desc = leyenbourg_megalomania.12.desc
+	picture = GFX_generic_event_army_march
+	
+	is_triggered_only = yes
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_failed_missions = yes
+	#	}
+	#}
+
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.12.a
+		
+		add_political_power = -125
+		add_war_support = -0.05
+		add_timed_idea = {
+			idea = LEY_disgruntlement_in_the_army
+			days = 180
+		}	
+	}
+}
+
+# Strengthen the army - SUCCESS 
+country_event = {
+	id = leyenbourg_megalomania.13
+	title = leyenbourg_megalomania.13.t
+	desc = leyenbourg_megalomania.13.desc
+	picture = GFX_generic_event_army_march
+	
+	is_triggered_only = yes
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_successful_missions = yes
+	#	}
+	#}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.13.a
+		
+		army_experience = 50
+		add_command_power = 25
+		add_war_support = 0.03
+		add_timed_idea = {
+			idea = LEY_strengthened_the_army
+			days = 365
+		}
+	}
+}
+
+### STOCKPILE EQUIPMENT ###
+# Stockpile Equipment - MEGALOMANIA
+country_event = {
+	id = leyenbourg_megalomania.21
+	title = leyenbourg_megalomania.21.t
+	desc = leyenbourg_megalomania.21.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+			#Establish goal
+			set_variable = { LEY_megalomania_infantry_need = num_equipment@infantry_equipment }
+			set_variable = { LEY_megalomania_support_need = num_equipment@support_equipment }
+			set_variable = { LEY_megalomania_artillery_need = num_equipment@artillery_equipment }
+			add_to_variable = { LEY_megalomania_infantry_need = 12500 }
+			add_to_variable = { LEY_megalomania_infantry_need = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+			add_to_variable = { LEY_megalomania_support_need = 2500 }
+			add_to_variable = { LEY_megalomania_support_need = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+			add_to_variable = { LEY_megalomania_artillery_need = 500 }
+			add_to_variable = { LEY_megalomania_artillery_need = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.21.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_production_active
+
+			# Starting values (buff)
+			set_variable = { LEY_production_momentum_factory_effi_gain_factor = 0.25 }
+			set_variable = { LEY_production_momentum_factory_max_effi_factor = 0.10 }
+			set_variable = { LEY_production_momentum_lack_of_resources_penalty = -0.10 }
+
+			# Weekly steps over ~28 weeks (200 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 28 ≈ 0.018 per week
+			set_variable = { LEY_production_momentum_factory_effi_gain_factor_step = -0.018 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_production_momentum_factory_max_effi_factor_step = -0.0089 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_production_momentum_lack_of_resources_penalty_step = 0.0089 }
+
+			add_dynamic_modifier = { modifier = LEY_equipment_production_momentum }
+		}
+
+		activate_mission = LEY_megalomania_stockpile_equipment
+
+	}
+}
+
+# Stockpile Equipment - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.22
+	title = leyenbourg_megalomania.22.t
+	desc = leyenbourg_megalomania.22.desc
+	picture = GFX_report_event_generic_truck
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_failed_missions = yes
+	#	}
+	#}
+
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.22.a
+		
+		add_political_power = -125
+		add_war_support = -0.05
+		add_timed_idea = {
+			idea = LEY_supply_issues
+			days = 180
+		}		
+	}
+}
+
+# Stockpile Equipment - SUCCESS 
+country_event = {
+	id = leyenbourg_megalomania.23
+	title = leyenbourg_megalomania.23.t
+	desc = leyenbourg_megalomania.23.desc
+	picture = GFX_report_event_generic_truck
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_successful_missions = yes
+	#	}
+	#}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.23.a
+		
+		add_political_power = 50
+		add_war_support = 0.03
+		add_timed_idea = {
+			idea = LEY_stocked_supplies
+			days = 365
+		}
+	}
+}
+
+### STOCKPILE FUEL ###
+# Stockpile Fuel - MEGALOMANIA
+country_event = {
+	id = leyenbourg_megalomania.31
+	title = leyenbourg_megalomania.31.t
+	desc = leyenbourg_megalomania.31.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#	}
+	#}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.31.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_fuel_active
+
+			# Starting values (buff)
+			set_variable = { LEY_fuel_momentum_silo_speed = 0.25 }
+			set_variable = { LEY_fuel_momentum_fuel_gain_factor = 0.10 }
+
+			# Weekly steps over ~42 weeks (300 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 42 ≈ 0.012 per week
+			set_variable = { LEY_fuel_momentum_silo_speed_step = -0.012 }
+			# (0.15 - (-0.10)) / 42 ≈ 0.0060 per week
+			set_variable = { LEY_fuel_momentum_fuel_gain_factor_step = -0.0060 }
+
+			add_dynamic_modifier = { modifier = LEY_fuel_momentum }
+		}
+
+		activate_mission = LEY_megalomania_stockpile_fuel
+
+
+	}
+}
+
+# Stockpile Fuel - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.32
+	title = leyenbourg_megalomania.32.t
+	desc = leyenbourg_megalomania.32.desc
+	picture = GFX_report_event_tank_factory
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_failed_missions = yes
+	#	}
+	#}
+
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.32.a
+		
+		add_political_power = -125
+		add_war_support = -0.05		
+	}
+}
+
+# Stockpile Fuel - SUCCESS 
+country_event = {
+	id = leyenbourg_megalomania.33
+	title = leyenbourg_megalomania.33.t
+	desc = leyenbourg_megalomania.33.desc
+	picture = GFX_report_event_tank_factory
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_successful_missions = yes
+	#	}
+	#}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.33.a
+		
+		army_experience = 25
+		navy_experience = 25
+		air_experience = 25
+		add_war_support = 0.05
+		add_timed_idea = {
+			idea = LEY_fuel_reserves
+			days = 365
+		}
+	}
+}

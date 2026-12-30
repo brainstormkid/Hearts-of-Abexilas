@@ -208,6 +208,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			# Remove Oil/Lava reserves and add them later down the line over a new focus tree
 		}
 	}
 
@@ -1227,7 +1228,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			add_ideas = from_rubble_to_gold
+			add_timed_idea = {
+				idea = from_rubble_to_gold
+				days = 700
+			}
 			601 = {
 				add_building_construction = {
 					type = industrial_complex

@@ -55,6 +55,12 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/LEY_herrschers_bestimmung.dds"
 	}
 	
+	SpriteType = { 
+		name = "GFX_duke_zlatkow_speech"
+		texturefile = "gfx/event_pictures/country_leyenbourg_duke_zlatkow_speech.dds"
+	}
+	
+	
 	#GAR
 	SpriteType = {
 		name = "GFX_venipher_disappears"
@@ -151,6 +157,16 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_dedication_3"
 		texturefile = "gfx/event_pictures/dedication_3.dds"
+	}
+	
+	#Generic
+	SpriteType = {
+		name = "GFX_generic_event_army_march"
+		texturefile = "gfx/event_pictures/generic_event_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_generic_event_factories"
+		texturefile = "gfx/event_pictures/generic_event_factories.dds"
 	}
 
 }

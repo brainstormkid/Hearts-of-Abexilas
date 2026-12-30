@@ -148,8 +148,18 @@
  LEY_alexandriadocks:0 "Alexandria Docks"
  LEY_alexandriadocks_desc:0 "TBA"
  ### LEY Megalomania
- LEY_strengthened_heavy_industry:0 "Strengthended Heavy Industry"
- LEY_strengthened_heavy_industry_desc:0 "We managed to secure a strong industrial base for our country in a short period of time"
+ LEY_strengthened_heavy_industry:0 "Strengthened Heavy Industry"
+ LEY_strengthened_heavy_industry_desc:0 "We managed to secure a strong industrial base for our country in a short period of time."
+ LEY_strengthened_the_army:0 "Strengthened Army"
+ LEY_strengthened_the_army_desc:0 "We managed to strengthen our army tremendously. This will help us secure our borders in the future."
+ LEY_disgruntlement_in_the_army:0 "Disgruntlement in the Army"
+ LEY_disgruntlement_in_the_army_desc:0 "We were not able to militarize in the way we hoped. Our army moral is at an all time low as we have to fear for our future."
+ LEY_supply_issues:0 "Supply Issues"
+ LEY_supply_issues_desc:0 "Due to the lack of equipment we might not be able to supply our army in time in case of an invasion of our lands."
+ LEY_stocked_supplies:0 "Stocked Supplies"
+ LEY_stocked_supplies_desc:0 "Our stockpiles are full of equipment. In case of war we can easily supply our troops with everything necessary."
+ LEY_fuel_reserves:0 "Fuel Reserves"
+ LEY_fuel_reserves_desc:0 "Our Fuel Reserves are full. In case of war we can now easily supply our troops a equipment."
 
 # Squatter ideas
  no_central_gov:0 "No Central Government"

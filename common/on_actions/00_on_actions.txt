@@ -100,6 +100,85 @@ on_actions = {
 				}
 			}
 		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_army_active 
+				}
+				
+				# Decay army mobalization speed: +0.25 -> -0.25
+				add_to_variable = { LEY_army_momentum_mob_speed = LEY_army_momentum_mob_speed_step }
+				clamp_variable = {
+					var = LEY_army_momentum_mob_speed
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift recruitable population factor: +0.10 -> -0.15
+				add_to_variable = { LEY_army_momentum_rp_factor = LEY_army_momentum_rp_step }
+				clamp_variable = {
+					var = LEY_army_momentum_rp_factor
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_production_active 
+				}
+				
+				# Decay factory effi gain speed: +0.25 -> 0.25
+				add_to_variable = { LEY_production_momentum_factory_effi_gain_factor = LEY_production_momentum_factory_effi_gain_factor_step }
+				clamp_variable = {
+					var = LEY_production_momentum_factory_effi_gain_factor
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift factory max effi factor: 0.10 -> -0.15
+				add_to_variable = { LEY_production_momentum_factory_max_effi_factor = LEY_production_momentum_factory_max_effi_factor_step }
+				clamp_variable = {
+					var = LEY_production_momentum_factory_max_effi_factor
+					min = -0.10
+					max = 0.15
+				}
+				# Shift lack of resources penalty: -0.10 -> 0.15
+				add_to_variable = { LEY_production_momentum_lack_of_resources_penalty = LEY_production_momentum_lack_of_resources_penalty_step }
+				clamp_variable = {
+					var = LEY_production_momentum_lack_of_resources_penalty
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_fuel_active 
+				}
+				
+				# Decay fuel silo construction speed: +0.25 -> 0.25
+				add_to_variable = { LEY_fuel_momentum_silo_speed = LEY_fuel_momentum_silo_speed_step }
+				clamp_variable = {
+					var = LEY_fuel_momentum_silo_speed
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift fuel gain factor: 0.10 -> -0.15
+				add_to_variable = { LEY_fuel_momentum_fuel_gain_factor = LEY_fuel_momentum_fuel_gain_factor_step }
+				clamp_variable = {
+					var = LEY_fuel_momentum_fuel_gain_factor
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
 	}
 	# Nuke Drop Trigger
 	on_nuke_drop = {

@@ -56,12 +56,35 @@ LEY_leyenbourg_minority = {
 	state_resources_factor = -0.05
 	recruitable_population_factor = -0.05
 }
+### Megalomania
 LEY_heavy_industry_momentum = {
-	icon = GFX_modifiers_LEY_valandious_industry
+	icon = GFX_modifiers_LEY_heavy_industry_momentum
 	enable = { always = yes }
 	
 	production_speed_industrial_complex_factor = LEY_ind_momentum_civ_speed
 	consumer_goods_factor = LEY_ind_momentum_cg_factor
+}
+LEY_army_growth_momentum = {
+	icon = GFX_modifiers_LEY_army_growth_momentum
+	enable = { always = yes }
+	
+	mobilization_speed  = LEY_army_momentum_mob_speed
+	conscription_factor = LEY_army_momentum_rp_factor
+}
+LEY_equipment_production_momentum = {
+	icon = GFX_modifiers_LEY_equipment_production_momentum #tba
+	enable = { always = yes }
+	
+	production_factory_efficiency_gain_factor  = LEY_production_momentum_factory_effi_gain_factor
+	production_factory_max_efficiency_factor = LEY_production_momentum_factory_max_effi_factor
+	production_lack_of_resource_penalty_factor = LEY_production_momentum_lack_of_resources_penalty
+}
+LEY_fuel_momentum = {
+	icon = GFX_modifiers_LEY_fuel_momentum #tba
+	enable = { always = yes }
+	
+	production_speed_fuel_silo_factor = LEY_fuel_momentum_silo_speed
+	fuel_gain_factor = LEY_fuel_momentum_fuel_gain_factor
 }
 
 EJZ_the_ejzermkejt_idea = {
