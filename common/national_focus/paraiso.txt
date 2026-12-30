@@ -1,6 +1,6 @@
 focus_tree = {
 	id = PAR
-	continuous_focus_position = { x = 7940 y = 2220 } 
+	continuous_focus_position = { x = 6990 y = 1830 } 
 	country = {
 		factor = 0
 		modifier = {
@@ -31,12 +31,14 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_MANPOWER
 		}
-		completion_reward = {
-		add_manpower = 15000
-		add_war_support = 0.1
-		add_political_power = -25
-		}
 		prerequisite = { focus = PAR_remembrance  }
+		select_effect = {
+
+
+add_manpower = 1500
+
+
+}
 	}
 
 	#Eyes To The North
@@ -49,14 +51,8 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_ANNEXATION
 		}
-		completion_reward = {
-        create_wargoal = {
-            target = ZAM
-            type = take_state_focus
-            generator = { 123 }
-        }
-		}
 		prerequisite = { focus = PAR_rebuild_the_army  }
+		mutually_exclusive = { focus = PAR_make_a_deal_with_gertek  } mutually_exclusive = { focus = PAR_eyes_to_the_north  }
 	}
 
 	#Call Saiko
@@ -69,15 +65,7 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-		add_political_power = -150
-		add_stability = 0.4
-		add_war_support = -0.3
-		add_manpower = 1200
-		add_popularity = { ideology = imperialist popularity = .85 }
-		}
-		prerequisite = { focus = PAR_eyes_to_the_north  } 
-		prerequisite = { focus = PAR_make_a_deal_with_gertek  }
+		prerequisite = { focus = PAR_eyes_to_the_north  } prerequisite = { focus = PAR_make_a_deal_with_gertek  }
 	}
 
 	#Reclaim The Kingdom
@@ -90,187 +78,59 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-	    add_political_power = 150
-		add_manpower = 1500
-		add_war_support = 0.3
-		set_cosmetic_tag =  PAR_imperialist
-		set_politics = {
-            ruling_party = imperialist
-            elections_allowed = no
-            last_election = "1935.12.17"
-            election_frequency = 0
-          }
-		}
-		prerequisite = { focus = PAR_revitalize_cactus_farms  } 
-		prerequisite = { focus = PAR_expand_obsidian_forges  }
+		prerequisite = { focus = PAR_revitalize_cactus_farms  } prerequisite = { focus = PAR_expand_obsidian_forges  }
 	}
 
-	#The Industrial Revolution
-	focus = {
-		id = PAR_the_industrial_revolution
-		icon = GFX_goal_generic_construct_civilian
-		x = 11
-		y = 4
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-		495 = {
-			add_building_construction = {
-                type = arms_factory
-                level = 4
-                instant_build = yes
-			}
-			add_building_construction = {
-                type = infrastructure
-                level = 1
-                instant_build = yes
-            }
-		}
-				add_political_power = 50
-		}
-		prerequisite = { focus = PAR_rebuild_the_kingdom  }
-	}
-
-	#Establish The Paraíso Union
+	#Establish the Paraíso Union
 	focus = {
 		id = PAR_establishtheparaisounion
-		icon = GFX_PAR_establishtheparaisounion-645551
-		x = 11
-		y = 5
+		icon = GFX_PAR_establishtheparaisounion-262060
+		x = 10
+		y = 4
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-        completion_reward = {
-			add_political_power = -100
-			add_stability = 0.25
-		    set_party_rule = {
-            ideology = absolutist
-            desc = TAG_my_rule_description
-            can_create_factions = yes
-			}
-		}
-		prerequisite = { focus = PAR_the_industrial_revolution  }
+		prerequisite = { focus = PAR_rebuild_the_kingdom  }
 	}
 
-	#Fulfil The Destiny
+	#Royal Council
 	focus = {
-		id = PAR_fulfil_the_destiny
-		icon = GFX_focus_generic_treaty
-		x = 11
-		y = 12
-		cost = 7
+		id = PAR_royal_council
+		icon = GFX_PAR_royal_council-645591
+		x = 8
+		y = 7
+		cost = 4
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        create_wargoal = {
-            target = QYN
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = ZAM
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = GEH
-            type = take_state_focus
-            generator = { 123 }
-        }
-		add_manpower = 15000
-		add_political_power = 100
-		}
-		prerequisite = { focus = PAR_military_construction  } 
-		prerequisite = { focus = PAR_civilian_construction  } 
-		prerequisite = { focus = PAR_division_speed  } 
-		prerequisite = { focus = PAR_troop_training  } 
-		prerequisite = { focus = PAR_stability  } 
-		prerequisite = { focus = PAR_war_support  }
+		prerequisite = { focus = PAR_alejandrosmandate  }
 	}
 
-	#Create an Empire
+	#The Royal Treasury
 	focus = {
-		id = PAR_create_an_empire
-		icon = GFX_PAR_create_an_empire-645781
-		x = 11
-		y = 13
-		cost = 7
+		id = PAR_the_royal_treasury
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 16
+		y = 7
+		cost = 4
 		search_filters = {
-			FOCUS_FILTER_INDUSTRY
+			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        set_cosmetic_tag =  PAR_absolutist_empire
-		add_political_power = -50
-		add_stability = 0.2
-		}
-		available = {
-			controls_state = 408 #Gertek Capital
-			controls_state = 505 #Zamotz Capital
-			controls_state = 547 #Qynthos-Centuria Capital
-		}
-		prerequisite = { focus = PAR_fulfil_the_destiny  }
+		prerequisite = { focus = PAR_alejandrosmandate  }
 	}
 
-	#Create The Velarim Puppet
+	#The Royal Guard
 	focus = {
-		id = PAR_create_the_velarim_puppet
-		icon = GFX_PAR_create_the_velarim_puppet-59
-		x = 11
-		y = 14
-		cost = 7
+		id = PAR_the_royal_guard
+		icon = GFX_PAR_the_royal_guard-645838
+		x = 14
+		y = 7
+		cost = 4
 		search_filters = {
-			FOCUS_FILTER_STABILITY
+			FOCUS_FILTER_POLITICAL
 		}
-        completion_reward = {
-		 create_wargoal = {
-            target = VEA
-            type = take_state_focus
-            generator = { 123 }
-        }
-		}
-		prerequisite = { focus = PAR_create_an_empire  }
-	}
-
-	#Conquer Adramis
-	focus = {
-		id = PAR_conquer_adramis
-		icon = GFX_focus_generic_combined_arms
-		x = 11
-		y = 15
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-        create_wargoal = {
-            target = ERI
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = LAV
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = COV
-            type = take_state_focus
-            generator = { 123 }
-        }
-		create_wargoal = {
-            target = DON
-            type = take_state_focus
-            generator = { 123 }
-        }
-		add_manpower = 15000
-		add_political_power = 100
-		}
-		prerequisite = { focus = PAR_create_the_velarim_puppet  }
+		prerequisite = { focus = PAR_alejandrosmandate  }
 	}
 
 	#Revitalize Cactus Farms
@@ -282,17 +142,6 @@ focus_tree = {
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			470 = {
-				add_building_construction = {
-					type = industrial_complex
-            	    level = 2
-                 	instant_build = yes
-				}
-			}
-			add_political_power = -50
-			add_stability = 0.2
 		}
 		prerequisite = { focus = PAR_call_saiko  }
 	}
@@ -307,18 +156,8 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-        completion_reward = {
-		470 = {
-	    add_building_construction = {
-                type = arms_factory
-                level = 2
-                instant_build = yes
-			     }
-		}
-		   add_political_power = -50
-		   add_war_support = 0.1
-		}
 		prerequisite = { focus = PAR_call_saiko  }
+		mutually_exclusive = { focus = PAR_expand_obsidian_forges  } mutually_exclusive = { focus = PAR_revitalize_cactus_farms  }
 	}
 
 	#Rebuild Aberration
@@ -330,17 +169,6 @@ focus_tree = {
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			471 = {
-				add_building_construction = {
-					type = arms_factory
-					level = 4
-					instant_build = yes
-				}
-			}
-			add_political_power = 50
-			add_war_support = 0.1
 		}
 		prerequisite = { focus = PAR_reclaim_the_kingdom  }
 	}
@@ -355,14 +183,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_RESEARCH
 		}
-		completion_reward = {
-			add_political_power = -25
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = air_equipment
-			}
-		}
 		prerequisite = { focus = PAR_rebuild_aberration  }
 	}
 
@@ -376,58 +196,21 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			517 = {
-			add_building_construction = {
-                   type = dockyard
-                   level = 4
-                   instant_build = yes
-                }
-			}
-		}
 		prerequisite = { focus = PAR_rebuild_aberration  }
+		mutually_exclusive = { focus = PAR_take_to_the_skyes  } mutually_exclusive = { focus = PAR_take_to_the_sea  }
 	}
 
-	#Build A Military
+	#A Kingdom in the Making
 	focus = {
-		id = PAR_build_a_military
-		icon = GFX_focus_generic_manpower
+		id = PAR_a_kingdom_in_the_making
+		icon = GFX_PAR_a_kingdom_in_the_making-645679
 		x = 12
-		y = 6
+		y = 4
 		cost = 4
 		search_filters = {
-			FOCUS_FILTER_MANPOWER
+			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = 0.05
-			add_manpower = 15000
-		}
-		prerequisite = { focus = PAR_establishtheparaisounion  }
-	}
-
-	#Build A Airforce
-	focus = {
-		id = PAR_build_a_airforce
-		icon = GFX_goal_generic_build_airforce
-		x = 10
-		y = 6
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 5
-				category = air_equipment
-			}
-			add_political_power = -150
-			add_war_support = -0.1
-		}
-		prerequisite = { focus = PAR_establishtheparaisounion  }
+		prerequisite = { focus = PAR_rebuild_the_kingdom  }
 	}
 
 	#Rei's Bulwark
@@ -440,18 +223,7 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-		completion_reward = {
-			495 = {
-        		add_building_construction = {
-					type = bunker
-            	    level = 3
-            	    instant_build = yes
-            	}
-			}
-			add_political_power = 50
-		}
-		prerequisite = { focus = PAR_take_to_the_skyes  } 
-		prerequisite = { focus = PAR_take_to_the_sea  }
+		prerequisite = { focus = PAR_take_to_the_skyes  } prerequisite = { focus = PAR_take_to_the_sea  }
 	}
 
 	#Drag In Partybro
@@ -464,9 +236,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        activate_advisor = [PAR_partybro]
-		}
 		prerequisite = { focus = PAR_reisbulwark  }
 	}
 
@@ -474,16 +243,11 @@ focus_tree = {
 	focus = {
 		id = PAR_start_of_a_new_beginning
 		icon = GFX_focus_AST_rats_tobruk
-		x = 4
+		x = 2
 		y = 14
 		cost = 2
 		search_filters = {
 			FOCUS_FILTER_STABILITY
-		}
-		completion_reward = {
-			add_political_power = 50
-			add_stability = 0.05
-			add_manpower = 25000
 		}
 		prerequisite = { focus = PAR_drag_in_partybro  }
 	}
@@ -498,17 +262,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			470 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 3
-                   instant_build = yes
-                }
-			}
-		}
 		prerequisite = { focus = PAR_start_of_a_new_beginning  }
 	}
 
@@ -516,27 +269,11 @@ focus_tree = {
 	focus = {
 		id = PAR_a_stedfast_purpose
 		icon = GFX_goal_generic_construction2
-		x = 4
+		x = 2
 		y = 16
 		cost = 10
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_stability = -0.1
-			470 = {
-			add_building_construction = {
-                   type = infrastructure
-                   level = 2
-                   instant_build = yes
-                }
-			}
-				add_tech_bonus = {
-				bonus = 0.75
-				uses = 1
-				category = industry
-		    }
 		}
 		prerequisite = { focus = PAR_realizing_our_purpose  }
 	}
@@ -551,22 +288,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-		completion_reward = {
-			add_political_power = -25
-		    add_war_support = 0.3
-			495 = {
-			add_building_construction = {
-                   type = arms_factory
-                   level = 2
-                   instant_build = yes
-                }
-			}
-				add_tech_bonus = {
-				bonus = 0.5
-				uses = 1
-				category = electronics
-		    }
-		}
 		prerequisite = { focus = PAR_a_stedfast_purpose  }
 	}
 
@@ -574,22 +295,11 @@ focus_tree = {
 	focus = {
 		id = PAR_a_prelude_to_revenge
 		icon = GFX_focus_generic_navy_battleship2
-		x = 4
+		x = 3
 		y = 18
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			add_political_power = 50
-		    add_stability = 0.2
-			495 = {
-			add_building_construction = {
-                   type = dockyard
-                   level = 4
-                   instant_build = yes
-                }
-			}
 		}
 		prerequisite = { focus = PAR_ever_faithful_to_the_cause  }
 	}
@@ -598,162 +308,55 @@ focus_tree = {
 	focus = {
 		id = PAR_ready_the_guard
 		icon = GFX_focus_generic_little_entente
-		x = 2
+		x = 1
 		y = 20
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-		    add_stability = -0.3
-			add_war_support = 0.3
-			add_manpower = 15000
-        }
 		prerequisite = { focus = PAR_a_prelude_to_revenge  }
+		mutually_exclusive = { focus = PAR_ready_the_wings  } mutually_exclusive = { focus = PAR_ready_the_sea  }
 	}
 
 	#Ready the Wings
 	focus = {
 		id = PAR_ready_the_wings
 		icon = GFX_goal_generic_air_fighter
-		x = 4
+		x = 3
 		y = 20
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-		completion_reward = {
-		    add_stability = -0.3
-			add_war_support = 0.3
-			add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = air_equipment
-			}
-		}
 		prerequisite = { focus = PAR_a_prelude_to_revenge  }
+		mutually_exclusive = { focus = PAR_ready_the_guard  } mutually_exclusive = { focus = PAR_ready_the_wings  } mutually_exclusive = { focus = PAR_ready_the_sea  }
 	}
 
 	#Ready the Sea
 	focus = {
 		id = PAR_ready_the_sea
 		icon = GFX_focus_generic_destroyer
-		x = 6
+		x = 5
 		y = 20
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
 		}
-		completion_reward = {
-		    add_stability = -0.3
-			add_war_support = 0.3
-			495 = {
-			add_building_construction = {
-                   type = dockyard
-                   level = 3
-                   instant_build = yes
-                }
-			}
-		}
 		prerequisite = { focus = PAR_a_prelude_to_revenge  }
+		mutually_exclusive = { focus = PAR_ready_the_guard  } mutually_exclusive = { focus = PAR_ready_the_wings  }
 	}
 
-	#Construct Esperanza
+	#Establish the National Government
 	focus = {
-		id = PAR_construct_esperanza
-		icon = GFX_goal_generic_construct_civ_factory
-		x = 11
-		y = 7
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-		517 = {
-		add_building_construction = {
-                    type = industrial_complex
-                    level = 4
-                    instant_build = yes
-					 }
-		}
-				    add_political_power = -50
-					add_stability = 0.2
-		}
-		prerequisite = { focus = PAR_build_a_military  } 
-		prerequisite = { focus = PAR_build_a_airforce  }
-	}
-
-	#Kira's Part
-	focus = {
-		id = PAR_kiraspart
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
-		x = 7
-		y = 8
+		id = PAR_establish_the_national_government
+		icon = GFX_PAR_establish_the_national_government-645772
+		x = 8
+		y = 4
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-        activate_advisor = [PAR_kira]
-		}
-		prerequisite = { focus = PAR_construct_esperanza  }
-	}
-
-	#Timesoul's Part
-	focus = {
-		id = PAR_timesoulspart
-		icon = GFX_focus_generic_concessions
-		x = 15
-		y = 8
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-        activate_advisor = [PAR_timesoul]
-		}
-		prerequisite = { focus = PAR_construct_esperanza  }
-	}
-
-	#Elytra Troopers
-	focus = {
-		id = PAR_elytra_troopers
-		icon = GFX_focus_generic_paratrooper
-		x = 9
-		y = 7
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_MANPOWER
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 1
-				category = special_forces_doctrine
-			}
-		}
-		prerequisite = { focus = PAR_build_a_airforce  }
-	}
-
-	#Tank Builds
-	focus = {
-		id = PAR_tank_builds
-		icon = GFX_goal_generic_army_tanks
-		x = 13
-		y = 7
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_MANPOWER
-		}
-		completion_reward = {
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = armor
-			}
-		}
-		prerequisite = { focus = PAR_build_a_military  }
+		prerequisite = { focus = PAR_rebuild_the_kingdom  }
 	}
 
 	#New Outlooks
@@ -779,7 +382,7 @@ focus_tree = {
 			FOCUS_FILTER_INDUSTRY
 		}
 		prerequisite = { focus = PAR_new_outlooks  }
-		mutually_exclusive = { focus = PAR_investing_in_our_workers  }
+		mutually_exclusive = { focus = PAR_investing_in_our_farmers  } mutually_exclusive = { focus = PAR_investing_in_our_workers  }
 	}
 
 	#Investing in our Workers
@@ -793,233 +396,95 @@ focus_tree = {
 			FOCUS_FILTER_INDUSTRY
 		}
 		prerequisite = { focus = PAR_new_outlooks  }
-		mutually_exclusive = { focus = PAR_investing_in_our_farmers  } 
 	}
 
-	#Alejandro’s Part
+	#Strengthen the Crown
 	focus = {
-		id = PAR_alejandrospart
-		icon = GFX_PAR_alejandrospart-646269
-		x = 11
-		y = 8
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = 0.1
-		}
-		prerequisite = { focus = PAR_construct_esperanza  }
-	}
-
-	#External
-	focus = {
-		id = PAR_external
-		icon = GFX_goal_generic_neutrality_focus
-		x = 11
-		y = 9
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 200
-			add_stability = -0.3
-		}
-		prerequisite = { focus = PAR_alejandrospart  }
-	}
-
-	#Construction
-	focus = {
-		id = PAR_construction
-		icon = GFX_goal_generic_construction2
-		x = 7
-		y = 9
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			add_political_power = -50
-		    add_stability = 0.2
-			add_tech_bonus = {
-				bonus = 0.5
-				uses = 1
-				category = industry
-		    }
-				add_manpower = -5000
-		}
-		prerequisite = { focus = PAR_kiraspart  }
-	}
-
-	#Stability
-	focus = {
-		id = PAR_stability
-		icon = GFX_PAR_stability-646368
-		x = 14
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = 0.2
-			add_manpower = 15000
-		}
-		prerequisite = { focus = PAR_recruitment  }
-	}
-
-	#War Support
-	focus = {
-		id = PAR_war_support
-		icon = GFX_focus_generic_support_the_left_right
-		x = 16
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_war_support = 0.3
-			add_manpower = 15000
-		}
-		prerequisite = { focus = PAR_recruitment  }
-	}
-
-	#Civilian Construction
-	focus = {
-		id = PAR_civilian_construction
-		icon = GFX_goal_generic_construct_civilian
-		x = 8
-		y = 11
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_INDUSTRY
-		}
-		completion_reward = {
-			add_political_power = -50
-		    add_stability = 0.2
-			517 = {
-			add_building_construction = {
-                   type = industrial_complex
-                   level = 4
-                   instant_build = yes
-                }
-			}
-				add_manpower = -5000
-		}
-		prerequisite = { focus = PAR_construction  }
-	}
-
-	#Military Construction
-	focus = {
-		id = PAR_military_construction
-		icon = GFX_goal_generic_military_sphere
+		id = PAR_strengthen_the_crown
+		icon = GFX_PAR_strengthen_the_crown-646122
 		x = 6
-		y = 11
+		y = 7
 		cost = 4
 		search_filters = {
-			FOCUS_FILTER_INDUSTRY
+			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-			add_political_power = -50
-		    add_stability = 0.2
-			517 = {
-			add_building_construction = {
-                   type = arms_factory
-                   level = 4
-                   instant_build = yes
-                }
-			}
-				add_manpower = -5000
-		}
-		prerequisite = { focus = PAR_construction  }
+		prerequisite = { focus = PAR_alejandrosmandate  }
 	}
 
-	#Recruitment
+	#A National Identity
 	focus = {
-		id = PAR_recruitment
-		icon = GFX_goal_demand_sudetenland
-		x = 15
-		y = 9
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_MANPOWER
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = 0.2
-			add_war_support = -0.1
-			add_manpower = 15000
-		}
-		prerequisite = { focus = PAR_timesoulspart  }
-	}
-
-	#Troop Training
-	focus = {
-		id = PAR_troop_training
-		icon = GFX_focus_chi_army_reform
-		x = 12
-		y = 11
-		cost = 7
-		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = -0.1
-			add_war_support = 0.2
-			add_manpower = 15000
-		}
-		prerequisite = { focus = PAR_external  }
-	}
-
-	#Division Speed
-	focus = {
-		id = PAR_division_speed
-		icon = GFX_goal_generic_army_motorized
-		x = 10
-		y = 11
+		id = PAR_a_national_identity
+		icon = GFX_goal_unknown
+		x = 17
+		y = 10
 		cost = 4
 		search_filters = {
-			FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_POLITICAL
 		}
-		completion_reward = {
-		    add_tech_bonus = {
-				bonus = 0.5
-				uses = 2
-				category = infantry
-			}
-        add_political_power = 50
-		add_stability = 0.2
+		prerequisite = { focus = PAR_samutersonsresponsibility  }
+	}
+
+	#The Paraíso Charter
+	focus = {
+		id = PAR_theparaisocharter
+		icon = GFX_focus_generic_treaty
+		x = 14
+		y = 4
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = PAR_external  }
+		prerequisite = { focus = PAR_rebuild_the_kingdom  }
+	}
+
+	#Alejandro's Mandate
+	focus = {
+		id = PAR_alejandrosmandate
+		icon = GFX_goal_generic_demand_territory
+		x = 11
+		y = 6
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_national_assembly  } prerequisite = { focus = PAR_a_capital_for_the_kingdom  }
+	}
+
+	#A National Assembly
+	focus = {
+		id = PAR_a_national_assembly
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 9
+		y = 5
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_establishtheparaisounion  } prerequisite = { focus = PAR_establish_the_national_government  }
+	}
+
+	#A Capital for the Kingdom
+	focus = {
+		id = PAR_a_capital_for_the_kingdom
+		icon = GFX_goal_unknown
+		x = 13
+		y = 5
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_kingdom_in_the_making  } prerequisite = { focus = PAR_theparaisocharter  }
 	}
 
 	#Remind Them of Their Chains
 	focus = {
 		id = PAR_remind_them_of_their_chains
 		icon = GFX_focus_generic_army_tanks2
-		x = 6
+		x = 7
 		y = 22
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_stability = 0.2
-			495 = {
-			add_building_construction = {
-                   type = arms_factory
-                   level = 2
-                   instant_build = yes
-                }
-			}
-				add_manpower = 15000
 		}
 		prerequisite = { focus = PAR_forwhatstocome  }
 	}
@@ -1033,9 +498,6 @@ focus_tree = {
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			
 		}
 		prerequisite = { focus = PAR_rebuild_the_army  }
 	}
@@ -1121,7 +583,7 @@ focus_tree = {
 	focus = {
 		id = PAR_beginning_of_the_war_department
 		icon = GFX_goal_generic_military_sphere
-		x = 33
+		x = 32
 		y = 3
 		cost = 10
 		search_filters = {
@@ -1133,7 +595,7 @@ focus_tree = {
 	focus = {
 		id = PAR_revitalizing_the_army
 		icon = GFX_goal_generic_army_doctrines
-		x = 30
+		x = 29
 		y = 4
 		cost = 4
 		search_filters = {
@@ -1146,20 +608,21 @@ focus_tree = {
 	focus = {
 		id = PAR_infantry_focus
 		icon = GFX_PAR_infantry_focus-645755
-		x = 28
+		x = 27
 		y = 5
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = PAR_revitalizing_the_army  }
+		mutually_exclusive = { focus = PAR_infantry_focus  } mutually_exclusive = { focus = PAR_tank_focus  }
 	}
 
 	#Tank Focus
 	focus = {
 		id = PAR_tank_focus
 		icon = GFX_focus_generic_tank_production
-		x = 31
+		x = 30
 		y = 5
 		cost = 4
 		search_filters = {
@@ -1172,7 +635,7 @@ focus_tree = {
 	focus = {
 		id = PAR_new_soldiers
 		icon = GFX_focus_mex_soldaderas
-		x = 29
+		x = 28
 		y = 6
 		cost = 2
 		search_filters = {
@@ -1185,7 +648,7 @@ focus_tree = {
 	focus = {
 		id = PAR_new_vehicles
 		icon = GFX_PAR_new_vehicles-646322
-		x = 31
+		x = 30
 		y = 6
 		cost = 2
 		search_filters = {
@@ -1198,21 +661,20 @@ focus_tree = {
 	focus = {
 		id = PAR_our_true_goal
 		icon = GFX_PAR_our_true_goal-262051
-		x = 30
+		x = 29
 		y = 7
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
-		prerequisite = { focus = PAR_new_soldiers  } 
-		prerequisite = { focus = PAR_new_vehicles  }
+		prerequisite = { focus = PAR_new_soldiers  } prerequisite = { focus = PAR_new_vehicles  }
 	}
 
 	#Creation of the Navy
 	focus = {
 		id = PAR_creation_of_the_navy
 		icon = GFX_goal_generic_navy_doctrines_tactics
-		x = 33
+		x = 32
 		y = 7
 		cost = 10
 		search_filters = {
@@ -1225,21 +687,20 @@ focus_tree = {
 	focus = {
 		id = PAR_destroyer_effort
 		icon = GFX_PAR_destroyer_effort-645974
-		x = 32
+		x = 31
 		y = 10
 		cost = 2
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = PAR_cruiser_effort  } 
-		prerequisite = { focus = PAR_battleship_effort  }
+		prerequisite = { focus = PAR_cruiser_effort  } prerequisite = { focus = PAR_battleship_effort  }
 	}
 
 	#Submarine effort
 	focus = {
 		id = PAR_submarine_effort
 		icon = GFX_goal_generic_navy_anti_submarine
-		x = 35
+		x = 34
 		y = 9
 		cost = 2
 		search_filters = {
@@ -1252,7 +713,7 @@ focus_tree = {
 	focus = {
 		id = PAR_cruiser_effort
 		icon = GFX_focus_generic_navy_battleship2
-		x = 31
+		x = 30
 		y = 9
 		cost = 2
 		search_filters = {
@@ -1265,7 +726,7 @@ focus_tree = {
 	focus = {
 		id = PAR_battleship_effort
 		icon = GFX_PAR_battleship_effort-404
-		x = 33
+		x = 32
 		y = 9
 		cost = 2
 		search_filters = {
@@ -1278,35 +739,33 @@ focus_tree = {
 	focus = {
 		id = PAR_carrier_effort
 		icon = GFX_goal_generic_navy_carrier
-		x = 34
+		x = 33
 		y = 10
 		cost = 2
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = PAR_battleship_effort  } 
-		prerequisite = { focus = PAR_submarine_effort  }
+		prerequisite = { focus = PAR_battleship_effort  } prerequisite = { focus = PAR_submarine_effort  }
 	}
 
 	#New Components
 	focus = {
 		id = PAR_new_components
 		icon = GFX_PAR_new_components-646206
-		x = 33
+		x = 32
 		y = 11
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = PAR_destroyer_effort  } 
-		prerequisite = { focus = PAR_carrier_effort  }
+		prerequisite = { focus = PAR_destroyer_effort  } prerequisite = { focus = PAR_carrier_effort  }
 	}
 
 	#Beginning of a fleet
 	focus = {
 		id = PAR_beginning_of_a_fleet
 		icon = GFX_PAR_beginning_of_a_fleet-646231
-		x = 34
+		x = 33
 		y = 12
 		cost = 13
 		search_filters = {
@@ -1319,7 +778,7 @@ focus_tree = {
 	focus = {
 		id = PAR_pride_of_the_fleet
 		icon = GFX_focus_generic_africa_naval
-		x = 33
+		x = 32
 		y = 13
 		cost = 13
 		search_filters = {
@@ -1332,7 +791,7 @@ focus_tree = {
 	focus = {
 		id = PAR_a_new_admiral
 		icon = GFX_PAR_a_new_admiral-262009
-		x = 32
+		x = 31
 		y = 14
 		cost = 4
 		search_filters = {
@@ -1345,7 +804,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_raiders
 		icon = GFX_PAR_the_raiders-645956
-		x = 33
+		x = 32
 		y = 15
 		cost = 13
 		search_filters = {
@@ -1358,7 +817,7 @@ focus_tree = {
 	focus = {
 		id = PAR_blotting_out_the_sun
 		icon = GFX_goal_generic_air_doctrine
-		x = 38
+		x = 36
 		y = 4
 		cost = 4
 		search_filters = {
@@ -1371,7 +830,7 @@ focus_tree = {
 	focus = {
 		id = PAR_light_focus
 		icon = GFX_PAR_light_focus-645908
-		x = 35
+		x = 34
 		y = 5
 		cost = 4
 		search_filters = {
@@ -1384,20 +843,21 @@ focus_tree = {
 	focus = {
 		id = PAR_medium_focus
 		icon = GFX_PAR_medium_focus-645948
-		x = 37
+		x = 36
 		y = 5
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
 		prerequisite = { focus = PAR_blotting_out_the_sun  }
+		mutually_exclusive = { focus = PAR_light_focus  } mutually_exclusive = { focus = PAR_medium_focus  } mutually_exclusive = { focus = PAR_heavy_focus  }
 	}
 
 	#Heavy focus
 	focus = {
 		id = PAR_heavy_focus
 		icon = GFX_goal_generic_air_bomber
-		x = 39
+		x = 38
 		y = 5
 		cost = 4
 		search_filters = {
@@ -1410,22 +870,20 @@ focus_tree = {
 	focus = {
 		id = PAR_deploying_death_machines
 		icon = GFX_PAR_deploying_death_machines-646325
-		x = 37
+		x = 36
 		y = 6
 		cost = 13
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		prerequisite = { focus = PAR_light_focus  } 
-		prerequisite = { focus = PAR_medium_focus  } 
-		prerequisite = { focus = PAR_heavy_focus  }
+		prerequisite = { focus = PAR_light_focus  } prerequisite = { focus = PAR_medium_focus  } prerequisite = { focus = PAR_heavy_focus  }
 	}
 
 	#The Final Touches
 	focus = {
 		id = PAR_the_final_touches
 		icon = GFX_PAR_the_final_touches-262010
-		x = 37
+		x = 36
 		y = 7
 		cost = 4
 		search_filters = {
@@ -1438,19 +896,13 @@ focus_tree = {
 	focus = {
 		id = PAR_forwhatstocome
 		icon = GFX_focus_generic_self_management
-		x = 4
+		x = 3
 		y = 21
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = 150
-			add_stability = 0.3
-		}
-		prerequisite = { focus = PAR_ready_the_guard  } 
-		prerequisite = { focus = PAR_ready_the_wings  } 
-		prerequisite = { focus = PAR_ready_the_sea  }
+		prerequisite = { focus = PAR_ready_the_guard  } prerequisite = { focus = PAR_ready_the_wings  } prerequisite = { focus = PAR_ready_the_sea  }
 	}
 
 	#Drown The Horde
@@ -1462,12 +914,6 @@ focus_tree = {
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -50
-			add_stability = 0.2
-			add_war_support = 0.3
-			add_manpower = 25000
 		}
 		prerequisite = { focus = PAR_forwhatstocome  }
 	}
@@ -1482,12 +928,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = -100
-			add_stability = 0.3
-			add_war_support = -0.1
-			add_manpower = 15000
-		}
 		prerequisite = { focus = PAR_drown_the_horde  }
 	}
 
@@ -1500,11 +940,6 @@ focus_tree = {
 		cost = 7
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -25
-			add_stability = -0.25
-			add_manpower = 25000
 		}
 		prerequisite = { focus = PAR_drown_the_horde  }
 	}
@@ -1519,12 +954,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = 300
-			add_stability = -0.4
-			add_manpower = 30000
-			add_war_support = 0.3
-		}
 		prerequisite = { focus = PAR_forwhatstocome  }
 	}
 
@@ -1537,15 +966,6 @@ focus_tree = {
 		cost = 2
 		search_filters = {
 			FOCUS_FILTER_INDUSTRY
-		}
-        completion_reward = {
-		add_political_power = 100
-		add_stability = 0.2
-		set_party_rule = {
-            ideology = liberalist
-            desc = TAG_my_rule_description
-            can_create_factions = yes
-			}
 		}
 		prerequisite = { focus = PAR_rage_against_the_dying_of_the_light  }
 	}
@@ -1560,11 +980,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = -100
-			add_manpower = 15000
-			add_war_support = 0.3
-		}
 		prerequisite = { focus = PAR_remind_them_of_their_chains  }
 	}
 
@@ -1577,17 +992,6 @@ focus_tree = {
 		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = -25
-		    add_stability = 0.2
-			495 = {
-			add_building_construction = {
-                   type = dockyard
-                   level = 4
-                   instant_build = yes
-                }
-			}
 		}
 		prerequisite = { focus = PAR_remind_them_of_their_chains  }
 	}
@@ -1602,12 +1006,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = 100
-			add_stability = -0.1
-			add_manpower = 15000
-			add_war_support = 0.3
-		}
 		prerequisite = { focus = PAR_remind_them_of_their_chains  }
 	}
 
@@ -1620,11 +1018,6 @@ focus_tree = {
 		cost = 10
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
-		}
-		completion_reward = {
-			add_political_power = 50
-			add_manpower = 15000
-			add_stability = 0.3
 		}
 		prerequisite = { focus = PAR_betrayed_no_more  }
 	}
@@ -1639,11 +1032,6 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-			add_political_power = 50
-			add_manpower = 15000
-			add_war_support = 0.3
-		}
 		prerequisite = { focus = PAR_betrayed_no_more  }
 	}
 
@@ -1657,56 +1045,9 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		completion_reward = {
-        set_cosmetic_tag =  PAR_imperialist_empire
-		add_political_power = 100
-		add_stability = 0.2
-		}
-		prerequisite = { focus = PAR_flame_the_harem  } 
-		prerequisite = { focus = PAR_death_of_a_princess  } 
-		prerequisite = { focus = PAR_start_of_an_era  } 
-		prerequisite = { focus = PAR_cross_the_barrier  } 
-		prerequisite = { focus = PAR_totheworldsend  } 
-		prerequisite = { focus = PAR_sell_them_out  } 
-		prerequisite = { focus = PAR_order_for_liberation  }
+		prerequisite = { focus = PAR_flame_the_harem  } prerequisite = { focus = PAR_death_of_a_princess  } prerequisite = { focus = PAR_start_of_an_era  } prerequisite = { focus = PAR_cross_the_barrier  } prerequisite = { focus = PAR_totheworldsend  } prerequisite = { focus = PAR_sell_them_out  } prerequisite = { focus = PAR_order_for_liberation  }
 	}
 
-	#Remembrance
-	focus = {
-		id = PAR_remembrance
-		icon = GFX_goal_tfv_strengthen_commonwealth_ties
-		x = 2
-		y = 3
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
-		}
-		mutually_exclusive = { focus = PAR_rebuild_the_kingdom  } 
-		mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
-	}
-
-	#Rebuild The Kingdom
-	focus = {
-		id = PAR_rebuild_the_kingdom
-		icon = GFX_focus_generic_monarchy_2
-		x = 11
-		y = 3
-		cost = 4
-		search_filters = {
-			FOCUS_FILTER_POLITICAL
-		}
-		completion_reward = {
-			add_political_power = 50
-			add_stability = -0.2
-		}
-		mutually_exclusive = { focus = PAR_remembrance  } 
-		mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
-	}
-	
 	#Penguin's People's Movement
 	focus = {
 		id = PAR_penguinspeoplesmovement
@@ -1763,7 +1104,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_grand_valdecruz_project
 		icon = GFX_PAR_the_grand_valdecruz_project-645939
-		x = 21
+		x = 23
 		y = 18
 		cost = 4
 		search_filters = {
@@ -1776,7 +1117,7 @@ focus_tree = {
 	focus = {
 		id = PAR_expanding_national_infrastructure
 		icon = GFX_PAR_expanding_national_infrastructure-645991
-		x = 21
+		x = 23
 		y = 21
 		cost = 4
 		search_filters = {
@@ -1789,7 +1130,7 @@ focus_tree = {
 	focus = {
 		id = PAR_scientific_advancement
 		icon = GFX_PAR_scientific_advancement-646327
-		x = 27
+		x = 28
 		y = 21
 		cost = 4
 		search_filters = {
@@ -1802,13 +1143,44 @@ focus_tree = {
 	focus = {
 		id = PAR_the_valdecruz_development_project
 		icon = GFX_PAR_the_valdecruz_development_project-645906
-		x = 21
+		x = 23
 		y = 14
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
 		prerequisite = { focus = PAR_the_new_national_direction  } prerequisite = { focus = PAR_thepeoplesadministration  }
+	}
+
+	#Remembrance
+	focus = {
+		id = PAR_remembrance
+		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		x = 2
+		y = 3
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		mutually_exclusive = { focus = PAR_rebuild_the_kingdom  } mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
+		select_effect = {
+add_political_power = 100
+
+
+}
+	}
+
+	#Rebuild The Kingdom
+	focus = {
+		id = PAR_rebuild_the_kingdom
+		icon = GFX_focus_generic_monarchy_2
+		x = 11
+		y = 3
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		mutually_exclusive = { focus = PAR_remembrance  } mutually_exclusive = { focus = PAR_thepeoplesdiscontent  }
 	}
 
 	#A New Provincial Leadership
@@ -1841,7 +1213,7 @@ focus_tree = {
 	focus = {
 		id = PAR_negotiations_with_the_crown
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
-		x = 19
+		x = 20
 		y = 10
 		cost = 4
 		search_filters = {
@@ -1854,7 +1226,7 @@ focus_tree = {
 	focus = {
 		id = PAR_monumental_construction
 		icon = GFX_PAR_monumental_construction-262112
-		x = 18
+		x = 20
 		y = 16
 		cost = 4
 		search_filters = {
@@ -1867,7 +1239,7 @@ focus_tree = {
 	focus = {
 		id = PAR_a_city_for_the_people
 		icon = GFX_goal_generic_soviet_construction
-		x = 19
+		x = 21
 		y = 15
 		cost = 4
 		search_filters = {
@@ -1880,7 +1252,7 @@ focus_tree = {
 	focus = {
 		id = PAR_modernizing_the_province
 		icon = GFX_PAR_modernizing_the_province-645960
-		x = 24
+		x = 26
 		y = 16
 		cost = 4
 		search_filters = {
@@ -1893,7 +1265,7 @@ focus_tree = {
 	focus = {
 		id = PAR_thepeopleshousinginitiative
 		icon = GFX_PAR_thepeopleshousinginitiative-645953
-		x = 23
+		x = 25
 		y = 17
 		cost = 4
 		search_filters = {
@@ -1906,7 +1278,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_new_national_direction
 		icon = GFX_PAR_the_new_national_direction-645473
-		x = 23
+		x = 25
 		y = 13
 		cost = 4
 		search_filters = {
@@ -1932,7 +1304,7 @@ focus_tree = {
 	focus = {
 		id = PAR_a_new_industrial_foundation
 		icon = GFX_goal_generic_military_deal
-		x = 19
+		x = 21
 		y = 17
 		cost = 4
 		search_filters = {
@@ -1945,7 +1317,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_neoutopia_of_valdecruz
 		icon = GFX_goal_unknown
-		x = 21
+		x = 23
 		y = 19
 		cost = 4
 		search_filters = {
@@ -1958,20 +1330,21 @@ focus_tree = {
 	focus = {
 		id = PAR_national_economic_coordination
 		icon = GFX_goal_generic_improve_relations
-		x = 18
+		x = 20
 		y = 20
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
 		prerequisite = { focus = PAR_the_neoutopia_of_valdecruz  }
+		mutually_exclusive = { focus = PAR_a_collective_industrial_economy  }
 	}
 
 	#The Communist Monarchy
 	focus = {
 		id = PAR_the_communist_monarchy
 		icon = GFX_PAR_the_communist_monarchy-262130
-		x = 21
+		x = 22
 		y = 11
 		cost = 4
 		search_filters = {
@@ -1984,7 +1357,7 @@ focus_tree = {
 	focus = {
 		id = PAR_thepeoplesadministration
 		icon = GFX_PAR_thepeoplesadministration-426
-		x = 19
+		x = 21
 		y = 13
 		cost = 4
 		search_filters = {
@@ -1997,7 +1370,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_industrial_districts
 		icon = GFX_focus_generic_treaty
-		x = 23
+		x = 25
 		y = 15
 		cost = 4
 		search_filters = {
@@ -2010,20 +1383,21 @@ focus_tree = {
 	focus = {
 		id = PAR_a_collective_industrial_economy
 		icon = GFX_PAR_a_collective_industrial_economy-645960
-		x = 24
+		x = 26
 		y = 20
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
 		prerequisite = { focus = PAR_the_neoutopia_of_valdecruz  }
+		mutually_exclusive = { focus = PAR_national_economic_coordination  }
 	}
 
 	#Educating the Next Generation
 	focus = {
 		id = PAR_educating_the_next_generation
 		icon = GFX_PAR_educating_the_next_generation-646119
-		x = 27
+		x = 28
 		y = 22
 		cost = 4
 		search_filters = {
@@ -2036,7 +1410,7 @@ focus_tree = {
 	focus = {
 		id = PAR_the_treasury_runs_dry
 		icon = GFX_PAR_the_treasury_runs_dry-645454
-		x = 21
+		x = 23
 		y = 23
 		cost = 4
 		search_filters = {
@@ -2049,7 +1423,7 @@ focus_tree = {
 	focus = {
 		id = PAR_thegreatparaisofamine
 		icon = GFX_PAR_thegreatparaisofamine-646001
-		x = 21
+		x = 23
 		y = 25
 		cost = 4
 		search_filters = {
@@ -2062,7 +1436,7 @@ focus_tree = {
 	focus = {
 		id = PAR_an_unfinished_dream
 		icon = GFX_PAR_an_unfinished_dream-646082
-		x = 19
+		x = 21
 		y = 24
 		cost = 4
 		search_filters = {
@@ -2075,13 +1449,496 @@ focus_tree = {
 	focus = {
 		id = PAR_a_united_kingdom
 		icon = GFX_PAR_a_united_kingdom-262127
-		x = 21
+		x = 23
 		y = 12
 		cost = 4
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
 		prerequisite = { focus = PAR_the_communist_monarchy  }
+	}
+
+	#The Making Of A Kingdom
+	focus = {
+		id = PAR_the_making_of_a_kingdom
+		icon = GFX_goal_unknown
+		x = 11
+		y = 8
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_strengthen_the_crown  } prerequisite = { focus = PAR_royal_council  } prerequisite = { focus = PAR_the_royal_treasury  } prerequisite = { focus = PAR_the_royal_guard  }
+	}
+
+	#Kira's Responsibility
+	focus = {
+		id = PAR_kirasresponsibility
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 9
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_making_of_a_kingdom  }
+	}
+
+	#Provincial Reconstruction
+	focus = {
+		id = PAR_provincial_reconstruction
+		icon = GFX_PAR_provincial_reconstruction-262103
+		x = 5
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_kirasresponsibility  }
+	}
+
+	#The Esperanza Project
+	focus = {
+		id = PAR_the_esperanza_project
+		icon = GFX_goal_unknown
+		x = 9
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_kirasresponsibility  }
+	}
+
+	#Strengthen Local Government
+	focus = {
+		id = PAR_strengthen_local_government
+		icon = GFX_goal_continuous_def_against_influence
+		x = 5
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_provincial_reconstruction  }
+	}
+
+	#Roads Across the Kingdom
+	focus = {
+		id = PAR_roads_across_the_kingdom
+		icon = GFX_PAR_roads_across_the_kingdom-645938
+		x = 9
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_esperanza_project  }
+	}
+
+	#A Growing Kingdom
+	focus = {
+		id = PAR_a_growing_kingdom
+		icon = GFX_goal_unknown
+		x = 7
+		y = 12
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_strengthen_local_government  } prerequisite = { focus = PAR_roads_across_the_kingdom  }
+	}
+
+	#Samuterson's Responsibility
+	focus = {
+		id = PAR_samutersonsresponsibility
+		icon = GFX_goal_unknown
+		x = 15
+		y = 9
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_making_of_a_kingdom  }
+	}
+
+	#The Voice of the People
+	focus = {
+		id = PAR_the_voice_of_the_people
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 13
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_samutersonsresponsibility  }
+	}
+
+	#Strengthen the Public Institutions
+	focus = {
+		id = PAR_strengthen_the_public_institutions
+		icon = GFX_PAR_strengthen_the_public_institutions-645980
+		x = 13
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_voice_of_the_people  }
+	}
+
+	#A Kingdom United
+	focus = {
+		id = PAR_a_kingdom_united
+		icon = GFX_goal_generic_national_unity
+		x = 17
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_national_identity  }
+	}
+
+	#A Place in Adramis
+	focus = {
+		id = PAR_a_place_in_adramis
+		icon = GFX_goal_unknown
+		x = 11
+		y = 13
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_growing_kingdom  } prerequisite = { focus = PAR_samutersonslegacy  }
+	}
+
+	#Samuterson's Legacy
+	focus = {
+		id = PAR_samutersonslegacy
+		icon = GFX_goal_unknown
+		x = 15
+		y = 12
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_strengthen_the_public_institutions  } prerequisite = { focus = PAR_a_kingdom_united  }
+	}
+
+	#Foreign Recognition
+	focus = {
+		id = PAR_foreign_recognition
+		icon = GFX_goal_generic_political_pressure
+		x = 8
+		y = 14
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_place_in_adramis  }
+	}
+
+	#Establish Diplomatic Relations
+	focus = {
+		id = PAR_establish_diplomatic_relations
+		icon = GFX_goal_generic_improve_relations
+		x = 11
+		y = 14
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_place_in_adramis  }
+	}
+
+	#Secure Our Borders
+	focus = {
+		id = PAR_secure_our_borders
+		icon = GFX_goal_generic_defence
+		x = 14
+		y = 14
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_place_in_adramis  }
+	}
+
+	#The Adramian Question
+	focus = {
+		id = PAR_the_adramian_question
+		icon = GFX_goal_unknown
+		x = 11
+		y = 16
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_foreign_recognition  } prerequisite = { focus = PAR_establish_diplomatic_relations  } prerequisite = { focus = PAR_secure_our_borders  }
+	}
+
+	#Preserve Our Neutrality
+	focus = {
+		id = PAR_preserve_our_neutrality
+		icon = GFX_goal_unknown
+		x = 9
+		y = 17
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_adramian_question  }
+		mutually_exclusive = { focus = PAR_reject_neutrality  }
+	}
+
+	#A Friend in Velarim
+	focus = {
+		id = PAR_a_friend_in_velarim
+		icon = GFX_goal_unknown
+		x = 7
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_preserve_our_neutrality  }
+	}
+
+	#The Velarim Agreement
+	focus = {
+		id = PAR_the_velarim_agreement
+		icon = GFX_goal_unknown
+		x = 7
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_a_friend_in_velarim  }
+	}
+
+	#Open Our Markets
+	focus = {
+		id = PAR_open_our_markets
+		icon = GFX_goal_generic_trade
+		x = 10
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_preserve_our_neutrality  }
+	}
+
+	#Peace Across Adramis
+	focus = {
+		id = PAR_peace_across_adramis
+		icon = GFX_goal_unknown
+		x = 9
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_open_our_markets  }
+	}
+
+	#A Kingdom of Peace
+	focus = {
+		id = PAR_a_kingdom_of_peace
+		icon = GFX_goal_unknown
+		x = 8
+		y = 20
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_velarim_agreement  } prerequisite = { focus = PAR_peace_across_adramis  }
+	}
+
+	#Reject Neutrality
+	focus = {
+		id = PAR_reject_neutrality
+		icon = GFX_goal_unknown
+		x = 13
+		y = 17
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_adramian_question  }
+		mutually_exclusive = { focus = PAR_preserve_our_neutrality  }
+	}
+
+	#The Velarim Question
+	focus = {
+		id = PAR_the_velarim_question
+		icon = GFX_goal_unknown
+		x = 16
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_reject_neutrality  }
+	}
+
+	#Resolve the Velarim Question
+	focus = {
+		id = PAR_resolve_the_velarim_question
+		icon = GFX_goal_unknown
+		x = 16
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_velarim_question  }
+	}
+
+	#The Las Vides Question
+	focus = {
+		id = PAR_the_las_vides_question
+		icon = GFX_goal_unknown
+		x = 12
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_reject_neutrality  }
+	}
+
+	#Settle the Artaine Past
+	focus = {
+		id = PAR_settle_the_artaine_past
+		icon = GFX_goal_unknown
+		x = 12
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_las_vides_question  }
+	}
+
+	#The Lost Province of Auteburo
+	focus = {
+		id = PAR_the_lost_province_of_auteburo
+		icon = GFX_goal_unknown
+		x = 18
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_reject_neutrality  }
+	}
+
+	#Reclaim What Was Lost
+	focus = {
+		id = PAR_reclaim_what_was_lost
+		icon = GFX_goal_unknown
+		x = 18
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_lost_province_of_auteburo  }
+	}
+
+	#The Astrelys Question
+	focus = {
+		id = PAR_the_astrelys_question
+		icon = GFX_goal_unknown
+		x = 14
+		y = 18
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_reject_neutrality  }
+	}
+
+	#The Gertek Dispute
+	focus = {
+		id = PAR_the_gertek_dispute
+		icon = GFX_goal_unknown
+		x = 14
+		y = 19
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_the_astrelys_question  }
+	}
+
+	#A Greater Paraíso
+	focus = {
+		id = PAR_agreaterparaiso
+		icon = GFX_goal_unknown
+		x = 15
+		y = 21
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_resolve_the_velarim_question  } prerequisite = { focus = PAR_settle_the_artaine_past  } prerequisite = { focus = PAR_reclaim_what_was_lost  } prerequisite = { focus = PAR_the_gertek_dispute  }
+	}
+
+	#Create an Empire
+	focus = {
+		id = PAR_create_an_empire
+		icon = GFX_focus_focus_fra_third_empire
+		x = 15
+		y = 22
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_agreaterparaiso  }
+	}
+
+	#The Imperial Crown
+	focus = {
+		id = PAR_the_imperial_crown
+		icon = GFX_PAR_the_imperial_crown-645781
+		x = 18
+		y = 22
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_agreaterparaiso  }
+	}
+
+	#Establish Imperial Authority
+	focus = {
+		id = PAR_establish_imperial_authority
+		icon = GFX_PAR_establish_imperial_authority-262024
+		x = 12
+		y = 22
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_agreaterparaiso  }
+	}
+
+	#Expand Our Borders
+	focus = {
+		id = PAR_expand_our_borders
+		icon = GFX_goal_unknown
+		x = 15
+		y = 24
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = PAR_create_an_empire  } prerequisite = { focus = PAR_the_imperial_crown  } prerequisite = { focus = PAR_establish_imperial_authority  }
 	}
 
 }

@@ -10248,17 +10248,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_establishtheparaisounion-645551"
-		texturefile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-645551.dds"
+		name = "GFX_PAR_establishtheparaisounion-262060"
+		texturefile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-262060.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_establishtheparaisounion-645551_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-645551.dds"
+		name = "GFX_PAR_establishtheparaisounion-262060_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-262060.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-645551.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-262060.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10270,7 +10270,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-645551.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establishtheparaisounion-262060.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10286,17 +10286,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_create_an_empire-645781"
-		texturefile = "gfx/interface/goals/GFX_PAR_create_an_empire-645781.dds"
+		name = "GFX_PAR_royal_council-645591"
+		texturefile = "gfx/interface/goals/GFX_PAR_royal_council-645591.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_create_an_empire-645781_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_create_an_empire-645781.dds"
+		name = "GFX_PAR_royal_council-645591_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_royal_council-645591.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_create_an_empire-645781.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_royal_council-645591.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10308,7 +10308,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_create_an_empire-645781.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_royal_council-645591.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10324,17 +10324,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_create_the_velarim_puppet-59"
-		texturefile = "gfx/interface/goals/GFX_PAR_create_the_velarim_puppet-59.dds"
+		name = "GFX_PAR_the_royal_guard-645838"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_royal_guard-645838.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_create_the_velarim_puppet-59_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_create_the_velarim_puppet-59.dds"
+		name = "GFX_PAR_the_royal_guard-645838_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_royal_guard-645838.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_create_the_velarim_puppet-59.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_royal_guard-645838.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10346,7 +10346,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_create_the_velarim_puppet-59.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_royal_guard-645838.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -10400,6 +10400,82 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
+		name = "GFX_PAR_a_kingdom_in_the_making-645679"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_kingdom_in_the_making-645679.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_a_kingdom_in_the_making-645679_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_a_kingdom_in_the_making-645679.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_kingdom_in_the_making-645679.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_kingdom_in_the_making-645679.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_establish_the_national_government-645772"
+		texturefile = "gfx/interface/goals/GFX_PAR_establish_the_national_government-645772.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_establish_the_national_government-645772_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_establish_the_national_government-645772.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establish_the_national_government-645772.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establish_the_national_government-645772.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
 		name = "GFX_PAR_investing_in_our_workers-645666"
 		texturefile = "gfx/interface/goals/GFX_PAR_investing_in_our_workers-645666.dds"
 	}
@@ -10438,17 +10514,17 @@ spriteTypes = {	##Icon For:
 
 	##Icon For: 
 	SpriteType = { 
-		name = "GFX_PAR_alejandrospart-646269"
-		texturefile = "gfx/interface/goals/GFX_PAR_alejandrospart-646269.dds"
+		name = "GFX_PAR_strengthen_the_crown-646122"
+		texturefile = "gfx/interface/goals/GFX_PAR_strengthen_the_crown-646122.dds"
 	}
 
 	##Icon Shine For: 
 	SpriteType = { 
-		name = "GFX_PAR_alejandrospart-646269_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_alejandrospart-646269.dds"
+		name = "GFX_PAR_strengthen_the_crown-646122_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_strengthen_the_crown-646122.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_alejandrospart-646269.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_strengthen_the_crown-646122.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = -90.0
 			animationlooping = no
@@ -10460,45 +10536,7 @@ spriteTypes = {	##Icon For:
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_alejandrospart-646269.dds"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = 90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
-		}
-		legacy_lazy_load = no
-	}
-
-	##Icon For: 
-	SpriteType = { 
-		name = "GFX_PAR_stability-646368"
-		texturefile = "gfx/interface/goals/GFX_PAR_stability-646368.dds"
-	}
-
-	##Icon Shine For: 
-	SpriteType = { 
-		name = "GFX_PAR_stability-646368_shine"
-		texturefile = "gfx/interface/goals/GFX_PAR_stability-646368.dds"
-		effectFile = "gfx/FX/buttonstate.lua"
-		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_stability-646368.dds"
-			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
-			animationrotation = -90.0
-			animationlooping = no
-			animationtime = 0.75
-			animationdelay = 0
-			animationblendmode = "add"
-			animationtype = "scrolling"
-			animationrotationoffset = { x = 0.0 y = 0.0 }
-			animationtexturescale = { x = 1.0 y = 1.0 } 
-		}
-		animation = {
-			animationmaskfile = "gfx/interface/goals/GFX_PAR_stability-646368.dds"
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_strengthen_the_crown-646122.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
@@ -11905,6 +11943,196 @@ spriteTypes = {	##Icon For:
 		}
 		animation = {
 			animationmaskfile = "gfx/interface/goals/GFX_PAR_a_united_kingdom-262127.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_provincial_reconstruction-262103"
+		texturefile = "gfx/interface/goals/GFX_PAR_provincial_reconstruction-262103.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_provincial_reconstruction-262103_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_provincial_reconstruction-262103.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_provincial_reconstruction-262103.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_provincial_reconstruction-262103.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_roads_across_the_kingdom-645938"
+		texturefile = "gfx/interface/goals/GFX_PAR_roads_across_the_kingdom-645938.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_roads_across_the_kingdom-645938_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_roads_across_the_kingdom-645938.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_roads_across_the_kingdom-645938.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_roads_across_the_kingdom-645938.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_strengthen_the_public_institutions-645980"
+		texturefile = "gfx/interface/goals/GFX_PAR_strengthen_the_public_institutions-645980.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_strengthen_the_public_institutions-645980_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_strengthen_the_public_institutions-645980.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_strengthen_the_public_institutions-645980.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_strengthen_the_public_institutions-645980.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_imperial_crown-645781"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_imperial_crown-645781.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_the_imperial_crown-645781_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_the_imperial_crown-645781.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_imperial_crown-645781.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_the_imperial_crown-645781.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	##Icon For: 
+	SpriteType = { 
+		name = "GFX_PAR_establish_imperial_authority-262024"
+		texturefile = "gfx/interface/goals/GFX_PAR_establish_imperial_authority-262024.dds"
+	}
+
+	##Icon Shine For: 
+	SpriteType = { 
+		name = "GFX_PAR_establish_imperial_authority-262024_shine"
+		texturefile = "gfx/interface/goals/GFX_PAR_establish_imperial_authority-262024.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establish_imperial_authority-262024.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/GFX_PAR_establish_imperial_authority-262024.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no
