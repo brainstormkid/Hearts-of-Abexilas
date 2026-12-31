@@ -34,6 +34,163 @@ LEY_border_crisis_category = {
 		}
 	}
 }
+LEY_nova_ryken_autonomy = {
+	LEY_reduce_nova_ryken_autonomy_1 = {
+
+		icon = GFX_decision_eng_support_imperialist_coup
+
+		ai_will_do = {
+			base = 60
+		}
+
+		allowed = {
+			original_tag = LEY
+		}
+
+		available = {
+			599 = {
+				is_controlled_by = LEY
+			}	
+		}
+
+		visible = {
+			has_country_flag = LEY_nova_ryken_autonomy_0
+			NOT = {
+				has_country_flag = LEY_nova_ryken_autonomy_1
+			}
+		}
+
+		cost = 75
+		days_remove = 10
+		
+
+		complete_effect = {
+			if {
+				limit = {
+					NOT = {
+						has_country_flag = LEY_nova_ryken_autonomy_2
+					}
+				}
+				swap_ideas = {
+					remove_idea = nova_ryken_autonomy
+					add_idea = nova_ryken_autonomy_1
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = nova_ryken_autonomy_1
+					add_idea = nova_ryken_autonomy_2
+				}
+				hidden_effect = {
+					country_event = { id = leyenbourg_nova_ryken.01 days = 10 }
+				}
+			}
+			
+			hidden_effect = {
+				set_country_flag = LEY_nova_ryken_autonomy_1
+			}
+		}
+	}
+
+	LEY_reduce_nova_ryken_autonomy_2 = {
+
+		icon = GFX_decision_eng_support_imperialist_coup
+
+		ai_will_do = {
+			base = 60
+		}
+
+		allowed = {
+			original_tag = LEY
+		}
+
+		available = {
+			599 = {
+				is_controlled_by = LEY
+			}	
+		}
+
+		visible = {
+			has_country_flag = LEY_nova_ryken_autonomy_0
+			NOT = {
+				has_country_flag = LEY_nova_ryken_autonomy_2
+			}
+		}
+
+		cost = 75
+		days_remove = 10
+
+		complete_effect = {
+			if {
+				limit = {
+					NOT = {
+						has_country_flag = LEY_nova_ryken_autonomy_1
+					}
+				}
+				swap_ideas = {
+					remove_idea = nova_ryken_autonomy
+					add_idea = nova_ryken_autonomy_1
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = nova_ryken_autonomy_1
+					add_idea = nova_ryken_autonomy_2
+				}
+				hidden_effect = {
+					country_event = { id = leyenbourg_nova_ryken.01 days = 10 }
+				}
+			}
+			
+			hidden_effect = {
+				set_country_flag = LEY_nova_ryken_autonomy_2
+			}
+		}
+	}
+
+	LEY_reduce_nova_ryken_autonomy_3 = {
+
+		icon = GFX_decision_eng_support_imperialist_coup
+
+		ai_will_do = {
+			base = 60
+		}
+
+		allowed = {
+			original_tag = LEY
+		}
+
+		available = {
+			599 = {
+				is_controlled_by = LEY
+			}
+		}
+
+		visible = {
+			has_country_flag = LEY_nova_ryken_autonomy_1
+			has_country_flag = LEY_nova_ryken_autonomy_2
+			has_country_flag = LEY_nova_ryken_back_down
+			NOT = {
+				has_country_flag = LEY_nova_ryken_autonomy_removed
+			}
+		}
+
+		cost = 75
+		days_remove = 10
+
+		remove_effect = {
+			remove_ideas = nova_ryken_autonomy_2
+			add_political_power = 25
+			add_stability = 0.05
+			599 = {
+				remove_dynamic_modifier = { modifier = semi_autonomous_state }
+			}
+			hidden_effect = {
+				set_country_flag = LEY_nova_ryken_autonomy_removed
+			}
+		}
+	}
+}
 
 
 ##############################

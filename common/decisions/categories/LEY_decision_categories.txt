@@ -19,3 +19,12 @@ LEY_megalomania_missions = {
 	}
 	priority = 10
 }
+
+LEY_nova_ryken_autonomy = {
+	icon = generic_crisis
+
+	allowed = {
+		original_tag = LEY
+	}
+	priority = 20
+}

@@ -259,6 +259,9 @@
  elections_ley.5.d:0 "None of the Candidates won by a majority. Our Country has not found a leader. Now the council suggests a new kind of government. The country and government shall be lead by 7 people, not 1. A new form of democracy."
  elections_ley.5.a:0 "A great idea!"
  elections_ley.5.b:0 "But at what cost?"
+ leyenbourg_nova_ryken.01.t:0 "Nova-Rykens Administration Contacts Leyenbourg"
+ leyenbourg_nova_ryken.01.desc:0 "The mayor of Nova-Ryken has gotten into contact with the Leyenbourgian Government and has agreed to its terms. Nova-Ryken will be reintegrated into the Duchy and will give up its partial autonomy. This is a truely great day for our nation."
+ leyenbourg_nova_ryken.01.a:0 "Glory to Leyenbourg!"
  ###### Leyenbourg Megalomania ######
  leyenbourg_megalomania.01.t:0 "The Duke demands Industrialization!"
  leyenbourg_megalomania.01.desc:0 "Duke Stephan Zlatkow demands further industrialization of Leyenbourg as a whole. Its industry is supposed to be stronger, better and more efficient. \n\nHe wants it done, now!"

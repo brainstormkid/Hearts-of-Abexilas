@@ -1,5 +1,6 @@
 add_namespace = leyenbourg
 add_namespace = leyenbourg_megalomania
+add_namespace = leyenbourg_nova_ryken
 
 #Tim retires!
 country_event = {
@@ -394,6 +395,30 @@ country_event = {
 		ai_chance = { factor = 100 }
 		hidden_effect = {
 		}
+	}
+}
+
+#Nova-Ryken Local government backs down
+country_event = {
+	id = leyenbourg_nova_ryken.01
+	title = leyenbourg_nova_ryken.01.t
+	desc = leyenbourg_nova_ryken.01.desc
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = LEY_nova_ryken_back_down
+		}
+	}
+	
+	option = {
+		name = leyenbourg_nova_ryken.01.a
+		ai_chance = {
+			base = 10
+		}
+		
+		add_stability = 0.05
 	}
 }
 

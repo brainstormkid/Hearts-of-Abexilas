@@ -568,6 +568,46 @@ ideas = {
 				political_power_gain = -0.15
 		}
 	}
+	nova_ryken_autonomy_1 = {
+			picture = nova_ryken_autonomy
+			allowed = {
+				TAG = LEY
+			}
+			
+			available = {
+			}
+			
+			cancel = {
+			}
+			
+			allowed_civil_war = {
+			always = yes
+			}
+			
+			modifier = {
+				political_power_gain = -0.10
+		}
+	}
+	nova_ryken_autonomy_2 = {
+			picture = nova_ryken_autonomy
+			allowed = {
+				TAG = LEY
+			}
+			
+			available = {
+			}
+			
+			cancel = {
+			}
+			
+			allowed_civil_war = {
+			always = yes
+			}
+			
+			modifier = {
+				political_power_gain = -0.05
+		}
+	}
 	
 	####### Megalomania ######
 	

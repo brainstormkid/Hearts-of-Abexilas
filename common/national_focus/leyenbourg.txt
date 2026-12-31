@@ -86,7 +86,9 @@ focus_tree = {
 			add_stability = 0.05
 			add_political_power = 20
 			custom_effect_tooltip = leyenbourg_novaryken_autonomy_focus
-			### Add Decision to remove Nova-Ryken Autonomy
+			hidden_effect = {
+				set_country_flag = LEY_nova_ryken_autonomy_0 ### Adds/Allows Decisions to remove Nova-Ryken Autonomy
+			}
 		}
 	}
 
@@ -331,6 +333,9 @@ focus_tree = {
 		}
 		prerequisite = { focus = LEY_leithia_investment  focus = LEY_valandious_investment  }
 		ai_will_do = { factor = 7 } #Historical though unimportant
+		available = {
+			has_country_flag = LEY_nova_ryken_autonomy_removed
+		}
 		completion_reward = {
 			601 = {
 				add_extra_state_shared_building_slots = 3
@@ -1265,7 +1270,7 @@ focus_tree = {
 
 	#Reintegrate Nova Ryken Administration
 	focus = {
-		id = LEY_reintegrate_nova_ryken_administration
+		id = LEY_reintegrate_nova_ryken_administration #Can be reused, is already done by decisions
 		icon = GFX_goal_generic_intelligence_exchange
 		x = 23
 		y = 8
