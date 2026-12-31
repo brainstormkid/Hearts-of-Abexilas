@@ -179,6 +179,78 @@ on_actions = {
 				}
 			}
 		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_political_active 
+				}
+				
+				# Decay Political Power Gain: +0.20 -> -0.30
+				add_to_variable = { LEY_pp_gain_momentum = LEY_pp_gain_momentum_step }
+				clamp_variable = {
+					var = LEY_pp_gain_momentum
+					min = -0.30
+					max = 0.20
+				}
+				
+				# Shift Improve Relation Cost factor: -0.10 -> 0.15
+				add_to_variable = { LEY_momentum_relmain_cost_factor = LEY_momentum_relmain_cost_factor_step }
+				clamp_variable = {
+					var = LEY_momentum_relmain_cost_factor
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_mil_ind_active 
+				}
+				
+				# Decay military factory construction speed: +0.25 -> 0.25
+				add_to_variable = { LEY_mil_ind_momentum_mil_speed = LEY_mil_ind_momentum_mil_speed_step }
+				clamp_variable = {
+					var = LEY_mil_ind_momentum_mil_speed
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift consumer goods factor: -0.10 -> +0.15
+				add_to_variable = { LEY_mil_ind_momentum_cg_factor = LEY_mil_ind_momentum_cg_factor_step }
+				clamp_variable = {
+					var = LEY_mil_ind_momentum_cg_factor
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { 
+					tag = LEY
+					has_country_flag = LEY_megalomania_naval_ind_active 
+				}
+				
+				# Decay military factory construction speed: +0.25 -> 0.25
+				add_to_variable = { LEY_naval_ind_momentum_doc_speed = LEY_naval_ind_momentum_doc_speed_step }
+				clamp_variable = {
+					var = LEY_naval_ind_momentum_doc_speed
+					min = -0.25
+					max = 0.25
+				}
+				
+				# Shift consumer goods factor: -0.10 -> +0.15
+				add_to_variable = { LEY_naval_ind_momentum_cg_factor = LEY_naval_ind_momentum_cg_factor_step }
+				clamp_variable = {
+					var = LEY_naval_ind_momentum_cg_factor
+					min = -0.10
+					max = 0.15
+				}
+			}
+		}
 	}
 	# Nuke Drop Trigger
 	on_nuke_drop = {

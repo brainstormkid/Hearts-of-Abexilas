@@ -72,7 +72,7 @@ LEY_army_growth_momentum = {
 	conscription_factor = LEY_army_momentum_rp_factor
 }
 LEY_equipment_production_momentum = {
-	icon = GFX_modifiers_LEY_equipment_production_momentum #tba
+	icon = GFX_modifiers_LEY_equipment_production_momentum
 	enable = { always = yes }
 	
 	production_factory_efficiency_gain_factor  = LEY_production_momentum_factory_effi_gain_factor
@@ -80,11 +80,32 @@ LEY_equipment_production_momentum = {
 	production_lack_of_resource_penalty_factor = LEY_production_momentum_lack_of_resources_penalty
 }
 LEY_fuel_momentum = {
-	icon = GFX_modifiers_LEY_fuel_momentum #tba
+	icon = GFX_modifiers_LEY_fuel_momentum
 	enable = { always = yes }
 	
 	production_speed_fuel_silo_factor = LEY_fuel_momentum_silo_speed
 	fuel_gain_factor = LEY_fuel_momentum_fuel_gain_factor
+}
+LEY_political_momentum = {
+	icon = GFX_modifiers_LEY_political_momentum
+	enable = { always = yes }
+	
+	political_power_gain = LEY_pp_gain_momentum
+	improve_relations_maintain_cost_factor = LEY_momentum_relmain_cost_factor
+}
+LEY_military_industry_momentum = {
+	icon = GFX_modifiers_LEY_military_industry_momentum
+	enable = { always = yes }
+	
+	production_speed_arms_factory_factor = LEY_mil_ind_momentum_mil_speed
+	consumer_goods_factor = LEY_mil_ind_momentum_cg_factor
+}
+LEY_naval_industry_momentum = {
+	icon = GFX_modifiers_LEY_naval_industry_momentum
+	enable = { always = yes }
+	
+	production_speed_dockyard_factor = LEY_naval_ind_momentum_doc_speed
+	consumer_goods_factor = LEY_naval_ind_momentum_cg_factor
 }
 
 EJZ_the_ejzermkejt_idea = {

@@ -49,5 +49,11 @@
  LEY_equipment_production_momentum_desc:0 "The Duke has promised us great support towards his demands. But these supports are probably short lived. We should hurry to complete the mission"
  LEY_fuel_momentum:0 "Fuel Gain Momentum"
  LEY_fuel_momentum_desc:0 "The Duke has promised us great support towards his demands. But these supports are probably short lived. We should hurry to complete the mission"
+ LEY_political_momentum:0 "Political Momentum"
+ LEY_political_momentum_desc:0 "The Duke has promised us great support towards his demands. But these supports are probably short lived. We should hurry to complete the mission"
+ LEY_military_industry_momentum:0 "Military Industry Momentum"
+ LEY_military_industry_momentum_desc:0 "The Duke has promised us great support towards his demands. But these supports are probably short lived. We should hurry to complete the mission"
+ LEY_naval_industry_momentum:0 "Naval Industry Momentum"
+ LEY_naval_industry_momentum_desc:0 "The Duke has promised us great support towards his demands. But these supports are probably short lived. We should hurry to complete the mission"
  #ZDA
  zda_trade_modifier:0 "Zarilyian Defense Accords Member"

@@ -310,6 +310,31 @@ spriteTypes = {
 	name = "GFX_modifiers_LEY_heavy_industry_momentum"
 	texturefile = "gfx/interface/ideas/modifiers_LEY_heavy_industry_momentum.dds"
 	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_equipment_production_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_equipment_production_momentum.dds"
+	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_fuel_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_fuel_momentum.dds"
+	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_political_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_political_momentum.dds"
+	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_military_industry_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_military_industry_momentum.dds"
+	}
+	
+	SpriteType = {
+	name = "GFX_modifiers_LEY_naval_industry_momentum"
+	texturefile = "gfx/interface/ideas/modifiers_LEY_naval_industry_momentum.dds"
+	}
 
 	SpriteType = {
 	name = "GFX_idea_provisional_government"

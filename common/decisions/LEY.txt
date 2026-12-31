@@ -341,26 +341,10 @@ LEY_megalomania_missions = {
 
 		available = { #GOAL
 			1442 = { #Leitia
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = {
-						is_subject_of = ROOT
-						hidden_trigger = { #To prevent unnecessary overcrowding
-							has_full_control_of_state = PREV
-						}
-					}
-				}
+				is_fully_controlled_by = ROOT
 			}
 			1441 = { #East Tilbee
-				OR = {
-					is_fully_controlled_by = ROOT
-					controller = {
-						is_subject_of = ROOT
-						hidden_trigger = { #To prevent unnecessary overcrowding
-							has_full_control_of_state = PREV
-						}
-					}
-				}
+				is_fully_controlled_by = ROOT
 			}
 		}
 
@@ -385,6 +369,13 @@ LEY_megalomania_missions = {
 
 			hidden_effect = {
 				country_event = { id = leyenbourg_megalomania.42 hours = 1 }
+				clr_country_flag = LEY_megalomania_political_active
+				remove_dynamic_modifier = { modifier = LEY_political_momentum }
+				
+				clear_variable = LEY_pp_gain_momentum
+				clear_variable = LEY_momentum_relmain_cost_factor
+				clear_variable = LEY_pp_gain_momentum_step
+				clear_variable = LEY_momentum_relmain_cost_factor_step
 			}
 		}
 
@@ -400,6 +391,13 @@ LEY_megalomania_missions = {
 
 			hidden_effect = {
 				country_event = { id = leyenbourg_megalomania.43 hours = 1 }
+				clr_country_flag = LEY_megalomania_political_active
+				remove_dynamic_modifier = { modifier = LEY_political_momentum }
+				
+				clear_variable = LEY_pp_gain_momentum
+				clear_variable = LEY_momentum_relmain_cost_factor
+				clear_variable = LEY_pp_gain_momentum_step
+				clear_variable = LEY_momentum_relmain_cost_factor_step
 			}
 		}
 	}
@@ -417,8 +415,8 @@ LEY_megalomania_missions = {
 
 		available = { #GOAL
 			custom_trigger_tooltip = {
-				tooltip = LEY_megalomania_strengthen_heavy_industry_trigger_tt
-				num_of_civilian_factories > ROOT.LEY_megalomania_required_civs
+				tooltip = LEY_megalomania_strengthen_heavy_industry_expanded_trigger_tt
+				num_of_civilian_factories > ROOT.LEY_megalomania_required_civs_expanded
 			}
 		}
 
@@ -438,7 +436,7 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.02 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.52 hours = 1 }
 				clr_country_flag = LEY_megalomania_ind_active
 				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
 				
@@ -461,7 +459,7 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.03 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.53 hours = 1 }
 				clr_country_flag = LEY_megalomania_ind_active
 				remove_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
 				
@@ -508,14 +506,14 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.52 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.62 hours = 1 }
 				clr_country_flag = LEY_megalomania_mil_ind_active
 				remove_dynamic_modifier = { modifier = LEY_military_industry_momentum }
 				
-				clear_variable = LEY_ind_momentum_mil_speed
-				clear_variable = LEY_ind_momentum_cg_factor
-				clear_variable = LEY_ind_momentum_mil_speed_step
-				clear_variable = LEY_ind_momentum_cg_step
+				clear_variable = LEY_mil_ind_momentum_mil_speed
+				clear_variable = LEY_mil_ind_momentum_cg_factor
+				clear_variable = LEY_mil_ind_momentum_mil_speed_step
+				clear_variable = LEY_mil_ind_momentum_cg_factor_step
 			}
 		}
 
@@ -531,14 +529,14 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.53 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.63 hours = 1 }
 				clr_country_flag = LEY_megalomania_mil_ind_active
 				remove_dynamic_modifier = { modifier = LEY_military_industry_momentum }
 				
-				clear_variable = LEY_ind_momentum_mil_speed
-				clear_variable = LEY_ind_momentum_cg_factor
-				clear_variable = LEY_ind_momentum_mil_speed_step
-				clear_variable = LEY_ind_momentum_cg_step
+				clear_variable = LEY_mil_ind_momentum_mil_speed
+				clear_variable = LEY_mil_ind_momentum_cg_factor
+				clear_variable = LEY_mil_ind_momentum_mil_speed_step
+				clear_variable = LEY_mil_ind_momentum_cg_factor_step
 			}
 		}
 	}
@@ -578,14 +576,14 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.62 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.72 hours = 1 }
 				clr_country_flag = LEY_megalomania_naval_ind_active
 				remove_dynamic_modifier = { modifier = LEY_naval_industry_momentum }
 				
-				clear_variable = LEY_ind_momentum_doc_speed
-				clear_variable = LEY_ind_momentum_cg_factor
-				clear_variable = LEY_ind_momentum_doc_speed_step
-				clear_variable = LEY_ind_momentum_cg_step
+				clear_variable = LEY_naval_ind_momentum_doc_speed
+				clear_variable = LEY_naval_ind_momentum_cg_factor
+				clear_variable = LEY_naval_ind_momentum_doc_speed_step
+				clear_variable = LEY_naval_ind_momentum_cg_step
 			}
 		}
 
@@ -601,14 +599,14 @@ LEY_megalomania_missions = {
 			}
 
 			hidden_effect = {
-				country_event = { id = leyenbourg_megalomania.63 hours = 1 }
+				country_event = { id = leyenbourg_megalomania.73 hours = 1 }
 				clr_country_flag = LEY_megalomania_naval_ind_active
 				remove_dynamic_modifier = { modifier = LEY_naval_industry_momentum }
 				
-				clear_variable = LEY_ind_momentum_doc_speed
-				clear_variable = LEY_ind_momentum_cg_factor
-				clear_variable = LEY_ind_momentum_doc_speed_step
-				clear_variable = LEY_ind_momentum_cg_step
+				clear_variable = LEY_naval_ind_momentum_doc_speed
+				clear_variable = LEY_naval_ind_momentum_cg_factor
+				clear_variable = LEY_naval_ind_momentum_doc_speed_step
+				clear_variable = LEY_naval_ind_momentum_cg_step
 			}
 		}
 	}

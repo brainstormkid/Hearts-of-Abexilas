@@ -839,3 +839,401 @@ country_event = {
 		}
 	}
 }
+
+### OCCUPY CORTLAND ###
+# Occupy Cortland - MEGALOMANIA
+country_event = {
+	id = leyenbourg_megalomania.41
+	title = leyenbourg_megalomania.41.t
+	desc = leyenbourg_megalomania.41.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.41.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_political_active
+
+			# Starting values (buff)
+			set_variable = { LEY_pp_gain_momentum = 0.20 }
+			set_variable = { LEY_momentum_relmain_cost_factor = -0.10 }
+
+			# Weekly steps over ~28 weeks (200 days) to cross 0 and become a malus
+			# (0.20 - (-0.30)) / 28 ≈ 0.018 per week
+			set_variable = { LEY_pp_gain_momentum_step = -0.018 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_momentum_relmain_cost_factor_step = 0.0089 }
+
+			add_dynamic_modifier = { modifier = LEY_political_momentum }
+		}
+
+		activate_mission = LEY_megalomania_occupy_cortland
+
+	}
+}
+
+# Occupy Cortland - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.42
+	title = leyenbourg_megalomania.42.t
+	desc = leyenbourg_megalomania.42.desc
+	picture = GFX_generic_event_army_march
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_failed_missions = yes
+	#	}
+	#}
+
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.42.a
+		
+		add_political_power = -125
+		add_war_support = -0.05
+		add_popularity = {
+			ideology = ROOT
+			popularity = -0.05
+		}
+	}
+}
+
+# Occupy Cortland - SUCCESS 
+country_event = {
+	id = leyenbourg_megalomania.43
+	title = leyenbourg_megalomania.43.t
+	desc = leyenbourg_megalomania.43.desc
+	picture = GFX_generic_event_army_march
+	
+	is_triggered_only = yes
+
+	#trigger = {
+	#	ITA_missiolinis_system_available = yes
+	#}
+
+	#immediate = {
+	#	hidden_effect = {
+	#		ITA_missiolinis_add_to_successful_missions = yes
+	#	}
+	#}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.43.a
+		
+		add_political_power = 75
+		add_war_support = 0.05
+		add_popularity = {
+			ideology = ROOT
+			popularity = 0.05
+		}
+	}
+}
+
+### INDUSTRIALIZATION ###
+# Industrialization - Expanded - Start
+country_event = {
+	id = leyenbourg_megalomania.51
+	title = leyenbourg_megalomania.51.t
+	desc = leyenbourg_megalomania.51.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+
+			#Get number of civs to build
+			set_variable = { LEY_megalomania_required_civs_expanded = ROOT.num_of_civilian_factories }
+			add_to_variable = { LEY_megalomania_required_civs_expanded = LEY_megalomania_required_civs_expanded }
+			add_to_variable = { LEY_megalomania_required_civs = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.01.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_ind_active
+
+			# Starting values (buff)
+			set_variable = { LEY_ind_momentum_civ_speed = 0.25 }
+			set_variable = { LEY_ind_momentum_cg_factor = -0.10 }
+
+			# Weekly steps over ~28 weeks (200 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 28 ≈ 0.018 per week
+			set_variable = { LEY_ind_momentum_civ_speed_step = -0.018 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_ind_momentum_cg_step = 0.0089 }
+
+			add_dynamic_modifier = { modifier = LEY_heavy_industry_momentum }
+		}
+		
+		activate_mission = LEY_megalomania_strengthen_heavy_industry_expanded
+	}
+}
+
+# Industrialization - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.52
+	title = leyenbourg_megalomania.52.t
+	desc = leyenbourg_megalomania.52.desc
+	picture = GFX_generic_event_factories
+	
+	is_triggered_only = yes
+	
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.52.a
+
+		add_political_power = -125
+		add_stability = -0.05
+	}
+}
+
+# Industrialization - SUCCESS 
+
+country_event = {
+	id = leyenbourg_megalomania.53
+	title = leyenbourg_megalomania.53.t
+	desc = leyenbourg_megalomania.53.desc
+	picture = GFX_generic_event_factories
+	
+	is_triggered_only = yes
+
+	trigger = {
+		#tba: Only when Zlatkow is in charge
+	}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.53.a
+
+		add_political_power = 75
+		add_stability = 0.05
+
+		add_timed_idea = {
+			idea = LEY_strengthened_heavy_industry
+			days = 365
+		}
+	}
+}
+
+### MILITARY INDUSTRIALIZATION ###
+# Industrialization - Military - Start
+country_event = {
+	id = leyenbourg_megalomania.61
+	title = leyenbourg_megalomania.61.t
+	desc = leyenbourg_megalomania.61.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+
+			#Get number of mils to build
+			set_variable = { LEY_megalomania_required_mils = ROOT.num_of_military_factories }
+			add_to_variable = { LEY_megalomania_required_mils = LEY_megalomania_required_mils }
+			add_to_variable = { LEY_megalomania_required_mils = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.61.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_mil_ind_active
+
+			# Starting values (buff)
+			set_variable = { LEY_mil_ind_momentum_mil_speed = 0.25 }
+			set_variable = { LEY_mil_ind_momentum_cg_factor = -0.10 }
+
+			# Weekly steps over ~28 weeks (200 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 28 ≈ 0.018 per week
+			set_variable = { LEY_mil_ind_momentum_mil_speed_step = -0.018 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_mil_ind_momentum_cg_factor_step = 0.0089 }
+
+			add_dynamic_modifier = { modifier = LEY_military_industry_momentum }
+		}
+		
+		activate_mission = LEY_megalomania_strengthen_military_industry
+	}
+}
+
+# Military Industrialization - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.62
+	title = leyenbourg_megalomania.62.t
+	desc = leyenbourg_megalomania.62.desc
+	picture = GFX_generic_event_factories
+	
+	is_triggered_only = yes
+	
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.62.a
+
+		add_political_power = -125
+		add_stability = -0.05
+	}
+}
+
+# Military Industrialization - SUCCESS 
+
+country_event = {
+	id = leyenbourg_megalomania.63
+	title = leyenbourg_megalomania.63.t
+	desc = leyenbourg_megalomania.63.desc
+	picture = GFX_generic_event_factories
+	
+	is_triggered_only = yes
+
+	trigger = {
+		#tba: Only when Zlatkow is in charge
+	}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.63.a
+
+		add_political_power = 75
+		add_stability = 0.05
+
+		add_timed_idea = {
+			idea = LEY_strengthened_military_industry
+			days = 365
+		}
+	}
+}
+
+### NAVAL INDUSTRIALIZATION ###
+# Industrialization - Naval - Start
+country_event = {
+	id = leyenbourg_megalomania.71
+	title = leyenbourg_megalomania.71.t
+	desc = leyenbourg_megalomania.71.desc
+	picture = GFX_duke_zlatkow_speech
+	
+	is_triggered_only = yes
+
+	trigger = {
+	}
+
+	immediate = {
+		hidden_effect = {
+
+			#Get number of docs to build
+			set_variable = { LEY_megalomania_required_docs = ROOT.num_of_naval_factories }
+			add_to_variable = { LEY_megalomania_required_docs = 4 }
+			add_to_variable = { LEY_megalomania_required_docs = -1 } #So that the trigger in the mission works properly (can only use >, and not >=)
+		}
+	}
+
+	# OK dude
+	option = { 
+		name = leyenbourg_megalomania.71.a
+		ai_chance = {
+			base = 10
+		}
+		
+		hidden_effect = {
+			set_country_flag = LEY_megalomania_naval_ind_active
+
+			# Starting values (buff)
+			set_variable = { LEY_naval_ind_momentum_doc_speed = 0.25 }
+			set_variable = { LEY_naval_ind_momentum_cg_factor = -0.10 }
+
+			# Weekly steps over ~28 weeks (200 days) to cross 0 and become a malus
+			# (0.25 - (-0.25)) / 28 ≈ 0.018 per week
+			set_variable = { LEY_naval_ind_momentum_doc_speed_step = -0.018 }
+			# (0.15 - (-0.10)) / 28 ≈ 0.0089 per week
+			set_variable = { LEY_naval_ind_momentum_cg_factor_step = 0.0089 }
+
+			add_dynamic_modifier = { modifier = LEY_naval_industry_momentum }
+		}
+		
+		activate_mission = LEY_megalomania_strengthen_naval_industry
+	}
+}
+
+# Naval Industrialization - FAILURE 
+country_event = {
+	id = leyenbourg_megalomania.72
+	title = leyenbourg_megalomania.72.t
+	desc = leyenbourg_megalomania.72.desc
+	picture = GFX_generic_event_factories #tba
+	
+	is_triggered_only = yes
+	
+	# Ooops
+	option = { 
+		name = leyenbourg_megalomania.72.a
+
+		add_political_power = -125
+		add_stability = -0.05
+	}
+}
+
+# Naval Industrialization - SUCCESS 
+
+country_event = {
+	id = leyenbourg_megalomania.73
+	title = leyenbourg_megalomania.73.t
+	desc = leyenbourg_megalomania.73.desc
+	picture = GFX_generic_event_factories #tba
+	
+	is_triggered_only = yes
+
+	trigger = {
+		#tba: Only when Zlatkow is in charge
+	}
+
+	# Nice
+	option = { 
+		name = leyenbourg_megalomania.73.a
+
+		add_political_power = 75
+		add_stability = 0.05
+
+		add_timed_idea = {
+			idea = LEY_strengthened_naval_industry
+			days = 365
+		}
+	}
+}

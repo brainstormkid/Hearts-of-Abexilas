@@ -661,6 +661,7 @@ ideas = {
 			supply_node_range = 0.1
 		}
 	}
+	
 	LEY_fuel_reserves = {
 		removal_cost = -1
 		picture = generic_fuel_reserves
@@ -674,6 +675,50 @@ ideas = {
 			naval_coordination = 0.05
 			fighter_sortie_efficiency = 0.05
 			air_mission_efficiency = 0.05
+		}
+	}
+	
+	LEY_strengthened_military_industry = {
+		picture = generic_war_preparation
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		
+		cancel = {
+		}
+		
+		allowed_civil_war = {
+		always = yes
+		}
+		
+		modifier = {
+			production_speed_buildings_factor = 0.05
+			production_speed_army_factory_factor = 0.15
+		}
+	}
+	
+	LEY_strengthened_naval_industry = {
+		picture = generic_war_preparation
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		
+		cancel = {
+		}
+		
+		allowed_civil_war = {
+		always = yes
+		}
+		
+		modifier = {
+			production_speed_buildings_factor = 0.05
+			production_speed_dockyard_factor = 0.15
 		}
 	}
 }

@@ -160,6 +160,10 @@
  LEY_stocked_supplies_desc:0 "Our stockpiles are full of equipment. In case of war we can easily supply our troops with everything necessary."
  LEY_fuel_reserves:0 "Fuel Reserves"
  LEY_fuel_reserves_desc:0 "Our Fuel Reserves are full. In case of war we can now easily supply our troops a equipment."
+ LEY_strengthened_military_industry:0 "Strengthened Military Industry"
+ LEY_strengthened_military_industry_desc:0 "We managed to secure a strong military industry for our country in a short period of time. This success will be important for our nations future."
+ LEY_strengthened_naval_industry:0 "Strengthened Naval Industry"
+ LEY_strengthened_naval_industry_desc:0 "We managed to secure a strong naval indsutry of ports and dockyards for our country in a short period of time. This success wil be important for the future of our naval presence."
 
 # Squatter ideas
  no_central_gov:0 "No Central Government"

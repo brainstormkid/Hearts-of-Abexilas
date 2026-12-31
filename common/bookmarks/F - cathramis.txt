@@ -104,14 +104,14 @@ bookmarks = {
 			history = LEY_DESC
 			ideology = monarchist
 			ideas = {
-			provisional_government
-			father_of_railways
-			imperial_capital
+				provisional_government
+				father_of_railways
+				imperial_capital
 			}
 			focuses = {
-			LEY_recovering_from_the_crisis
-			LEY_the_duchy_reborn
-			LEY_crononation_of_zlatkow_i
+				LEY_opera_leyenbourg
+				LEY_the_duchy_reborn
+				LEY_reform_the_landstag
 			}
 		}
 
