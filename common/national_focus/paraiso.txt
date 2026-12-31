@@ -466,7 +466,7 @@ add_manpower = 1500
 	#A Capital for the Kingdom
 	focus = {
 		id = PAR_a_capital_for_the_kingdom
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_a_capital_for_the_kingdom-930933
 		x = 13
 		y = 5
 		cost = 4
@@ -1173,7 +1173,7 @@ add_political_power = 100
 	#Rebuild The Kingdom
 	focus = {
 		id = PAR_rebuild_the_kingdom
-		icon = GFX_PAR_rebuild_the_kingdom-930869
+		icon = GFX_PAR_rebuild_the_kingdom-930941
 		x = 11
 		y = 3
 		cost = 4
@@ -1461,7 +1461,7 @@ add_political_power = 100
 	#The Making Of A Kingdom
 	focus = {
 		id = PAR_the_making_of_a_kingdom
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_the_making_of_a_kingdom-930939
 		x = 11
 		y = 8
 		cost = 4
@@ -1474,7 +1474,7 @@ add_political_power = 100
 	#Kira's Responsibility
 	focus = {
 		id = PAR_kirasresponsibility
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_PAR_kirasresponsibility-930914
 		x = 7
 		y = 9
 		cost = 4
@@ -1500,7 +1500,7 @@ add_political_power = 100
 	#The Esperanza Project
 	focus = {
 		id = PAR_the_esperanza_project
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_the_esperanza_project-930938
 		x = 9
 		y = 10
 		cost = 4
@@ -1552,7 +1552,7 @@ add_political_power = 100
 	#Samuterson's Responsibility
 	focus = {
 		id = PAR_samutersonsresponsibility
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_samutersonsresponsibility-930889
 		x = 15
 		y = 9
 		cost = 4
@@ -1604,7 +1604,7 @@ add_political_power = 100
 	#A Place in Adramis
 	focus = {
 		id = PAR_a_place_in_adramis
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_a_place_in_adramis-930930
 		x = 11
 		y = 13
 		cost = 4
@@ -1682,7 +1682,7 @@ add_political_power = 100
 	#Preserve Our Neutrality
 	focus = {
 		id = PAR_preserve_our_neutrality
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_preserve_our_neutrality-930915
 		x = 9
 		y = 17
 		cost = 4
@@ -1761,7 +1761,7 @@ add_political_power = 100
 	#Reject Neutrality
 	focus = {
 		id = PAR_reject_neutrality
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_reject_neutrality-930929
 		x = 13
 		y = 17
 		cost = 4
@@ -1814,7 +1814,7 @@ add_political_power = 100
 	#Settle the Artaine Past
 	focus = {
 		id = PAR_settle_the_artaine_past
-		icon = GFX_goal_unknown
+		icon = GFX_PAR_settle_the_artaine_past-930942
 		x = 12
 		y = 19
 		cost = 4
