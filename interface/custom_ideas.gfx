@@ -412,6 +412,11 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
+	name = "GFX_idea_leyenbourgian_constitution"
+	texturefile = "gfx/interface/ideas/idea_leyenbourgian_constitution.dds"
+	}
+	
+	SpriteType = {
 	name = "GFX_modifiers_LEY_mega_city"
 	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_mega_city.dds"
 	}
@@ -422,6 +427,10 @@ spriteTypes = {
 	SpriteType = {
 	name = "GFX_modifiers_LEY_leyenbourg_minority"
 	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_leyenbourg_minority.dds"
+	}
+	SpriteType = {
+	name = "GFX_modifiers_LEY_white_tower"
+	texturefile = "gfx/interface/state_modifiers/modifiers_LEY_white_tower.dds"
 	}
 
 ######

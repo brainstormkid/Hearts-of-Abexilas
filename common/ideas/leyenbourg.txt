@@ -608,6 +608,29 @@ ideas = {
 				political_power_gain = -0.05
 		}
 	}
+	leyenbourgian_constitution = {
+		picture = leyenbourgian_constitution
+		allowed = {
+			TAG = LEY
+		}
+		
+		available = {
+		}
+		
+		cancel = {
+		}
+		
+		allowed_civil_war = {
+		always = yes
+		}
+		
+		modifier = {
+			stability_factor = 0.05
+			war_support_factor = 0.05
+			political_power_gain = 0.05
+			consumer_goods_factor = +0.01
+		}
+	}
 	
 	####### Megalomania ######
 	

@@ -791,6 +791,8 @@
  LEY_3_rulers_pact_desc:0 "The 3 Rulers Pact is a great idea for our protection and prosperity. We, Leyenbourg, our overseas friend Arcael and their vassal Veliskya should form an alliance."
  LEY_valandious_investment:0 "Valandious Investment"
  LEY_valandious_investment_desc:0 "Our small island of Valandious has to receive more investment to grow its industry. It will be a point of major importance to us later on."
+ LEY_valandious_investment_2:0 "Invest in Valandious Lava Farms"
+ LEY_valandious_investment_2_desc:0 "Further investments into Valandious will surely pay off in the future as the islands industry will grow further.s"
  LEY_talks_with_tandong:0 "Talks with Tandong"
  LEY_talks_with_tandong_desc:0 "Tandong has been our neighbor since the starting days of our nation. Surely a great relationship with them could mean no harm."
  LEY_treaty_of_leyenbourg:0 "Treaty of Leyenbourg"
@@ -951,6 +953,10 @@
  leyenbourg_railway_company_decisions_focus:0 "Increasing fundings towards the §YRoyal Railroad Company §!will allow us to expand its §Ymissions outside of our own territory §!with more possible profits."
  leyenbourg_novaryken_autonomy_focus:0 "This will allow us to decrease §Y Nova-Rykens Autonomy §!in order to reintegrate it into the nation."
  leyenbourg_strength_in_megalomania:0 "This may allow the Duke to pressure the nation into performing more of his §YMegalomanic Projects§!."
+ leyenbourg_project_zentrum:0 "This will allow us to §Yexpand the Grand City of Leyenbourg§! further."
+ leyenbourg_project_atlas:0 "This will allow us to §Yincrease spending§! into the Atlas Project which could §Yyield grand results§! if completed in time."
+ leyenbourg_eastern_new_port:0 "The effects of this project may change depending on the regions we occupy around the §YNorth Eastern Bay§!."
+ 
  
  
 #Lutian

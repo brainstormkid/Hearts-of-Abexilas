@@ -43,6 +43,14 @@ LEY_mega_city = {
 	state_production_speed_buildings_factor = 0.10
 	recruitable_population_factor = 0.05
 }
+LEY_the_white_tower = {
+	icon = GFX_modifiers_LEY_white_tower
+	enable = { always = yes }
+	remove_trigger = { always = no}
+	recruitable_population_factor = 0.05
+	weekly_manpower = 100
+	cic_construction_boost_factor = 0.05
+}
 LEY_leyenbourg_minority = {
 	icon = GFX_modifiers_LEY_leyenbourg_minority
 	enable = {
