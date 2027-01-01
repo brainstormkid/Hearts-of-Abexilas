@@ -840,7 +840,7 @@ focus_tree = {
 					}
 					swap_ideas = {
 						remove_idea = absolute_monarchy
-						add_idea = parliamentry_monarchy
+						add_idea = parliamentary_monarchy
 					}
 				}
 			}
