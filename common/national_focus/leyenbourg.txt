@@ -1082,6 +1082,15 @@ focus_tree = {
 		}
 		prerequisite = { focus = LEY_sign_the_constitution  }
 		ai_will_do = { factor = 60 }
+		available = {
+			LEY = { controls_state = 601 }
+			# Limit to certain time frame
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.10
+			#Leyenbourg Election Event Series
+		}
 	}
 
 	#Strength in the Monarchy
