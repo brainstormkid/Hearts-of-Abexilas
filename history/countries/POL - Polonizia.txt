@@ -3,20 +3,47 @@
 oob = "POL"
 
 set_politics = {
-	ruling_party = absolutist
+	ruling_party = radical_nationalist
 	last_election = "1936.1.1"
 	election_frequency = 56
 	elections_allowed = no
 }
 set_popularities = {
-	absolutist = 100
+	radical_nationalist = 50
+	libertarianist = 25
+	liberalist = 15
+	progressivist = 10
+}
+
+set_party_name = {
+	ideology = radical_nationalist
+	name = "Yap Clique"
+	long_name = "Yappachino's Clique"
+}
+
+set_party_name = {
+	ideology = libertarianist
+	name = "Economic Interests"
+	long_name = "The Economic Interests of Huta Katowice"
+}
+
+set_party_name = {
+	ideology = liberalist
+	name = "Halge Loyalists"
+	long_name = "Halge Loyalists"
+}
+
+set_party_name = {
+	ideology = imperialist
+	name = "Krepian National Front"
+	long_name = "Krepian National Front"
 }
 
 create_country_leader = {
 	name = "Yappachino"
 	desc = "POLITICS_SALCHAK_TOKA_DESC"
 	picture = "gfx/leaders/POL/Yappachino.dds"
-	ideology = absolutist_subtype
+	ideology = radical_nationalist_subtype
 	traits = {
 		#
 	}
@@ -29,11 +56,11 @@ set_convoys = 20
 set_research_slots = 3
 add_ideas = {
 	# Government Ideas
-	autocracy
+	merchant_oligarchic_state
 	abexilas
 	internal_RP_focus
-	civilized_tech
-	lessened_interest
+	settler_tech
+	stable_interest
 }
 
 set_technology = {

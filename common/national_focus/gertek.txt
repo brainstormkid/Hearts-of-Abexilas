@@ -216,6 +216,7 @@ focus_tree = {
 		relative_position_id = GEH_strengthen_the_military
 		prerequisite = { focus = GEH_strengthen_the_military  }
 		completion_reward = {
+			add_manpower = 50000
 			add_ideas = militarism
 		}
 	}

@@ -24,7 +24,7 @@ focus_tree = {
 		}
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			country_event = qynthos.1
 		}
 		
 	}
@@ -43,7 +43,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrotterthefirstcarrotterthegreat  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			country_event = qynthos.2
 		}
 	}
 	
@@ -61,7 +61,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrotterstripoverseas  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - GRAND DESTINY IDEA
 		}
 	}
 	
@@ -81,7 +81,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_our_grand_destiny  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			country_event = qynthos.3
 		}
 	}
 	
@@ -99,7 +99,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -117,7 +117,8 @@ focus_tree = {
 		prerequisite = { focus = QYN_mysticdecidesall  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_political_power = 100
+			add_stability = 0.1
 		}
 	}
 	
@@ -135,7 +136,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -153,7 +154,18 @@ focus_tree = {
 		prerequisite = { focus = QYN_thoreson_the_architect  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			547 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_days_mission_timeout = {
+				mission = ACW_incoming_collapse
+				days = 30
+			}
+			}
 		}
 	}
 	
@@ -171,7 +183,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -189,7 +201,24 @@ focus_tree = {
 		prerequisite = { focus = QYN_carl_the_new_aeston_prince  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			476 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -207,7 +236,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -225,7 +254,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_ragtag_the_dunce  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - Pax Kyntharia idea
 		}
 	}
 
@@ -244,7 +273,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -262,7 +291,10 @@ focus_tree = {
 		prerequisite = { focus = QYN_atomic_the_historianfarmer  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			swap_ideas = {
+				remove_idea = lessened_interest
+				add_idea = stable_interest
+			}
 		}
 	}
 	
@@ -280,7 +312,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			#TODO - ADD ADVISOR
 		}
 	}
 	
@@ -298,7 +330,8 @@ focus_tree = {
 		prerequisite = { focus = QYN_bogdan_the_general  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_manpower = 50000
+			add_ideas = militarism
 		}
 	}
 	
@@ -316,7 +349,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_steering_wheel  focus = QYN_building_diplomacy focus = QYN_na_merchants focus = QYN_pax_kyntharia_dream }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			country_event = qynthos.4
 		}
 	}
 	
@@ -336,7 +369,8 @@ focus_tree = {
 		prerequisite = { focus = QYN_our_grand_destiny  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_political_power = -50
+			add_ideas = QYN_chaos_misery
 		}
 	}
 
@@ -354,7 +388,8 @@ focus_tree = {
 		prerequisite = { focus = QYN_unfortunate_scheduling  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_stability = -0.1
+			add_war_support = -0.1
 		}
 	}
 
@@ -372,7 +407,8 @@ focus_tree = {
 		prerequisite = { focus = QYN_riotslossofpower  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_political_power = 100
+			add_command_power = 50
 		}
 	}
 
@@ -391,7 +427,25 @@ focus_tree = {
 		mutually_exclusive = { focus = QYN_exploit_subjects }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			remove_ideas = economic_collapse
+			547 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -410,7 +464,8 @@ focus_tree = {
 		mutually_exclusive = { focus = QYN_relyontrade }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			remove_ideas = economic_collapse
+			#TODO - exploiting subjects idea
 		}
 	}
 

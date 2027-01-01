@@ -1,0 +1,85 @@
+###################################
+# Qynthos-Centuria Events
+###################################
+
+add_namespace = qynthos
+
+#Carrotter the Great
+country_event = {
+	id = qynthos.1
+	title = "Carrotter the Great"
+	desc = qynthos.1.d
+	picture = GFX_akashiro_event_1
+	
+	is_triggered_only = yes
+	option = {
+		name = ""
+        ai_chance = { factor = 1 }
+	}
+    option = {
+        name = ""
+        ai_chance = { factor = 1 }
+        
+        add_political_power = 50
+    }
+}
+
+#Carrotter's trip
+country_event = {
+	id = qynthos.2
+	title = "Carrotter's trip"
+	desc = qynthos.2.d
+	picture = GFX_akashiro_event_1
+	
+	is_triggered_only = yes
+	option = {
+		name = ""
+        ai_chance = { factor = 1 }
+	}
+    option = {
+        name = ""
+        ai_chance = { factor = 1 }
+        
+        add_political_power = 50
+    }
+}
+
+#Carrotter's grand senate
+country_event = {
+	id = qynthos.3
+	title = "Carrotter's Grand Senate"
+	desc = qynthos.3.d
+	picture = GFX_akashiro_event_1
+	
+	is_triggered_only = yes
+	option = {
+		name = ""
+        ai_chance = { factor = 1 }
+	}
+    option = {
+        name = ""
+        ai_chance = { factor = 1 }
+        
+        add_political_power = 50
+    }
+}
+
+#Senate Chats
+country_event = {
+	id = qynthos.4
+	title = "Senate Chats"
+	desc = qynthos.4.d
+	picture = GFX_akashiro_event_1
+	
+	is_triggered_only = yes
+	option = {
+		name = ""
+        ai_chance = { factor = 1 }
+	}
+    option = {
+        name = ""
+        ai_chance = { factor = 1 }
+        
+        add_political_power = 50
+    }
+}
