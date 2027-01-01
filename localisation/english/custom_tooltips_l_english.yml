@@ -37,5 +37,13 @@
  EJZ_free_market_economy_tip:0 "Modify §YBank of Ejznrosa§W\nEffective change:\nProduction Efficiency Cap: §G+5%§W\nProduction Efficiency growth: §G+5%§W"
  EJZ_state_owned_markets_tip:0 "Modify §YBank of Ejznrosa§W\nEffective change:\nFactory Output: §G+10%§W"
  EJZ_initiate_price_controls_tip:0 "Modify §YBank of Ejznrosa§W\nEffective change:\nConsumer Goods Factories factor: §Y-5%§W"
-#ZDA
-  ZDA_defense_tip:0 "All signatories of the §CZarilyian Defense Accords§W will come to the aid to the §Rdefending§W naton."
+ #Leyenbourg
+ leyenbourg_railway_company_focus:0 "This allows the §YRoyal Railroad Company §!to be recruited as an Industrial Concern."
+ leyenbourg_railway_company_decisions_focus:0 "Increasing fundings towards the §YRoyal Railroad Company §!will allow us to expand its §Ymissions outside of our own territory §!with more possible profits."
+ leyenbourg_novaryken_autonomy_focus:0 "This will allow us to decrease §Y Nova-Rykens Autonomy §!in order to reintegrate it into the nation."
+ leyenbourg_strength_in_megalomania:0 "This may allow the Duke to pressure the nation into performing more of his §YMegalomanic Projects§!."
+ leyenbourg_project_zentrum:0 "This will allow us to §Yexpand the Grand City of Leyenbourg§! further."
+ leyenbourg_project_atlas:0 "This will allow us to §Yincrease spending§! into the Atlas Project which could §Yyield grand results§! if completed in time."
+ leyenbourg_eastern_new_port:0 "The effects of this project may change depending on the regions we occupy around the §YNorth Eastern Bay§!."
+ #ZDA
+ ZDA_defense_tip:0 "All signatories of the §CZarilyian Defense Accords§W will come to the aid to the §Rdefending§W naton."

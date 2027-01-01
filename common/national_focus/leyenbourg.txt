@@ -25,7 +25,7 @@ focus_tree = {
 	#Recovering from the Crisis
 	focus = {
 		id = LEY_recovering_from_the_crisis
-		icon = GFX_focus_generic_support_the_left_right
+		icon = GFX_LEY_recovering_from_the_crisis
 		x = 22
 		y = 0
 		cost = 4
@@ -49,7 +49,7 @@ focus_tree = {
 	#Restructuring of the Government
 	focus = {
 		id = LEY_restructuring_of_the_government
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_LEY_restructure_government
 		x = 22
 		y = 1
 		cost = 6
@@ -92,6 +92,8 @@ focus_tree = {
 			custom_effect_tooltip = leyenbourg_novaryken_autonomy_focus
 			hidden_effect = {
 				set_country_flag = LEY_nova_ryken_autonomy_0 ### Adds/Allows Decisions to remove Nova-Ryken Autonomy
+				country_event = { id = leyenbourg_megalomania.41 days = 100}
+				country_event = { id = leyenbourg_megalomania.01 days = 420}
 			}
 		}
 	}
@@ -107,6 +109,15 @@ focus_tree = {
 			FOCUS_FILTER_POLITICAL
 		}
 		ai_will_do = { factor = 110 }
+		available = {
+			NOT = {
+				OR = {
+					has_idea = provisional_government
+					has_idea = provisional_government_1
+					has_idea = provisional_government_2
+				}
+			}
+		}
 	}
 
 	#Tend to Ertcof
@@ -220,7 +231,7 @@ focus_tree = {
 	
 	focus = {
 		id = LEY_valandious_investment_2
-		icon = GFX_LEY_valandious_investment-645974
+		icon = GFX_LEY_invest_in_lava_farms
 		x = 11
 		y = 4
 		cost = 8
@@ -371,7 +382,7 @@ focus_tree = {
 	#The Salit Bill
 	focus = {
 		id = LEY_the_salit_bill
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_LEY_the_salit_bill
 		x = 13
 		y = 4
 		cost = 10
@@ -1114,6 +1125,10 @@ focus_tree = {
 			custom_effect_tooltip = leyenbourg_strength_in_megalomania
 			#Starts Megalomaniac Side Missions with fixed dates
 			#Coronation Event to remove Shattered Pride
+			hidden_effect = {
+				country_event = { id = leyenbourg_megalomania.21 days = 700}
+				country_event = { id = leyenbourg_megalomania.11 days = 1020}
+			}
 		}
 	}
 

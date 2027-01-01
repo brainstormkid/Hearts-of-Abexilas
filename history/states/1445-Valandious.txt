@@ -7,8 +7,8 @@ state={
 	buildings_max_level_factor=1.000
     resources = {
 		steel = 2
-		coal = 2 #Needs to be lowered A LOT and increased later via focus tree
-		oil = 1 #Needs to be lowered and increased via focus tree
+		coal = 2 #Raised later via focus tree
+		oil = 1 #Raised later via focus tree
 		rubber = 1
 	}
         state_category = small_island
