@@ -1,0 +1,100 @@
+ideas = {
+	country = {
+		###ZAM
+		ZAM_claim_rushing = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_defence_factor = -0.05
+				planning_speed = 0.2
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.15
+				dig_in_speed_factor = 0.1
+				army_speed_factor = 0.05
+			}
+		}
+		
+		ZAM_zuritan_migrants = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			on_add = {
+                every_other_country = {
+                    limit = {
+                        has_idea = ZAM_zuritan_migrants
+                    }
+                    add_opinion_modifier = {
+                        target = ROOT
+                        modifier = zuritan_migrants_modifier
+                    }
+                    reverse_add_opinion_modifier = {
+                        target = ROOT
+                        modifier = zuritan_migrants_modifier 
+                    }
+                }
+            }
+            on_remove = {
+                every_other_country = {
+                    limit = {
+                        has_idea = ZAM_zuritan_migrants
+                    }
+                    remove_opinion_modifier = {
+                        target = ROOT
+                        modifier = zuritan_migrants_modifier
+                    }
+                    ROOT = {
+                        remove_opinion_modifier = {
+                            target = PREV
+                            modifier = zuritan_migrants_modifier 
+                        }
+                    }
+                }
+            }
+			modifier = {
+				weekly_manpower = 500
+			}
+		}
+		
+		ZAM_disorganized_leadership = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = -0.05
+				army_org_factor = -0.05
+				command_power_gain = -0.2
+			}
+		}
+		
+		ZAM_low_legitimacy = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				war_support_weekly = -0.005
+				stability_weekly = -0.005
+			}
+		}
+	}
+}

@@ -1,0 +1,39 @@
+ideas = {
+	country = {
+		###SHARED
+		adramis_unity = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				trade_opinion_factor = 0.05
+			}
+		}
+		
+		adramis_cold_war_shared = {
+			picture = adramis_cold_war_shared
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.05
+				conscription_factor = 0.1
+				experience_gain_army = 0.1
+				trade_opinion_factor = -0.5
+				war_support_factor = 0.1
+				war_stability_factor = -0.1
+				stability_factor = -0.15
+				weekly_casualties_war_support = 0.006
+			}
+		}
+	}
+}

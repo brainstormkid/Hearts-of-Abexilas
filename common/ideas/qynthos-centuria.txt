@@ -1,0 +1,74 @@
+ideas = {
+	country = {
+		###QYN
+		QYN_missing_leadership = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = -0.1
+				war_support_factor = 0.15
+				army_morale_factor = -0.05
+			}
+		}
+		
+		QYN_overstretched = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_cost = 0.15
+				subjects_autonomy_gain = 0.5
+				drift_defence_factor = -0.5
+				war_support_weekly = -0.001
+			}
+		}
+		
+		QYN_chaos_misery = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				max_command_power = -40
+				training_time_factor = 0.15
+				command_power_gain = -0.1
+				conscription_factor = -0.05
+				base_fuel_gain_factor = -0.05
+				equipment_capture_factor = -0.05
+			}
+		}
+		
+		QYN_riches_of_centuria = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				trade_opinion_factor = 0.5
+				consumer_goods_expected_value = -0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.2
+				weekly_manpower = 100
+			}
+		}
+	}
+}

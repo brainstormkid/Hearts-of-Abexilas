@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		###COV
+		COV_no_local_control = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_org_factor = -0.2
+				army_morale_factor = -0.5
+			}
+		}
+		
+		COV_failed_kingdom = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				trade_opinion_factor = -1
+				political_power_cost = 1
+				army_defence_against_major_factor = -0.1
+			}
+		}
+		
+		COV_financial_crisis = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				consumer_goods_expected_value = 0.25
+				stability_weekly = -0.004
+			}
+		}
+	}
+}

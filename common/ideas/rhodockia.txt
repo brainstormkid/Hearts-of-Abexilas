@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+		###RHD
+		RHD_not_notice = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				enemy_justify_war_goal_time = 1
+			}
+		}
+	}
+}

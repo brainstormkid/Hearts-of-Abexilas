@@ -1,0 +1,73 @@
+ideas = {
+	country = {
+		###GEH
+		GEH_fine_horses = {
+			picture = finest_horses
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				cavalry_attack_factor = 0.1
+				cavalry_defence_factor = 0.1
+				cavalry_speed_factor = 0.05 				
+			}
+		}
+		
+		GEH_iskai_plains_payment = {
+			picture = iskai_plains_repayment
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				consumer_goods_expected_value = 0.2
+				production_speed_industrial_complex_factor = -0.2
+			}
+		}
+		
+		GEH_beepeck_shield = {
+			picture = beepeck_shield
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = BEE
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			modifier = {
+				political_power_gain = 0.1
+				compliance_gain = 0.0001
+			}
+		}
+		
+		GEH_chaotic_leadership = {
+			picture = chaotic_leadership
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_cost = 0.05
+				production_speed_buildings_factor = -0.1
+				army_morale_factor = -0.05
+				army_org_factor = -0.05
+				coordination_bonus = -0.01
+			}
+		}
+	}
+}

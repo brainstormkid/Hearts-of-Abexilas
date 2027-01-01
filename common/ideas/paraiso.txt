@@ -1,0 +1,124 @@
+ideas = {
+	country = {
+		###PAR
+		PAR_a_rock = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = -0.1
+				industrial_capacity_factory = -0.15
+				production_speed_arms_factory_factor = -0.15
+			}
+		}
+		
+		PAR_paradise = {
+			picture = paradise_itself
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_factory_start_efficiency_factor = 0.2
+				production_lack_of_resource_penalty_factor = -0.2
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_factor = 0.025
+				global_building_slots_factor = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		
+		PAR_a_hard_place = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier  = {
+				tag = GEH
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier  = {
+				tag = QYN
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier  = {
+				tag = ZAM
+				defense_bonus_against = 0.1
+			}
+		}
+		PAR_scars_artaine = {
+			picture = scars_artaine
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				add_stability = -0.2
+				political_power_gain = -0.1
+				add_war_support = -0.10
+				production_speed_buildings_factor = -0.10
+			}
+		}
+		PAR_kingdom_without_confidence = {
+			picture = kingdom_without_confidence
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				add_stability = -0.10
+				political_power_gain = -0.15
+				add_war_support = -0.15
+				army_org_factor = -0.05
+			}
+		}
+		PAR_shadows_of_three_powers = {
+			picture = shadows_of_three_powers
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				add_stability = -0.10
+				political_power_gain = -0.15
+				add_war_support = 0.1
+				justify_war_goal_time = -0.25
+			}
+		}
+		PAR_fragmented_provinces = {
+			picture = fragmented_provinces
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				add_stability = -0.15
+				political_power_gain = -0.1
+			}
+		}
+	}
+}

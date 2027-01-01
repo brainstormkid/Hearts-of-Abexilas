@@ -1,0 +1,72 @@
+ideas = {
+	country = {
+		###LAV
+		LAV_dev_phase_1 = {
+			picture = dev_phase_1
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				autonomy_gain = 0.5
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		
+		LAV_peace_with_nature = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_factory_max_efficiency_factor = -0.4
+				production_factory_efficiency_gain_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.5
+				line_change_production_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.1
+				base_fuel_gain_factor = 0.1
+				supply_combat_penalties_on_core_factor = -0.4
+				supply_consumption_factor = -0.1
+				attrition = -0.1
+				equipment_capture_factor = 0.05
+			}
+		}
+		
+		LAV_growth_season = {
+			picture = traditionalism_generic
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				local_resources_factor = 0.2
+			}
+		}
+		
+		LAV_gertek_shadow = {
+			picture = gertek_shadow
+			cancel = {
+			}
+			available = {
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_cost = 0.1
+				extra_trade_to_overlord_factor = 0.15
+			}
+		}
+	}
+}
