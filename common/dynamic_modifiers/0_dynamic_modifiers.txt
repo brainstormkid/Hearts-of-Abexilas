@@ -26,6 +26,26 @@
 #	can be added to countries, states, unit leaders or special projects
 #	will only updated daily, unless forced by force_update_dynamic_modifier effect
 
+QYN_grand_senate = {
+	icon = GFX_modifiers_LEY_valandious_industry
+	enable = { always = yes }
+	remove_trigger = { always = no}
+	weekly_manpower = QYN_izumi_senate
+	cic_construction_boost_factor = QYN_thoreson_senate
+	mobilization_speed = QYN_ragtag_senate
+	production_factory_efficiency_gain_factor = QYN_bogdan_senate
+	state_resources_factor = QYN_carl_senate
+	political_power_gain = QYN_mystic_senate
+}
+
+QYN_mega_city = {
+	icon = GFX_modifiers_LEY_mega_city
+	enable = { always = yes }
+	remove_trigger = { always = no}
+	state_production_speed_buildings_factor = 0.10
+	local_building_slots_factor = 0.25
+}
+
 
 LEY_valandious_industrial_hub = {
 	icon = GFX_modifiers_LEY_valandious_industry

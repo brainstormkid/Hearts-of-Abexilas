@@ -53,15 +53,11 @@ country_event = {
 	
 	is_triggered_only = yes
 	option = {
-		name = ""
+		name = "So it goes..."
         ai_chance = { factor = 1 }
+		add_dynamic_modifier = { modifier = QYN_grand_senate }
 	}
-    option = {
-        name = ""
-        ai_chance = { factor = 1 }
-        
-        add_political_power = 50
-    }
+    
 }
 
 #Senate Chats

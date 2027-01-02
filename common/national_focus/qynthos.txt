@@ -18,7 +18,7 @@ focus_tree = {
 		icon = GFX_goal_generic_major_alliance
 		x = 20
 		y = 2
-		cost = 3
+		cost = 2
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -35,7 +35,7 @@ focus_tree = {
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
 		x = 0
 		y = 1
-		cost = 4
+		cost = 2
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -53,7 +53,7 @@ focus_tree = {
 		icon = GFX_QYN_our_grand_destiny-645939
 		x = 0
 		y = 1
-		cost = 4
+		cost = 2
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -61,7 +61,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrotterstripoverseas  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - GRAND DESTINY IDEA
+			add_ideas = QYN_grand_destiny_1
 		}
 	}
 	
@@ -73,7 +73,7 @@ focus_tree = {
 		icon = GFX_QYN_carrottersgrandsenate-645772
 		x = 7
 		y = 2
-		cost = 8
+		cost = 7
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -91,7 +91,7 @@ focus_tree = {
 		icon = GFX_focus_usa_voter_registration_act
 		x = -3
 		y = 1
-		cost = 4
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -99,7 +99,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_mystic_senate = 0.1 }
 		}
 	}
 	
@@ -109,7 +109,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -128,7 +128,7 @@ focus_tree = {
 		icon = GFX_goal_generic_air_production
 		x = -1
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -136,7 +136,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_thoreson_senate = 0.075 }
 		}
 	}
 	
@@ -146,7 +146,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -162,9 +162,9 @@ focus_tree = {
 					instant_build = yes
 				}
 				add_days_mission_timeout = {
-				mission = ACW_incoming_collapse
-				days = 30
-			}
+					mission = ACW_incoming_collapse
+					days = 30
+				}
 			}
 		}
 	}
@@ -175,7 +175,7 @@ focus_tree = {
 		icon = GFX_QYN_carl_the_new_aeston_prince-777922
 		x = 1
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -183,7 +183,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_carl_senate = 0.1 }
 		}
 	}
 	
@@ -193,7 +193,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -228,7 +228,7 @@ focus_tree = {
 		icon = GFX_QYN_ragtag_the_dunce-777924
 		x = 3
 		y = 1
-		cost = 1
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -236,7 +236,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_ragtag_senate = 0.5 }
 		}
 	}
 	
@@ -246,7 +246,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -254,7 +254,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_ragtag_the_dunce  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - Pax Kyntharia idea
+			add_ideas = QYN_pax_kyntharia_1
 		}
 	}
 
@@ -265,7 +265,7 @@ focus_tree = {
 		icon = GFX_QYN_atomic_the_historianfarmer-777921
 		x = -5
 		y = 1
-		cost = 1
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -273,7 +273,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_izumi_senate = 50 }
 		}
 	}
 	
@@ -283,7 +283,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -304,7 +304,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 5
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -312,7 +312,7 @@ focus_tree = {
 		prerequisite = { focus = QYN_carrottersgrandsenate  }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			#TODO - ADD ADVISOR
+			add_to_variable = { QYN_bogdan_senate = 0.075 }
 		}
 	}
 	
@@ -322,7 +322,7 @@ focus_tree = {
 		icon = GFX_QYN_bogdan_the_general-777923
 		x = 0
 		y = 1
-		cost = 2
+		cost = 3
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -418,7 +418,7 @@ focus_tree = {
 		icon = GFX_focus_generic_support_the_left_right
 		x = 1
 		y = 1
-		cost = 8
+		cost = 6
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -455,7 +455,7 @@ focus_tree = {
 		icon = GFX_focus_spr_torchbearers_of_tomorrow
 		x = -1
 		y = 1
-		cost = 4
+		cost = 6
 		search_filters = {
 			FOCUS_FILTER_POLITICAL
 		}
@@ -465,7 +465,7 @@ focus_tree = {
 		ai_will_do = { factor = 10 }
 		completion_reward = {
 			remove_ideas = economic_collapse
-			#TODO - exploiting subjects idea
+			add_ideas = QYN_exploit_our_subjects_1
 		}
 	}
 
@@ -482,7 +482,7 @@ focus_tree = {
 		icon = GFX_focus_usa_escort_fighters
 		x = -12
 		y = 1
-		cost = 2
+		cost = 1
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -490,7 +490,7 @@ focus_tree = {
 		relative_position_id = QYN_carrotterstripoverseas
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_stability = -0.05
 		}
 	}
 	
@@ -501,7 +501,7 @@ focus_tree = {
 		icon = GFX_focus_generic_monarchy_1
 		x = 1
 		y = 1
-		cost = 6
+		cost = 1
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -510,7 +510,9 @@ focus_tree = {
 		relative_position_id = QYN_theemperorisgone
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_command_power = 100
+			add_political_power = 200
+			add_manpower = 35000
 		}
 	}
 
@@ -522,7 +524,7 @@ focus_tree = {
 		icon = GFX_focus_generic_monarchy_2
 		x = -1
 		y = 1
-		cost = 15
+		cost = 10
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
@@ -531,7 +533,10 @@ focus_tree = {
 		relative_position_id = QYN_theemperorisgone
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			add_command_power = -50
+			add_political_power = -300
+			add_manpower = -15000
+			set_country_flag = QYN_emperor_found
 		}
 	}
 	
@@ -549,11 +554,22 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			owns_state = 611
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			navy_experience = 50
+			611 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -567,11 +583,18 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			COV = {
+				owns_state = 498
+			}
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			COV = {
+				add_political_power = 300
+			}
 		}
 	}
 	
@@ -585,11 +608,21 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			owns_state = 503
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			503 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -603,11 +636,21 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			owns_state = 453
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			453 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -621,11 +664,21 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			owns_state = 476
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
-			
+			476 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -639,12 +692,19 @@ focus_tree = {
 		search_filters = {
 			FOCUS_FILTER_STABILITY
 		}
+		available = {
+			has_completed_focus = QYN_the_senate_chats
+			owns_state = 547
+		}
 		prerequisite = { focus = QYN_our_grand_destiny  } 
 		relative_position_id = QYN_our_grand_destiny
 		ai_will_do = { factor = 10 }
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = QYN_riches_of_centuria
+				add_idea = QYN_riches_of_centuria_1
+			}
 			
 		}
 	}
-
 }

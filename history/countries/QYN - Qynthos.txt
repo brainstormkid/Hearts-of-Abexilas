@@ -12,6 +12,10 @@ add_ideas = {
 	QYN_riches_of_centuria
 }
 
+547 = {
+	add_dynamic_modifier = { modifier = QYN_mega_city }
+}
+
 set_politics = {
 	ruling_party = absolutist
 	last_election = "1936.1.1"
